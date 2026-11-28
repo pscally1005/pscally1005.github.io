@@ -4450,7 +4450,9 @@ LINKS = {
         "pickled onions",
         "pickled onion",
         "pickled red onions",
-        "pickled red onion"
+        "pickled red onion",
+        "pickled onions",
+        "pickled onion"
     ],
     "/recipes/bolognese": [
         "dutch oven bolognese sauce",

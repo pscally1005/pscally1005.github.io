@@ -163,6 +163,7 @@ Acorn squash,acorn-squash,0.99,454.00,0.00218,9.8,71,TRUE,TRUE,TRUE,TRUE,TRUE,TR
 "Ginger, fresh",ginger,3.67,454.00,0.00808,9.1,15,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,
 Eggplant,eggplant,1.58,454.00,0.00348,9.9,15,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,
 Grape leaves,grape-leaves,17.49,454.00,0.03852,2.4,12,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,https://amzn.to/3Hec3rW
+Pickled red onions,pickles,1.45,764.10,0.00190,9.1,28,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,/recipes/pickled-onions
 Pickles,pickles,2.47,140.00,0.01764,2.4,32,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,
 Capers,capers,1.72,64.00,0.02688,2.4,41,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,
 Zucchini,zucchini,1.48,454.00,0.00326,9.9,15,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,
@@ -230,7 +231,7 @@ Plain low fat greek yogurt,plain-lf-yogurt,3.54,905.60,0.00391,8.8,32,TRUE,TRUE,
 Vanilla low fat greek yogurt,vanilla-lf-yogurt,3.54,905.60,0.00391,4.4,47,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,7.6,0.0,0.0,4.4,0,0,
 Plain whole milk greek yogurt,yogurt-whole-milk,3.54,905.60,0.00391,8.0,27,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,4.4,0,0,
 Vanilla whole milk greek yogurt,vanilla-ff-yogurt,3.54,905.60,0.00391,4.0,41,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,7.6,0.0,0.0,4.4,0,0,
-Tzatziki,tzatziki-sauce-100g,5.41,390.00,0.01387,9.1,30,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,2.5,0,0,/recipes/tzatziki
+f,tzatziki-sauce-100g,5.41,390.00,0.01387,9.5,30,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,2.5,0,0,/recipes/tzatziki
 "Vanilla Nonfat Greek Yogurt, Sugar Free",vanilla-sf-yogurt,5.48,905.60,0.00605,8.0,36,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,2.7,0.0,0,0,https://amzn.to/43NZ2On
 Vanilla Protein Greek Yogurt,vanilla-sf-yogurt-protein,5.99,760.00,0.00788,8.8,36,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,2.7,0.0,0,0,https://amzn.to/4aZZ7mi
 "Kefir, plain, 3.25% fat",kefir-whole,3.89,960.00,0.00405,8.0,32,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,4.8,0,0,https://amzn.to/3HE3LJR

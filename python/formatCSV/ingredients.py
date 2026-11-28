@@ -134,6 +134,10 @@ def ingredients(food):
 
 
     # Oil, vinegar, other liquids
+    elif food == "tzatziki-sauce":
+        f = "Tzatziki"
+    elif food == "quickpickle":
+        f = "Pickled red onions"
     elif food == "evoo-mayo":
         f = "EVOO mayo recipe"
     elif food == "Fat, chicken":
