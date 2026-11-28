@@ -231,7 +231,7 @@ Plain low fat greek yogurt,plain-lf-yogurt,3.54,905.60,0.00391,8.8,32,TRUE,TRUE,
 Vanilla low fat greek yogurt,vanilla-lf-yogurt,3.54,905.60,0.00391,4.4,47,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,7.6,0.0,0.0,4.4,0,0,
 Plain whole milk greek yogurt,yogurt-whole-milk,3.54,905.60,0.00391,8.0,27,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,4.4,0,0,
 Vanilla whole milk greek yogurt,vanilla-ff-yogurt,3.54,905.60,0.00391,4.0,41,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,7.6,0.0,0.0,4.4,0,0,
-f,tzatziki-sauce-100g,5.41,390.00,0.01387,9.5,30,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,2.5,0,0,/recipes/tzatziki
+Tzatziki,tzatziki-sauce-100g,5.41,390.00,0.01387,9.5,30,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,2.5,0,0,/recipes/tzatziki
 "Vanilla Nonfat Greek Yogurt, Sugar Free",vanilla-sf-yogurt,5.48,905.60,0.00605,8.0,36,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,2.7,0.0,0,0,https://amzn.to/43NZ2On
 Vanilla Protein Greek Yogurt,vanilla-sf-yogurt-protein,5.99,760.00,0.00788,8.8,36,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,2.7,0.0,0,0,https://amzn.to/4aZZ7mi
 "Kefir, plain, 3.25% fat",kefir-whole,3.89,960.00,0.00405,8.0,32,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,0.0,0.0,0.0,4.8,0,0,https://amzn.to/3HE3LJR

@@ -69,9 +69,9 @@ Instructions:
 - <img src='/assets/Food/Sides/Soy Cured/before.jpg' alt='' class='instruction-image'>
 
 - Add a paper towel on top, and lightly press it down to cover the <a href='/misc/meat#eggs'>eggs</a>.
-- <img src='/assets/Food/Sides/Soy Cured/cover.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Sides/Soy Cured/covered.jpg' alt='' class='instruction-image'>
 
-Let marinate for at least 24 hours in the fridge. Store them in the <a href='https://amzn.to/44VXByC'>soy sauce</a>.
+- Let marinate for at least 24 hours in the fridge. Store them in the <a href='https://amzn.to/44VXByC'>soy sauce</a>.
 - <img src='/assets/Food/Sides/Soy Cured/after.jpg' alt='' class='instruction-image'>
 Notes:
 - I would recommend using pasteurized <a href='/misc/meat#eggs'>eggs</a> since you'll be consuming the <a href='/misc/meat#eggs'>yolks</a> raw.

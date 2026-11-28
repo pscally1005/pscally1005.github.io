@@ -13,6 +13,12 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/copycat-cava": [
+        "copycat cava",
+        "copycat cava recipe",
+        "copycat cava bowl",
+        "cava"
+    ],
     "/recipes/soy-cured-egg-yolks": [
         "soy cured egg yolks",
         "soy cured egg yolk",
@@ -9470,7 +9476,9 @@ EXCLUDED_PHRASES = [
     'about 12" long',
     "potato cubes",
     "dip the boiled",
+    "power greens",
     "boiled pretzels",
+    "add your cooked chicken",
     "ridges on the side",
     "cheesecake mixture",
     "into a pretzel",
@@ -11812,7 +11820,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-09")):
+            if not file.startswith(("2026-12-10")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 
