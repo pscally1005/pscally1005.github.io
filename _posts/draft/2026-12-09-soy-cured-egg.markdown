@@ -77,5 +77,5 @@ Notes:
 - You should use pasteurized <a href='/misc/meat#eggs'>eggs</a> since you'll be consuming the <a href='/misc/meat#eggs'>yolks</a> raw. Marinating in soy sauce does not eliminate the risk of Salmonella or other foodborne illness.
 
 - I used my leftover <a href='/misc/meat#egg-whites'>egg whites</a> in my <a href='/recipes/red-velvet-cheesecake'>High Protein Red Velvet Cheesecake</a>. You can also make some scrambled egg whites.
-- <a href='/recipes/red-velvet-cheesecake'><img src='/assets/Food/Protein Powder/Red Velvet/cocver.jpg' alt='' class='instruction-image'></a>
+- <a href='/recipes/red-velvet-cheesecake'><img src='/assets/Food/Protein Powder/Red Velvet/cover-new.png' alt='' class='instruction-image'></a>
 ---
