@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  Whipped EVOO Spread
-date:   2026-11-20 00:00:00 -0500
+date:   2026-11-28 00:00:00 -0500
 categories:
 - Misc.
 - Unhealthy Recipes
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
