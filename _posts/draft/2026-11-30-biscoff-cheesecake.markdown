@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Viral Biscoff Yogurt Cheesecake
-date:   2026-11-22 00:00:00 -0500
+date:   2026-11-28 00:00:00 -0500
 categories:
 - Recipes
 - Healthier Dessert
@@ -42,7 +42,7 @@ Source2: https://youtu.be/cogeTZEfmgA
 Source3:
 Source4:
 Source5:
-whisk: TODO
+whisk: https://s.samsungfood.com/nufAm
 tags:
 - biscoff cookies
 - delta cookies
@@ -66,4 +66,6 @@ Instructions:
 
 - Stir gently before serving, if desired.
 Notes:
+- You may need to take a couple of spoonfuls of <a href='/misc/dairy#yogurt'>yogurt</a> out of the container to fit the <a href='https://link.amazon/B0gu10Yu2'>biscoff</a>.
+- <img src='/assets/Food/Healthier Dessert/Biscoff Cheesecake/ingredients.jpg' alt='' class='instruction-image'>
 ---

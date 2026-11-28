@@ -9470,6 +9470,7 @@ EXCLUDED_PHRASES = [
     "dip the boiled",
     "boiled pretzels",
     "ridges on the side",
+    "cheesecake mixture",
     "into a pretzel",
     "in the pretzels",
     "salted pretzels",
