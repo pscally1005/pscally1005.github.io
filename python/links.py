@@ -9479,6 +9479,7 @@ LINKS = {
 
 EXCLUDED_PHRASES = [
     "certainly be baking",
+    "chocolate banana bread instead",
     'about 12" long',
     "potato cubes",
     "dip the boiled",
@@ -10500,6 +10501,7 @@ EXCLUDED_PHRASES = [
     "fig cake",
     "fig bread",
     "cinnamon sugar",
+    "cinnamon and ginger",
     "remove the seeds",
     "remove seeds",
     "ribs and seeds",

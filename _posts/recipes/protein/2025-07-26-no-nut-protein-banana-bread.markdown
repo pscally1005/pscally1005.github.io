@@ -23,7 +23,7 @@ beans: no
 permalink: /recipes/no-nut-protein-banana-bread
 image: /assets/Food/Protein Powder/No Nut Protein Banana Bread/back.jpg
 file: nonutproteinbananabread
-servingSize: 1 slice
+servingSize: 1 slice (28 g)
 section1: Wet Ingredients
 start2: Oat flour
 section2: Dry Ingredients
@@ -82,6 +82,33 @@ Instructions:
 - Transfer the pan to the fridge, and allow it to cool totally in the pan before slicing.
 - <img src='/assets/Food/Protein Powder/No Nut Protein Banana Bread/sliced.jpg' alt='' class='instruction-image'>
 Notes:
+- |
+  <div id='chocolate' class='table-of-contents-2'></div>
+  To make <a href='#recipe'>this recipe</a> into a chocolate banana bread instead, do the following:
+  <ul>
+    <li>Use <a href='https://amzn.to/3HXUMDC'>chocolate whey protein powder</a> instead of <a href='https://amzn.to/4llkGj5'>vanilla</a>.</li>
+    <li>Omit the cinnamon and ginger.</li>
+    <li>Reduce the <a href='/misc/grains#oats'>oat flour</a> to 1 2/3 cups (150 g).
+    <li>Add 1/2 cup (40 g) <a href='/misc/chocolate-benefits'>cocoa powder</a>.</li>
+    <li>Optionally, fold in 1/2 cup (85 g) chocolate chips (not included in the nutrition facts).</li>
+  </ul>
+- <img src='/assets/Food/Protein Powder/No Nut Protein Banana Bread/chocolate.jpg' alt='' class='instruction-image'>
+
+- |
+  COMPARE(
+    "nonutproteinbananabread",
+    "nonutproteinbananabreadchoc";
+
+    "<a href='#recipe'>Regular</a>",
+    "<a href='#chocolate'>Chocolate</a>";
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Fiber"
+  )
+
 - Water, <a href='/misc/dairy#almond-milk'>almond milk</a>, <a href='/misc/dairy#whole-milk'>whole milk</a>, etc. will all work in place of <a href='/misc/dairy#skim-milk'>skim milk</a>.
 
 - <a href='/misc/nuts#almonds'>Almond flour</a> (1 1/2 cup, 168 g) would work in place of <a href='/misc/grains#oats'>oat flour</a>.
@@ -89,41 +116,12 @@ Notes:
 - Optionally, fold in 1/2 cup (85 g) chopped <a href='/misc/nuts#walnuts'>walnuts</a> or chocolate chips.
 
 - |
-  To make it a <a href='/recipes/double-chocolate-banana-bread'>chocolate banana bread</a> instead, do the following
-  <ul>
-    <li>Use chocolate <a href='/misc/dairy#whey'>whey protein powder</a> instead of vanilla.</li>
-    <li>Reduce <a href='/misc/grains#oats'>oat flour</a> to 1 2/3 cups (150 g).
-      <ul>
-        <li>Or 1 1/4 cup (140 g) for <a href='/misc/nuts#almonds'>almond flour</a>.</li>
-      </ul>
-    </li>
-    <li>Add 1/2 cup (40 g) <a href='/misc/chocolate-benefits'>cocoa powder</a>, ideally sifted.</li>
-    <li>Optionally, fold in 1/2 cup (85 g) chocolate chips.</li>
-  </ul>
-- <img src='/assets/Food/Protein Powder/No Nut Protein Banana Bread/chocolate.jpg' alt='' class='instruction-image'>
-
-# - |
-#   COMPARE(
-#     "nonutproteinbananabread",
-#     "nonutproteinbananabreadchoc";
-
-#     "Regular<br><a href='/misc/fruit#banana'>Banana</a><br>Bread",
-#     "Chocolate<br><a href='/misc/fruit#banana'>Banana</a><br>Bread";
-
-#     "Calories",
-#     "Protein",
-#     "Fat",
-#     "Net Carbs",
-#     "Fiber"
-#   )
-
-- |
   You can also use <a href='/misc/dairy#casein'>vanilla casein protein powder</a> in place of <a href='/misc/dairy#whey'>whey</a>.  Keep the protein powder the same (2 1/2 scoops, 75 g), but increase the <a href='/misc/dairy#skim-milk'>milk</a> to 1/2 cup (120 g).<br><br>
 
   The raw batter will be a lot thicker, since <a href='/misc/dairy#casein'>casein</a> <a href='/misc/water-absorption'>absorbs much more liquid</a> than <a href='/misc/dairy#whey'>whey</a>.  It also may need another few minutes of baking time.
 
 - |
-  You can also use <a href='https://amzn.to/4aXnK21'>pea protein powder</a> in place of <a href='/misc/dairy#whey'>whey</a>.  Keep the protein powder the same (2 1/2 scoops, 75 g), but increase the <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> to 3/4 cup (240 g).<br><br>
+  You can also use <a href='https://amzn.to/4aXnK21'>unflavored pea protein powder</a> in place of <a href='/misc/dairy#whey'>whey</a>.  Keep the protein powder the same (2 1/2 scoops, 75 g), but increase the <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> to 3/4 cup (240 g).<br><br>
 
   The raw batter will be a bit thicker, since <a href='https://amzn.to/4aXnK21'>pea protein</a> <a href='/misc/water-absorption'>absorbs more liquid</a> than <a href='/misc/dairy#whey'>whey</a>.  It also may need another few minutes of baking time.
 ---
