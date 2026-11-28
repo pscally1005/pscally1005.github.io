@@ -53,10 +53,14 @@ tags:
 - chobani
 - sugar free vanilla greek yogurt
 - cookie butter
+- 2-ingredients
+- 2 ingredients
+- two-ingredients
+- two ingredients
 Description: |
-  <a href='https://www.instagram.com/reel/DTl2orMju4u/?cnvx=NTc4MTIwNjQ2YQ=='>This viral recipe</a> has been all over the internet lately. It's a 2 ingredient, no-bake, healthier, Japanese Yogurt Cheesecake made by pressing <a href='https://link.amazon/B0gu10Yu2'>Biscoff Cookies</a> into <a href='/misc/dairy#yogurt'>yogurt</a>, and letting it soften overnight!<br><br>
+  <a href='https://www.instagram.com/reel/DTl2orMju4u/?cnvx=NTc4MTIwNjQ2YQ=='>This viral recipe</a> has been all over the internet lately. It's a 2-ingredient, no-bake, Japanese yogurt cheesecake made by pressing <a href='https://link.amazon/B0gu10Yu2'>Biscoff Cookies</a> into <a href='/misc/dairy#yogurt'>yogurt</a> and letting them soften overnight!<br><br>
 
-  By using this <a href='https://amzn.to/43NZ2On'>sugar free vanilla Greek yogurt</a> as the base, this <a href='/recipes/healthier-dessert'>healthy dessert</a> is almost <a href='/misc/high-protein'>high in protein</a>, with 14 g of <a href='/misc/protein'>protein</a> in a 166 <a href='/misc/calories'>calorie</a> serving! It's also significantly lower in <a href='/misc/fats'>fat</a> and <a href='/misc/hidden-sugar'>added sugar</a> than traditional cheesecake!
+  By using this <a href='https://amzn.to/43NZ2On'>sugar free vanilla Greek yogurt</a> as the base, this <a href='/recipes/healthier-dessert'>healthy dessert</a> is almost <a href='/misc/high-protein'>high in protein</a>, with 15 g of <a href='/misc/protein'>protein</a> in a 166 <a href='/misc/calories'>calorie</a> serving! It's also significantly lower in <a href='/misc/fats'>fat</a> and <a href='/misc/hidden-sugar'>added sugar</a> than traditional cheesecake!
 Instructions:
 - Add your <a href='https://link.amazon/B0gu10Yu2'>biscoff</a> directly into the container of <a href='/misc/dairy#yogurt'>yogurt</a>.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Cheesecake/before.jpg' alt='' class='instruction-image'>
@@ -66,6 +70,6 @@ Instructions:
 
 - Stir gently before serving, if desired.
 Notes:
-- You may need to take a couple of spoonfuls of <a href='/misc/dairy#yogurt'>yogurt</a> out of the container to fit the <a href='https://link.amazon/B0gu10Yu2'>biscoff</a>.
+- Depending on the size of your <a href='/misc/dairy#yogurt'>yogurt</a> container, you may need to remove a couple spoonfuls of <a href='/misc/dairy#yogurt'>yogurt</a> to make room for the <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a>.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Cheesecake/ingredients.jpg' alt='' class='instruction-image'>
 ---

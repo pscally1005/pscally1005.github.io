@@ -54,6 +54,10 @@ tags:
 - sugar-free chocolate chips
 - chocolate chips
 - frozen cauliflower
+- two-ingredients
+- two ingredients
+- 2-ingredients
+- 2-ingredient
 Description: A new recipe just dropped that's shoving <a href='/misc/veggies#cauliflower'>cauliflower</a> into another place it doesn't belong. This time it's fudge, except it's actually delicious. With only steamed <a href='/misc/veggies#cauliflower'>cauliflower</a> and chocolate chips, you make a rich fudge that's lower in <a href='/misc/calories'>calories</a>, <a href='/misc/hidden-sugar'>sugar</a>, and <a href='/misc/fats'>fat</a>!
 Instructions:
 - Add <a href='/misc/veggies#cauliflower'>cauliflower</a> to a <a href='https://amzn.to/4zyFnzN'>medium glass bowl</a>. Cover with a plate, and microwave for 10 minutes.
@@ -67,22 +71,34 @@ Instructions:
 
 - Chill in the fridge overnight before cutting into 25 squares.
 - <img src='/assets/Food/Meme/Cauli Fudge/cut.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Meme/Cauli Fudge/plate.jpg' alt='' class='instruction-image'>
 Notes:
-- Either <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a> or regular chocolate chips will work here.
 - |
-  COMPARE(
-    "caulifudge",
-    "caulifudgesugar";
+  Adjust sweetness to taste by adding one of the following:
+  <ul>
+    <li>1 tsp (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>Liquid monk fruit</a></li>
+    <li>1 tsp (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>Pure granulated monk fruit</a></li>
+    <li>2 tbsp (<i>40 g</i>) <a href='/recipes/sugar-free-syrup'>Sugar free syrup</a>, <a href='/misc/natural-sweeteners#honey'>Honey</a>, or <a href='/misc/natural-sweeteners#maple-syrup'>Maple syrup</a></li>
+    <li>2 tbsp (<i>25 g</i>) <a href='https://amzn.to/4ceFnvP'>Granulated monk fruit</a> or <a href='https://amzn.to/4mzsH5p'>Allulose</a></li>
+  </ul>
 
-    "<a href='#recipe'>SF</a>",
-    "<a href='#notes'>Sugar</a>";
+- For some additional flavor, consider adding 2 tbsp (<i>10 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a>, 1 tsp (<i>5 g</i>) <a href='https://amzn.to/43MkDqr'>vanilla extract</a>, and 1/8 tsp (<i>0.75 g</i>) into the fudge batter, and a pinch of flaky salt on top.
 
-    "Calories",
-    "Protein",
-    "Fat",
-    "Net Carbs",
-    "Fiber",
-    "Added Sugar"
-  )
+- Either <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a> or regular chocolate chips will work here.
+# - |
+#   COMPARE(
+#     "caulifudge",
+#     "caulifudgesugar";
+
+#     "<a href='#recipe'>SF</a>",
+#     "<a href='#notes'>Sugar</a>";
+
+#     "Calories",
+#     "Protein",
+#     "Fat",
+#     "Net Carbs",
+#     "Fiber",
+#     "Added Sugar"
+#   )
 - <img src='/assets/Food/Meme/Cauli Fudge/ingredients.jpg' alt='' class='instruction-image'>
 ---

@@ -25,7 +25,13 @@ LINKS = {
         "soy marinated egg yolks",
         "soy marinated egg yolk",
         "soy cured eggs",
-        "soy cured egg"
+        "soy cured egg",
+        "soy-cured egg yolks",
+        "soy-cured egg yolk",
+        "soy-marinated egg yolks",
+        "soy-marinated egg yolk",
+        "soy-cured eggs",
+        "soy-cured egg"
     ],
     "/recipes/gluten-free-hot-pretzels": [
         "gluten free hot pretzels",

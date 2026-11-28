@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Soy Cured Egg Yolks
+title:  Soy-Cured Egg Yolks
 date:   2026-11-28 00:00:00 -0500
 categories:
 - Recipes
@@ -61,21 +61,21 @@ tags:
 - sushi
 - raw eggs
 Description: |
-  These soy cured egg yolks are simply just raw <a href='/misc/meat#eggs'>egg yolks</a> marinated in <a href='https://amzn.to/44VXByC'>soy sauce</a> for 24 hours. The result is creamy and jammy <a href='/misc/meat#eggs'>egg yolk</a> that's my new favorite topping to literally anything. I'm not exaggerating.<br><br>
+  These soy-cured egg yolks are simply raw <a href='/misc/meat#eggs'>egg yolks</a> marinated in <a href='https://amzn.to/44VXByC'>soy sauce</a> for 24 hours. The result is creamy, jammy <a href='/misc/meat#eggs'>egg yolk</a> that's my new favorite topping for literally anything. I'm not exaggerating. Toast, rice, soup, you name it, a soy-cured egg yolk is going on it.<br><br>
 
   For a similar recipe, check out my <a href='/misc/cooking-eggs#soy-marinated'>Soy Marinated Eggs</a>, which is a <a href='/misc/cooking-eggs#hard-boiled'>medium boiled egg</a> that's marinated in <a href='https://amzn.to/44VXByC'>soy sauce</a>.
 Instructions:
 - Add <a href='/misc/meat#eggs'>egg yolks</a> to a small shallow bowl. Add just enough <a href='https://amzn.to/44VXByC'>soy sauce</a> to cover the <a href='/misc/meat#eggs'>eggs</a>.
 - <img src='/assets/Food/Sides/Soy Cured/before.jpg' alt='' class='instruction-image'>
 
-- Add a paper towel on top, and lightly press it down to cover the <a href='/misc/meat#eggs'>eggs</a>.
+- Place a paper towel over the <a href='/misc/meat#yolks'>yolks</a>, and gently press it down so the <a href='https://amzn.to/44VXByC'>soy sauce</a> covers the <a href='/misc/meat#eggs'>yolks</a> completely.
 - <img src='/assets/Food/Sides/Soy Cured/covered.jpg' alt='' class='instruction-image'>
 
-- Let marinate for at least 24 hours in the fridge. Store them in the <a href='https://amzn.to/44VXByC'>soy sauce</a>.
+- Marinate for 24 hours in the refrigerator. Keep them refrigerated in the <a href='https://amzn.to/44VXByC'>soy sauce</a> until ready to serve.
 - <img src='/assets/Food/Sides/Soy Cured/after.jpg' alt='' class='instruction-image'>
 Notes:
-- I would recommend using pasteurized <a href='/misc/meat#eggs'>eggs</a> since you'll be consuming the <a href='/misc/meat#eggs'>yolks</a> raw.
+- You should use pasteurized <a href='/misc/meat#eggs'>eggs</a> since you'll be consuming the <a href='/misc/meat#eggs'>yolks</a> raw. Marinating in soy sauce does not eliminate the risk of Salmonella or other foodborne illness.
 
-- I used my leftover <a href='/misc/meat#egg-whites'>egg whites</a> in my <a href='/recipes/red-velvet-cheesecake'>High Protein Red Velvet Cheeseecake</a>. You can also make some scrambled egg whites.
+- I used my leftover <a href='/misc/meat#egg-whites'>egg whites</a> in my <a href='/recipes/red-velvet-cheesecake'>High Protein Red Velvet Cheesecake</a>. You can also make some scrambled egg whites.
 - <a href='/recipes/red-velvet-cheesecake'><img src='/assets/Food/Protein Powder/Red Velvet/cocver.jpg' alt='' class='instruction-image'></a>
 ---

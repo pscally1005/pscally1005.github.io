@@ -57,7 +57,10 @@ tags:
 - pure granulated monk fruit
 - unsweetened almond milk
 - cinnamon
-Description: Have you ever dreamed about getting nearly 100% of your daily value of <a href='/misc/fiber'>fiber</a> eating a 76 <a href='/misc/calories'>calorie</a> bowl of cookie dough? Well, then I'm here to satisfy your oddly specific dream with this <a href='/misc/fiber'>high fiber</a>, <a href='/misc/calories'>low calorie</a>, <a href='/misc/hidden-sugar'>sugar free</a> cookie dough!
+Description: |
+  Have you ever dreamed about getting nearly 100% of your daily value of <a href='/misc/fiber'>fiber</a> eating a 76 <a href='/misc/calories'>calorie</a> bowl of cookie dough? Well, then I'm here to satisfy your oddly specific dream with this <a href='/misc/fiber'>high fiber</a>, <a href='/misc/calories'>low calorie</a>, <a href='/misc/hidden-sugar'>sugar free</a> cookie dough!<br><br>
+
+  For another healthy cookie dough recipe, check out my <a href='/recipes/protein-spoon-cookie-dough'>Protein Cookie Dough to Eat with a Spoon</a>. You can even <a href='/recipes/protein-spoon-cookie-dough#fiber'>add fiber to it</a>!
 Instructions:
 - Mix together all ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>.
 Notes:
@@ -79,12 +82,15 @@ Notes:
     "Fat",
     "Net Carbs",
     "Fiber",
-    "Added Sugar"
+    "Added Sugar",
+    "Serving Size"
   )
 
 - |
   <div id='protein' class='table-of-contents-2'></div>
-  To make <a href='#recipe'>this</a> a <a href='/misc/protein'>protein</a> cookie dough, add 1 scoop (30 g) <a href='https://amzn.to/4llkGj5'>vanilla whey protein powder</a> and increase the <a href='/misc/dairy#almond-milk'>milk</a> from 2 tbsp (30 g) to 1/4 cup (60 g). Below is a comparison of the <a href='/misc/protein'>protein</a> version, both sugar-free and with <a href='/misc/hidden-sugar'>sugar</a>.
+  To make <a href='#recipe'>this</a> into a <a href='/misc/high-protein'>high-protein</a> cookie dough, add 1 scoop (30 g) <a href='https://amzn.to/4llkGj5'>vanilla whey protein powder</a> and increase the <a href='/misc/dairy#almond-milk'>milk</a> from 2 tbsp (30 g) to 1/4 cup (60 g).<br><br>
+
+  Below are the nutrition facts for each variation.
 - |
   COMPARE(
     "lowcalcookiedoughprotein",
@@ -98,7 +104,8 @@ Notes:
     "Fat",
     "Net Carbs",
     "Fiber",
-    "Added Sugar"
+    "Added Sugar",
+    "Serving Size"
   )
 - <img src='/assets/Food/Healthier Dessert/Low Cal Cookie Dough/protein.jpg' alt='' class='instruction-image'>
 ---

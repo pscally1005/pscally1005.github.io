@@ -60,10 +60,10 @@ tags:
 - onions
 - tzatziki
 - homemade tzatziki sauce
-Description: I hardly ever eat out, but when I do it tends to be Cava, because it's so cheap, pretty healthy, and very delicious. But what if it can be even cheaper and healthier? I'm recreating my Cava order today for a fraction of the <a href='/misc/costs'>cost</a>, and it may taste even better because of my <a href='/recipes/tzatziki'>Homemade Tzatziki</a>.
+Description: I hardly ever eat out, but when I do it tends to be Cava, because it's so cheap, pretty healthy, and very delicious. But what if it could be even cheaper and healthier? I'm recreating my Cava order today for a fraction of the <a href='/misc/costs'>cost</a>, and it may taste even better because of my <a href='/recipes/tzatziki'>Homemade Tzatziki</a>.
 Instructions:
 - |
-  Preheat a <a href='https://amzn.to/4rdR0HI'>large pan</a> over medium heat with <a href='/misc/olive-oil'>olive oil</a>. Cut your <a href='/misc/meat#chicken-breast'>chicken</a> into small cubes. Add to the pan, and cook for about 5 minutes, or until lightly browned and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> reaches <a href='https://amzn.to/4kmobG2'>160F</a>.<br><br>
+  Preheat a <a href='https://amzn.to/4rdR0HI'>large pan</a> over medium heat with <a href='/misc/olive-oil'>olive oil</a>. Cut your <a href='/misc/meat#chicken-breast'>chicken</a> into small, bitesized cubes. Add to the pan, and cook for about 5-7 minutes, or until lightly browned and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> reaches <a href='https://amzn.to/4kmobG2'>160F</a>.<br><br>
 
   Mix in paprika, garlic powder, onion powder, salt, pepper, and <a href='/misc/fruit#lemon-juice'>lemon juice</a>. Cook for an additional 30 seconds, until fragrant. Remove from the heat.
 - <img src='/assets/Food/Chicken/Cava/pan.png' alt='' class='instruction-image'>
@@ -110,6 +110,8 @@ Notes:
     <li>Crumbled <a href='/misc/dairy#feta'>feta</a></li>
   </ul><br>
 
-  This comes in at <b>$12.45</b> per bowl. <a href='#recipe'>My version</a> on the other hand costs <b>$5.21</b> per serving, nearly <b>2.5x cheaper</b>. <a href='#recipe'>My version</a> also has 414 <a href='/misc/calories'>calories</a> per serving, compard to Cava's 505.
+  This comes in at <b>$12.45</b> per bowl. <a href='#recipe'>My version</a> on the other hand costs <b>$5.21</b> per serving, <b>less than half the price</b>! <a href='#recipe'>My version</a> also has 414 <a href='/misc/calories'>calories</a> per serving, compard to Cava's 505.
 - <a href='https://cava.com/'><img src='/assets/Food/Chicken/Cava/cava1.png' alt='' class='larger-image'></a>
+
+- You can also keep the <a href='/recipes/tzatziki'>tzatziki</a> on the side, and add it on top when you're ready to eat. Adding the <a href='/recipes/tzatziki'>tzatziki</a> ahead of time could cause the <a href='/misc/veggies'>veggies</a> to get soggy.
 ---
