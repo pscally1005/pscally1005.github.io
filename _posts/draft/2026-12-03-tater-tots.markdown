@@ -22,7 +22,7 @@ vic: yes
 protein_bar: no
 beans: no
 permalink: /recipes/tater-tots
-image: /assets/Food/Finger Food/Tater Tots/cover.jpg
+image: /assets/Food/Finger Food/Tater Tots/no-bite.jpg
 file: tatertots
 servingSize: 1 tater tot (35 g)
 section1:
@@ -84,5 +84,9 @@ Instructions:
 - <img src='/assets/Food/Finger Food/Tater Tots/air-fry-before.jpg' alt='' class='instruction-image'>
 - <img src='/assets/Food/Finger Food/Tater Tots/air-fry-after.jpg' alt='' class='instruction-image'>
 Notes:
-- My 1,129 g of raw <a href='/misc/veggies#potato'>potatoes</a> weighed 1,112 g after boiling, and 1,050 g after removing the skins. <a href='#recipe'>This recipe</a> makes about 30 tater tots of 35 g each.
+- |
+  My 1,129 g of raw <a href='/misc/veggies#potato'>potatoes</a> weighed 1,112 g after boiling, and 1,050 g after removing the skins. <a href='#recipe'>This recipe</a> makes about 30 tater tots of 35 g each before cooking.<br><br>
+
+  Each tater tot will lose about half its weight upon <a href='https://amzn.to/3FuWETp'>air frying</a>, so the cooked weight goes from approximately 35 g to 17 g.
+- <img src='/assets/Food/Finger Food/Tater Tots/bite.jpg' alt='' class='instruction-image'>
 ---
