@@ -1,31 +1,31 @@
 Nutrient,Amount,Unit,DV
-Calories,32,,
-"Vitamin A, RAE",55.99,mcg,6 %
-"Carotene, alpha",23.78,mcg,
-"Carotene, beta",612.15,mcg,
-"Cryptoxanthin, beta",0.36,mcg,
-"Lutein + zeaxanthin",66.13,mcg,
+Calories,31,,
+"Vitamin A, RAE",56,mcg,6 %
+"Carotene, alpha",24,mcg,
+"Carotene, beta",612,mcg,
+"Cryptoxanthin, beta",0,mcg,
+"Lutein + zeaxanthin",66,mcg,
 "Lycopene",0,mcg,
-"Retinol",2.16,mcg,
-"Thiamin [Vitamin B1]",0.027,mg,2 %
-"Riboflavin [Vitamin B2]",0.035,mg,3 %
-"Niacin [Vitamin B3]",0.83,mg,5 %
-"Pantothenic acid [Vitamin B5]",0.144,mg,3 %
+"Retinol",2,mcg,
+"Thiamin [Vitamin B1]",0.025,mg,2 %
+"Riboflavin [Vitamin B2]",0.036,mg,3 %
+"Niacin [Vitamin B3]",0.826,mg,5 %
+"Pantothenic acid [Vitamin B5]",0.143,mg,3 %
 "Vitamin B6",0.067,mg,4 %
 "Vitamin B12 [Cobalamin]",0.12,mcg,5 %
 "Vitamin B12, added",0,mcg,
-"Folate, DFE [Vitamin B9]",5.61,mcg,1 %
-"Folate, food",5.61,mcg,
+"Folate, DFE [Vitamin B9]",6,mcg,2 %
+"Folate, food",6,mcg,
 "Folic acid",0,mcg,
-"Vitamin C [Ascorbic acid]",0.9,mg,1 %
-"Vitamin D",0.04,mcg,0 %
-"Vitamin E (alpha-tocopherol)",0.13,mg,1 %
+"Vitamin C [Ascorbic acid]",1,mg,1 %
+"Vitamin D",0,mcg,0 %
+"Vitamin E (alpha-tocopherol)",0.12,mg,1 %
 "Vitamin E, added",0,mg,
-"Tocopherol, alpha",0.13,mg,
+"Tocopherol, alpha",0.12,mg,
 "Tocopherol, beta",0,mg,
 "Tocopherol, delta",0,mg,
 "Tocopherol, gamma",0.02,mg,
-"Tocotrienol, alpha",0.01,mg,
+"Tocotrienol, alpha",0.02,mg,
 "Tocotrienol, beta",0,mg,
 "Tocotrienol, delta",0,mg,
 "Tocotrienol, gamma",0.04,mg,
@@ -35,113 +35,114 @@ Calories,32,,
 "Dihydrophylloquinone",0,mcg,
 "Betaine",0.7,mg,
 "Biotin [Vitamin B7]",0,mcg,0 %
-"Choline",6.5,mg,1 %
-"Calcium",18.45,mg,1 %
+"Choline",6.4,mg,1 %
+"Calcium",18,mg,1 %
 "Copper",0.04,mg,4 %
 "Fluoride",0,mcg,
 "Iodine",0,mcg,0 %
-"Iron",0.28,mg,2 %
-"Magnesium",9.88,mg,2 %
-"Manganese",0.21,mg,9 %
-"Phosphorus",32.84,mg,3 %
-"Potassium",45.23,mg,1 %
-"Selenium",2.43,mcg,4 %
-"Sodium",57.74,mg,3 %
+"Iron",0.29,mg,2 %
+"Magnesium",10,mg,2 %
+"Manganese",0.208,mg,9 %
+"Phosphorus",33,mg,3 %
+"Potassium",45,mg,1 %
+"Selenium",2.42,mcg,4 %
+"Sodium",58,mg,3 %
 "Zinc",0.35,mg,3 %
-"Protein",2.32,g,5 %
-"Alanine",0.129,g,
-"Arginine",0.155,g,
-"Aspartic acid",0.204,g,
-"Cystine",0.022,g,
-"Cysteine",0,g,
-"Glutamic acid",0.35,g,
-"Glycine",0.114,g,
-"Histidine",0.06,g,5 %
-"Hydroxyproline",0.02,g,
-"Isoleucine",0.093,g,6 %
+"Protein",2.31,g,5 %
+"Histidine",0.061,g,5 %
+"Isoleucine",0.094,g,6 %
 "Leucine",0.173,g,5 %
 "Lysine",0.175,g,6 %
 "Methionine",0.06,g,
 "Phenylalanine",0.085,g,
-"Proline",0.093,g,
-"Serine",0.092,g,
-"Threonine",0.093,g,6 %
+"Threonine",0.094,g,6 %
 "Tryptophan",0.024,g,6 %
-"Tyrosine",0.074,g,
 "Valine",0.1,g,5 %
-"Phenylalanine + Tyrosine",0.159,g,6 %
-"Methionine + Cysteine",0.06,g,4 %
-"Carbohydrate",3.34,g,1 %
-"Fiber",0.6,g,2 %
-"Starch",2.24,g,
+"Phenylalanine + Tyrosine",0.16,g,6 %
+"Methionine + Cysteine",0.082,g,5 %
+"Arginine",0.154,g,
+"Cystine",0.022,g,
+"Cysteine",0,g,
+"Glutamic acid",0.349,g,
+"Glycine",0.114,g,
+"Proline",0.094,g,
+"Tyrosine",0.075,g,
+"Alanine",0.13,g,
+"Aspartic acid",0.203,g,
+"Hydroxyproline",0.02,g,
+"Lysine to arginine ratio",1.14,,
+"Carbohydrate",3.3,g,1 %
+"Fiber",0.59,g,2 %
+"Starch",2.18,g,
 "Sugars",0.34,g,
+"Sugars, added",0,g,0 %
 "Fructose",0.02,g,
 "Galactose",0,g,
 "Glucose",0.04,g,
 "Lactose",0,g,
 "Maltose",0,g,
 "Sucrose",0.04,g,
-"Net carbs",2.74,g,
-"0.01 g",0.24 g,undefined,20.17
-"Fat",1.134,g,1 %
+"Net carbs",2.71,g,
+"Fat",1.131,g,1 %
 "Saturated fatty acids",0.264,g,1 %
-"Butanoic acid",0,g,
-"Decanoic acid",0.001,g,
-"Docosanoic acid",0,g,
-"Dodecanoic acid",0.001,g,
-"Eicosanoic acid",0.001,g,
-"Heptadecanoic acid",0.002,g,
-"Hexadecanoic acid",0.169,g,
-"Hexanoic acid",0,g,
-"Octadecanoic acid",0.059,g,
-"Octanoic acid",0,g,
-"Pentadecanoic acid",0.001,g,
-"Tetracosanoic acid",0.001,g,
-"Tetradecanoic acid",0.01,g,
-"Tridecanoic acid",0,g,
+"Butanoic acid [Butyric acid]",0,g,
+"Hexanoic acid [Caproic acid]",0,g,
+"Octanoic acid [Caprylic acid]",0,g,
+"Decanoic acid [Capric acid]",0.001,g,
+"Dodecanoic acid [Lauric acid]",0.001,g,
+"Tridecanoic acid [Tridecylic acid]",0,g,
+"Tetradecanoic acid [Myristic acid]",0.01,g,
+"Pentadecanoic acid [Pentadecylic acid]",0.001,g,
+"Hexadecanoic acid [Palmitic acid]",0.169,g,
+"Heptadecanoic acid [Margaric acid]",0.002,g,
+"Octadecanoic acid [Stearic acid]",0.058,g,
+"Eicosanoic acid [Arachidic acid]",0.002,g,
+"Docosanoic acid [Behenic acid]",0.001,g,
+"Tetracosanoic acid [Lignoceric acid]",0.001,g,
 "Monounsaturated fatty acids",0.409,g,
-"Cis-hexadecenoic acid",0.026,g,
-"Cis-octadecenoic acid",0.271,g,
+"Tetradecenoic acid [mostly myristoleic acid]",0.001,g,
+"Pentadecenoic acid",0,g,
+"Hexadecenoic acid [mostly palmitoleic acid]",0.028,g,
+"Cis-hexadecenoic acid [Palmitoleic acid]",0.026,g,
+"Trans-hexadecenoic acid [Palmitelaidic acid]",0.001,g,
+"Heptadecenoic acid",0.001,g,
+"Octadecenoic acid [mostly oleic acid]",0.283,g,
+"Cis-octadecenoic acid [mostly oleic acid]",0.27,g,
+"Trans-octadecenoic acid",0.007,g,
+"Eicosenoic acid [mostly gondoic acid]",0.003,g,
 "Docosenoic acid",0,g,
 "Docosenoic cis acid",0,g,
 "Docosenoic trans acid",0,g,
-"Eicosenoic acid",0.003,g,
-"Heptadecenoic acid",0.001,g,
-"Hexadecenoic acid",0.028,g,
-"Octadecenoic acid",0.283,g,
-"Pentadecenoic acid",0,g,
-"Tetracosenoic cis acid",0.001,g,
-"Tetradecenoic acid",0.001,g,
-"Trans-hexadecenoic acid",0.001,g,
-"Trans-octadecenoic acid",0.007,g,
+"Tetracosenoic cis acid [Nervonic acid]",0.001,g,
 "Polyunsaturated fatty acids",0.333,g,
-"α-linolenic acid n-3 (ALA)",0.01,g,
-"γ-linolenic acid n-6 (GLA)",0,g,
-"Cis,cis-eicosadienoic n-6 acid",0.001,g,
-"Linoleic acid n-6 (LA)",0.24,g,
-"Docosahexaenoic n-3 acid (DHA)",0.001,g,
-"Docosapentaenoic n-3 acid (DPA)",0.001,g,
-"Docosatetraenoic acid",0.002,g,
-"Eicosadienoic acid",0.001,g,
-"Eicosadienoic n-3 acid",0,g,
-"Eicosadienoic n-6 acid",0.001,g,
-"Eicosapentaenoic n-3 acid (EPA)",0,g,
-"Eicosatetraenoic acid",0.011,g,
-"Octadecadienoic CLAs acid",0.001,g,
-"Octadecadienoic acid",0.255,g,
-"Octadecatetraenoic acid",0,g,
-"Octadecatrienoic acid",0.045,g,
+"Octadecadienoic acid [mostly linoleic acid]",0.254,g,
+"Linoleic acid n-6 (LA)",0.244,g,
+"Octadecadienoic CLAs acid [Conjugated linoleic acid]",0.001,g,
 "Trans-octadecadienoic acid",0.003,g,
-"Trans-octadecatrienoic acid",0,g,
+"Octadecatrienoic acid [mostly α-linolenic acid]",0.046,g,
+"α-linolenic acid n-3 (ALA)",0.013,g,
+"γ-linolenic acid n-6 (GLA)",0.001,g,
+"Octadecatrienoic acid, mixed isomers",0,g,
+"Octadecatetraenoic acid [Stearidonic acid (SDA)]",0,g,
+"Cis,cis-eicosadienoic n-6 acid",0.001,g,
+"Eicosatrienoic acid",0.001,g,
+"Eicosatrienoic n-3 acid (ETE)",0,g,
+"Dihomo-γ-linolenic acid n-6 (DGLA)",0.001,g,
+"Eicosatetraenoic acid [mostly arachidonic acid]",0.011,g,
+"Eicosapentaenoic n-3 acid (EPA)",0,g,
+"Docosatetraenoic acid [mostly adrenic acid]",0.002,g,
+"Docosapentaenoic n-3 acid (DPA)",0.001,g,
+"Docosahexaenoic n-3 acid (DHA)",0.001,g,
 "Fatty acids, total trans",0.011,g,
 "Fatty acids, total trans-monoenoic",0.008,g,
 "Fatty acids, total trans-polyenoic",0.003,g,
-"Beta-sitosterol",0.76,mg,
-"Cholesterol",7.26,mg,2 %
-"Phytosterols",1.09,mg,
-"Stigmasterol",0.08,mg,
+"Beta-sitosterol",1,mg,
+"Cholesterol",7,mg,2 %
+"Phytosterols",1,mg,
+"Stigmasterol",0,mg,
 "Alcohol, ethyl",0,g,
 "Ash",0.24,g,
 "Caffeine",0,mg,
+"Serine",0.092,g,
 "Theobromine",0,mg,
-"Water",20.2,g,
+"Water",20.19,g,
