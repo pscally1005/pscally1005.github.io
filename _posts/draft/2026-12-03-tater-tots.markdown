@@ -34,9 +34,9 @@ start4:
 section4:
 start5:
 section5:
-Prep: 42
+Prep: 30
 Rest: 30
-Cook: 18
+Cook: 30
 Source1: https://m.youtube.com/watch?t=40&v=qGb2rObZC7k&feature=youtu.be
 Source2:
 Source3:
@@ -80,8 +80,9 @@ Instructions:
 - The next day, transfer all frozen potato cubes to an airtight bag. Store in the freezer.
 - <img src='/assets/Food/Finger Food/Tater Tots/bag.jpg' alt='' class='instruction-image'>
 
-- To heat, <a href='https://amzn.to/3FuWETp'>air fry</a> at 360F for 18 minutes from frozen with a <a href='https://link.amazon/B00fjxkKE'>spray of oil</a>.
-- <img src='/assets/Food/Finger Food/Tater Tots/air-fry.jpg' alt='' class='instruction-image'>
+- To heat, <a href='https://amzn.to/3FuWETp'>air fry</a> from frozen with a small <a href='https://link.amazon/B00fjxkKE'>spray of oil</a> at 360F for about 30 minutes (flipping halfway), until golden brown.
+- <img src='/assets/Food/Finger Food/Tater Tots/air-fry-before.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Finger Food/Tater Tots/air-fry-after.jpg' alt='' class='instruction-image'>
 Notes:
 - My 1,129 g of raw <a href='/misc/veggies#potato'>potatoes</a> weighed 1,112 g after boiling, and 1,050 g after removing the skins. <a href='#recipe'>This recipe</a> makes about 30 tater tots of 35 g each.
 ---

@@ -22,9 +22,9 @@ vic: no
 protein_bar: no
 beans: no
 permalink: /recipes/tofu-brookie
-image: /assets/Food/Healthier Dessert/Tofu Brookie/cover.jpg
+image: /assets/Food/Healthier Dessert/Tofu Brookie/bite.jpg
 file: tofubrookie
-servingSize: 1 brookie (71 g)
+servingSize: 1 brookie (65 g)
 section1: Brownie Layer
 start2: Tofu, Silken
 section2: Cookie Layer
@@ -102,4 +102,5 @@ Notes:
     "Fiber",
     "Added Sugar"
   )
+- <img src='/assets/Food/Healthier Dessert/Tofu Brookie/no-bite.jpg' alt='' class='instruction-image'>
 ---
