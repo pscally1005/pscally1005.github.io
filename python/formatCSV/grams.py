@@ -68,7 +68,7 @@ def grams(food, mass, vol):
     elif vol == "7 oz" or vol == "7 oz can":
         m = "198"
     elif vol == "8 oz" or vol == "1/2 lb":
-        m = "226"
+        m = "227"
     elif vol == "2/3 lb":
         m = "302"
     elif vol == "12 oz" or vol == "3/4 lb":

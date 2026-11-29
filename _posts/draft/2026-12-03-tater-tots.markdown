@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Air Fryer Frozen Tater Tots
-date:   2026-11-24 00:00:00 -0500
+date:   2026-11-29 00:00:00 -0500
 categories:
 - Recipes
 - Finger Foods
@@ -24,7 +24,7 @@ beans: no
 permalink: /recipes/tater-tots
 image: /assets/Food/Finger Food/Tater Tots/cover.jpg
 file: tatertots
-servingSize: 1 tater tot (TODO g)
+servingSize: 1 tater tot (35 g)
 section1:
 start2:
 section2:
@@ -34,7 +34,7 @@ start4:
 section4:
 start5:
 section5:
-Prep: 30
+Prep: 42
 Rest: 30
 Cook: 18
 Source1: https://m.youtube.com/watch?t=40&v=qGb2rObZC7k&feature=youtu.be
@@ -51,18 +51,28 @@ tags:
 - air fried
 - meal prep
 - frozen
+- mashed potatoes
+- french fries
+- potato masher
+- box grater
+- pro home cooks
 Description: |
     The <a href='https://amzn.to/3FuWETp'>air fryer</a> is the king of heating up frozen food. But instead of <a href='/misc/processed-foods'>ultra processed</a> frozen <a href='/misc/fake-healthy-foods'>junk food</a>, you can make your own homemade frozen food that's ready at a moment's notice.<br><br>
-    
+
     These crispy and fluffy tater tots are simple to make, store indefinitely in the freezer, and skip out on the deep frying, keeping them <a href='/misc/fats'>fat free</a> and lower in <a href='/misc/calories'>calories</a>!<br><br>
 
     For other <a href='https://amzn.to/3FuWETp'>air fryer</a> frozen meal prep recipes, check out my <a href='/recipes/chicken-nuggets'>Freezer Chicken Nuggets</a> and <a href='/recipes/broccoli-fries'>Air Fryer Broccoli Fries</a>!
 Instructions:
-- Cut the <a href='/misc/veggies#potato'>potatoes</a> in half, and add to a large pot of cold water. Bring to a boil over high heat, and cook for about 10-15 minutes, or until knife tender. Drain the <a href='/misc/veggies#potato'>potatoes</a>, and let them cool completely.
-- <img src='/assets/Food/Finger Food/Tater Tots/boiled.jpg' alt='' class='instruction-image'>
+- Cut the <a href='/misc/veggies#potato'>potatoes</a> in half, and add to a large pot of cold water. Bring to a boil over high heat, and cook for about 15 minutes, or until tender when lightly pierced with a knife. Drain the <a href='/misc/veggies#potato'>potatoes</a>, and let them cool completely.
+# - <img src='/assets/Food/Finger Food/Tater Tots/raw.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Finger Food/Tater Tots/knife.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Finger Food/Tater Tots/cooked.jpg' alt='' class='instruction-image'>
 
-- Remove the skins from the <a href='/misc/veggies#potato'>potatoes</a> with a knife. Grate the <a href='/misc/veggies#potato'>potatoes</a> using a <a href='https://link.amazon/B0axrUhKN'>box grater</a> or <a href='https://amzn.to/4q0AUjI'>food processor</a>.
-- <img src='/assets/Food/Finger Food/Tater Tots/grated.jpg' alt='' class='instruction-image'>
+- Remove the skins from the <a href='/misc/veggies#potato'>potatoes</a> with a knife.
+- <img src='/assets/Food/Finger Food/Tater Tots/peeled.jpg' alt='' class='instruction-image'>
+
+- Grate the <a href='/misc/veggies#potato'>potatoes</a> using a <a href='https://link.amazon/B0axrUhKN'>box grater</a> or <a href='https://amzn.to/4q0AUjI'>food processor</a>. You can also use a <a href='https://amzn.to/4r5boL0'>potato masher</a> in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>. Mix with salt until evely distributed.
+- <img src='/assets/Food/Finger Food/Tater Tots/bowl.jpg' alt='' class='instruction-image'>
 
 - Firmly press the <a href='/misc/veggies#potato'>potatoes</a> into a <a href='https://link.amazon/B0g8FnFc3'>silicone ice cube mold</a>, and freeze overnight.
 - <img src='/assets/Food/Finger Food/Tater Tots/ice-cube.jpg' alt='' class='instruction-image'>
@@ -70,8 +80,8 @@ Instructions:
 - The next day, transfer all frozen potato cubes to an airtight bag. Store in the freezer.
 - <img src='/assets/Food/Finger Food/Tater Tots/bag.jpg' alt='' class='instruction-image'>
 
-- To heat, <a href='https://amzn.to/3FuWETp'>air fry</a> at 360F for 18 minutes from frozen with a <a href='https://link.amazon/B00fjxkKE'>spray of oil</a>. Sprinkle with salt after <a href='https://amzn.to/3FuWETp'>air frying</a>.
+- To heat, <a href='https://amzn.to/3FuWETp'>air fry</a> at 360F for 18 minutes from frozen with a <a href='https://link.amazon/B00fjxkKE'>spray of oil</a>.
 - <img src='/assets/Food/Finger Food/Tater Tots/air-fry.jpg' alt='' class='instruction-image'>
 Notes:
-- My TODO g of raw <a href='/misc/veggies#potato'>potatoes</a> weighed TODO g after boiling, and TODO g after removing the skins. <a href='#recipe'>This recipe</a> makes about TODO tater tots of TODO g each.
+- My 1,129 g of raw <a href='/misc/veggies#potato'>potatoes</a> weighed 1,112 g after boiling, and 1,050 g after removing the skins. <a href='#recipe'>This recipe</a> makes about 30 tater tots of 35 g each.
 ---

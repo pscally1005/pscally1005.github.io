@@ -539,7 +539,7 @@ def vol_from_mass(food, mass, vol):
             v = "6 oz"
         elif mass == "198":
             v = "7 oz"
-        elif mass == "226":
+        elif mass == "226" or mass == "227":
             v = "8 oz"
         elif mass == "255":
             v = "9 oz"

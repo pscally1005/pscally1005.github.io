@@ -1,5 +1,5 @@
 Nutrient,Amount,Unit,DV
-Calories,36,,
+Calories,30,,
 "Vitamin A, RAE",0,mcg,0 %
 "Carotene, alpha",0,mcg,
 "Carotene, beta",0,mcg,
@@ -7,41 +7,41 @@ Calories,36,,
 "Lutein + zeaxanthin",2,mcg,
 "Lycopene",0,mcg,
 "Retinol",0,mcg,
-"Thiamin [Vitamin B1]",0.038,mg,3 %
-"Riboflavin [Vitamin B2]",0.015,mg,1 %
-"Niacin [Vitamin B3]",0.477,mg,3 %
-"Pantothenic acid [Vitamin B5]",0.139,mg,3 %
-"Vitamin B6",0.159,mg,9 %
+"Thiamin [Vitamin B1]",0.031,mg,3 %
+"Riboflavin [Vitamin B2]",0.012,mg,1 %
+"Niacin [Vitamin B3]",0.39,mg,2 %
+"Pantothenic acid [Vitamin B5]",0.113,mg,2 %
+"Vitamin B6",0.13,mg,8 %
 "Vitamin B12 [Cobalamin]",0,mcg,0 %
-"Folate, DFE [Vitamin B9]",6,mcg,2 %
-"Folate, food",6,mcg,
+"Folate, DFE [Vitamin B9]",5,mcg,1 %
+"Folate, food",5,mcg,
 "Folic acid",0,mcg,
-"Vitamin C [Ascorbic acid]",2.6,mg,3 %
+"Vitamin C [Ascorbic acid]",2.1,mg,2 %
 "Vitamin D",0,mcg,0 %
 "Vitamin E (alpha-tocopherol)",0,mg,0 %
 "Tocopherol, alpha",0,mg,
 "Tocopherol, beta",0,mg,
 "Tocopherol, delta",0,mg,
 "Tocopherol, gamma",0,mg,
-"Vitamin K",0.8,mcg,1 %
-"Vitamin K1 [Phylloquinone]",0.8,mcg,
+"Vitamin K",0.7,mcg,1 %
+"Vitamin K1 [Phylloquinone]",0.7,mcg,
 "Dihydrophylloquinone",0,mcg,
 "Betaine",0.1,mg,
 "Biotin [Vitamin B7]",0,mcg,0 %
-"Choline",5.8,mg,1 %
-"Calcium",6,mg,0 %
-"Copper",0.05,mg,6 %
+"Choline",4.7,mg,1 %
+"Calcium",5,mg,0 %
+"Copper",0.04,mg,4 %
 "Fluoride",0,mcg,
 "Iodine",0,mcg,0 %
-"Iron",0.4,mg,2 %
-"Magnesium",11,mg,3 %
-"Manganese",0.073,mg,3 %
-"Phosphorus",25,mg,2 %
-"Potassium",192,mg,4 %
-"Selenium",0.18,mcg,0 %
-"Sodium",213,mg,9 %
-"Zinc",0.13,mg,1 %
-"Protein",0.99,g,2 %
+"Iron",0.32,mg,2 %
+"Magnesium",9,mg,2 %
+"Manganese",0.06,mg,3 %
+"Phosphorus",21,mg,2 %
+"Potassium",157,mg,3 %
+"Selenium",0.15,mcg,0 %
+"Sodium",227,mg,10 %
+"Zinc",0.11,mg,1 %
+"Protein",0.81,g,2 %
 "Histidine",0,g,0 %
 "Isoleucine",0,g,0 %
 "Leucine",0,g,0 %
@@ -63,36 +63,36 @@ Calories,36,,
 "Alanine",0,g,
 "Aspartic acid",0,g,
 "Hydroxyproline",0,g,
-"Carbohydrate",8.33,g,3 %
-"Fiber",0.6,g,2 %
-"Starch",7.32,g,
-"Sugars",0.29,g,
+"Carbohydrate",6.8,g,2 %
+"Fiber",0.49,g,2 %
+"Starch",5.97,g,
+"Sugars",0.23,g,
 "Sugars, added",0,g,0 %
-"Fructose",0.11,g,
+"Fructose",0.09,g,
 "Galactose",0,g,
-"Glucose",0.12,g,
+"Glucose",0.09,g,
 "Lactose",0,g,
 "Maltose",0,g,
-"Sucrose",0.06,g,
-"Net carbs",7.73,g,
-"Fat",0.037,g,0 %
-"Saturated fatty acids",0.012,g,0 %
+"Sucrose",0.05,g,
+"Net carbs",6.31,g,
+"Fat",0.03,g,0 %
+"Saturated fatty acids",0.01,g,0 %
 "Butanoic acid [Butyric acid]",0,g,
 "Hexanoic acid [Caproic acid]",0,g,
 "Octanoic acid [Caprylic acid]",0,g,
 "Decanoic acid [Capric acid]",0,g,
 "Dodecanoic acid [Lauric acid]",0.001,g,
 "Tetradecanoic acid [Myristic acid]",0,g,
-"Hexadecanoic acid [Palmitic acid]",0.007,g,
+"Hexadecanoic acid [Palmitic acid]",0.006,g,
 "Octadecanoic acid [Stearic acid]",0.002,g,
 "Monounsaturated fatty acids",0.001,g,
 "Hexadecenoic acid [mostly palmitoleic acid]",0,g,
 "Octadecenoic acid [mostly oleic acid]",0,g,
 "Eicosenoic acid [mostly gondoic acid]",0,g,
 "Docosenoic acid",0,g,
-"Polyunsaturated fatty acids",0.02,g,
-"Octadecadienoic acid [mostly linoleic acid]",0.015,g,
-"Octadecatrienoic acid [mostly α-linolenic acid]",0.005,g,
+"Polyunsaturated fatty acids",0.016,g,
+"Octadecadienoic acid [mostly linoleic acid]",0.012,g,
+"Octadecatrienoic acid [mostly α-linolenic acid]",0.004,g,
 "Octadecatetraenoic acid [Stearidonic acid (SDA)]",0,g,
 "Eicosatetraenoic acid [mostly arachidonic acid]",0,g,
 "Eicosapentaenoic n-3 acid (EPA)",0,g,
@@ -102,8 +102,8 @@ Calories,36,,
 "Cholesterol",0,mg,0 %
 "Phytosterols",2,mg,
 "Alcohol, ethyl",0,g,
-"Ash",0.52,g,
+"Ash",0.43,g,
 "Caffeine",0,mg,
 "Serine",0,g,
 "Theobromine",0,mg,
-"Water",36.25,g,
+"Water",29.57,g,
