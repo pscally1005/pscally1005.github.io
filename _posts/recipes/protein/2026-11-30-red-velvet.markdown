@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  High Protein Red Velvet Cheesecake
-date:   2026-11-28 00:00:00 -0500
+date:   2026-11-30 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
@@ -15,7 +14,7 @@ pesto: no
 soup_stew: no
 salad: no
 dressing: no
-brownie: no
+brownie: yes
 cookie: no
 copycat: no
 vic: no
