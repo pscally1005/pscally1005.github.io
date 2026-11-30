@@ -1417,7 +1417,9 @@ def grams(food, mass, vol):
 
     # Potatoes
     elif food == "Potato":
-        if vol == "4 large" or vol == "4 potato large":
+        if vol == "4 medium" or vol == "4 potato medium":
+            m = "1129"
+        elif vol == "4 large" or vol == "4 potato large":
             m = "1476"
 
     # Sweet potatoes

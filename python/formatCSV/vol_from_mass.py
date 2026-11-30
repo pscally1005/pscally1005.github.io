@@ -1314,7 +1314,9 @@ def vol_from_mass(food, mass, vol):
 
     # Potatoes
     elif food == "Potato":
-        if mass == "1476":
+        if mass == "1129":
+            v = "4 medium"
+        elif mass == "1476":
             v = "4 large"
 
     # Sweet potatoes
