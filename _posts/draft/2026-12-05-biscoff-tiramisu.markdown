@@ -22,7 +22,7 @@ vic: no
 protein_bar: no
 beans: no
 permalink: /recipes/biscoff-tiramisu
-image: /assets/Food/Healthier Dessert/Biscoff Tiramisu/cover.jpg
+image: /assets/Food/Healthier Dessert/Biscoff Tiramisu/spoon-biscoff.png
 file: biscofftiramisu
 servingSize: 1 slice (112 g)
 section1:
@@ -68,6 +68,7 @@ Description: |
 
   For the original recipe, check out the <a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a>. Or for another healthy tiramisu recipe, check out my <a href='/recipes/tiramisu'>No Bake Homemade Tiramisù</a>!
 Instructions:
+- <img src='/assets/Food/Healthier Dessert/Biscoff Cheesecake/ingredients.jpg' alt='' class='instruction-image'>
 - Place your <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a> in the base of a <a href='https://amzn.to/3YY2H9q'>9" square pan</a>.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/biscoff.jpg' alt='' class='instruction-image'>
 
@@ -81,4 +82,5 @@ Instructions:
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cut.jpg' alt='' class='instruction-image'>
 Notes:
 - Optionally mix 1/2 tsp (0.6 g) <a href='https://amzn.to/4xSFbds'>espresso powder</a> into the <a href='/misc/dairy#yogurt'>yogurt</a> if you want the tiramisu to have a more traditional <a href='/misc/caffeine'>coffee</a> taste.
+- <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/no-spoon.jpg' alt='' class='instruction-image'>
 ---
