@@ -73,7 +73,18 @@ LINKS = {
         "two ingredient cheesecake",
         "biscoff yogurt cheesecake",
         "biscoff cheesecake",
-        "japanese yogurt cheesecake"
+        "japanese yogurt cheesecake",
+        "viral biscoff yogurt cheesecake",
+        "viral biscoff cheesecake"
+    ],
+    "/recipes/biscoff-tiramisu": [
+        "3 ingredient tiramisu",
+        "three ingredient tiramisu",
+        "biscoff yogurt tiramisu",
+        "biscoff tiramisu",
+        "japanese yogurt tiramisu",
+        "viral biscoff yogurt tiramisu",
+        "viral biscoff tiramisu"
     ],
     "/recipes/banana-coconut-cookies": [
         "banana coconut rum cookies",
@@ -9482,6 +9493,10 @@ EXCLUDED_PHRASES = [
     "chocolate banana bread instead",
     'about 12" long',
     "potato cubes",
+    "want the tiramisu",
+    "tiramisu variant",
+    "another healthy tiramisu",
+    "tiramisu version",
     "dip the boiled",
     "power greens",
     "boiled pretzels",
@@ -11828,7 +11843,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-10")):
+            if not file.startswith(("2026-12-09")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 

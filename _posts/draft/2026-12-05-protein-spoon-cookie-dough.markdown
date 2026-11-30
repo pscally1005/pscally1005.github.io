@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Protein Cookie Dough to Eat with a Spoon
-date:   2026-11-28 00:00:00 -0500
+date:   2026-11-30 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder

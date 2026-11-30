@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  High Protein Reese's Lava Cake
-date:   2026-10-30 00:00:00 -0500
+date:   2026-11-30 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
@@ -62,7 +62,7 @@ tags:
 - sugar-free
 - sugar free
 - whey protein powder
-Description: With a chocolate cake exterior, gooey peanut butter center, and a creamy chocolate frosting, this <a href='/misc/high-protein'>high protein</a> lava cake is the ultimate healthy <a href='https://amzn.to/4rwHsZL'>Reese's</a>-inspired dessert, and is sure to satisfy your <a href='/misc/hidden-sugar'>sugar</a> cravings. Each cake packs over 50 g of <a href='/misc/protein'>protein</a> into under 400 <a href='/misc/calories'>calories</a>, as well as having no <a href='/misc/hidden-sugar'>added sugar</a> and 10 g of <a href='/misc/fiber'>fiber</a>.
+Description: With a chocolate cake exterior, gooey peanut butter center, and a creamy chocolate frosting, this <a href='/misc/high-protein'>high protein</a> <a href='https://amzn.to/4rwHsZL'>Reese's</a>-inspired lava cake is the ultimate healthy dessert for <a href='/misc/chocolate-benefits'>chocolate</a> and <a href='/recipes/natural-peanut-butter</a>peanut butter</a> lovers. Each cake packs over 50 g of <a href='/misc/protein'>protein</a> into under 400 <a href='/misc/calories'>calories</a>, with 10 g of <a href='/misc/fiber'>fiber</a> and <a href='/misc/hidden-sugar'>added sugar</a>.
 Instructions:
 - Mix together <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> to form a thick dough. Shape into a ball, and freeze for 30 minutes.
 - <img src='/assets/Food/Protein Powder/Lava Cake/filling.jpg' alt='' class='instruction-image'>

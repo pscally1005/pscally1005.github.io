@@ -53,29 +53,34 @@ tags:
 - chobani
 - sugar free vanilla greek yogurt
 - cookie butter
-- 2-ingredients
-- 2 ingredients
+- 3-ingredients
+- 3 ingredients
 - two-ingredients
 - two ingredients
 - tiramisù
 - tiramisu
 - no-bake
 - no bake
-Description: After the success of the Viral Biscoff Yogurt Cheesecake, I knew I had to make a tiramisu variant. I'm simply adding biscoff to the base of a pan, covering it with a layer of yogurt, and topping that with cocoa powder. This lower sugar, lower fat, and higher fiber dessert is delicious, under 100 calories per slice, and is made in under 10 minutes!
-Instructions:
-- Line a 9" square pan with parchment paper.
+Description: |
+  After the success of the <a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a>, I knew I had to make a tiramisu version. I'm simply adding <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a> to the base of a pan, covering them with a layer of <a href='/misc/dairy#yogurt'>Greek yogurt</a>, and topping that with <a href='/misc/chocolate-benefits'>cocoa powder</a>.<br><br>
 
-- Place your Biscoff cookies in the base of the pan.
+  This lower <a href='/misc/hidden-sugar'>sugar</a>, lower <a href='/misc/fats'>fat</a>, and higher <a href='/misc/protein'>protein</a> <a href='/recipes/healthier-dessert'>dessert</a> is delicious, under 100 <a href='/misc/calories'>calories</a> per slice with nearly 9 g of <a href='/misc/protein'>protein</a>, and is made in under 10 minutes!<br><br>
+
+  For the original recipe, check out the <a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a. Or for another healthy tiramisu recipe, check out my <a href='/recipes/tiramisu'>No Bake Homemade Tiramisù</a>!
+Instructions:
+- Line a <a href='https://amzn.to/3YY2H9q'>9" square pan</a> with parchment paper.
+
+- Place your <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a> in the base of the pan.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cookies.jpg' alt='' class='instruction-image'>
 
-- Add yogurt on top of the cookies.
+- Add <a href='/misc/dairy#yogurt'>yogurt</a> on top of the cookies.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/yogurt.jpg' alt='' class='instruction-image'>
 
-- Use a sifter to dust the top with cocoa powder. Wide the edges of the pan with a damp paper towel to clean off the excess cocoa.
+- Use a sifter to dust the top with <a href='/misc/chocolate-benefits'>cocoa powder</a>. Wipe the edges of the pan with a damp paper towel to clean off the excess <a href='/misc/chocolate-benefits'>cocoa</a>.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cocoa.jpg' alt='' class='instruction-image'>
 
 - Cover with aluminum foil, and chill in the fridge overnight before cutting into 9 squares.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cut.jpg' alt='' class='instruction-image'>
 Notes:
-- Optionally mix 1/2 tsp (0.6 g) espresso powder into the yogurt if you want to tiramisu to have a more traditional coffee taste.
+- Optionally mix 1/2 tsp (0.6 g) <a href='https://amzn.to/4xSFbds'>espresso powder</a> into the <a href='/misc/dairy#yogurt'>yogurt</a> if you want the tiramisu to have a more traditional <a href='/misc/caffeine'>coffee</a> taste.
 ---
