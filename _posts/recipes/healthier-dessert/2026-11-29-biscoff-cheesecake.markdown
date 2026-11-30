@@ -56,6 +56,9 @@ tags:
 - 2 ingredients
 - two-ingredients
 - two ingredients
+- no-bake
+- no bake
+- cheesecake
 Description: |
   <a href='https://www.instagram.com/reel/DTl2orMju4u/?cnvx=NTc4MTIwNjQ2YQ=='>This viral recipe</a> has been all over the internet lately. It's a 2-ingredient, no-bake, Japanese yogurt cheesecake made by pressing <a href='https://link.amazon/B0gu10Yu2'>Biscoff Cookies</a> into <a href='/misc/dairy#yogurt'>yogurt</a> and letting them soften overnight!<br><br>
 
