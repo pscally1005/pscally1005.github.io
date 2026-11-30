@@ -24,7 +24,7 @@ beans: no
 permalink: /recipes/biscoff-tiramisu
 image: /assets/Food/Healthier Dessert/Biscoff Tiramisu/cover.jpg
 file: biscofftiramisu
-servingSize: 1 slice (113 g)
+servingSize: 1 slice (112 g)
 section1:
 start2:
 section2:
@@ -66,17 +66,15 @@ Description: |
 
   This lower <a href='/misc/hidden-sugar'>sugar</a>, lower <a href='/misc/fats'>fat</a>, and higher <a href='/misc/protein'>protein</a> <a href='/recipes/healthier-dessert'>dessert</a> is delicious, under 100 <a href='/misc/calories'>calories</a> per slice with nearly 9 g of <a href='/misc/protein'>protein</a>, and is made in under 10 minutes!<br><br>
 
-  For the original recipe, check out the <a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a. Or for another healthy tiramisu recipe, check out my <a href='/recipes/tiramisu'>No Bake Homemade Tiramisù</a>!
+  For the original recipe, check out the <a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a>. Or for another healthy tiramisu recipe, check out my <a href='/recipes/tiramisu'>No Bake Homemade Tiramisù</a>!
 Instructions:
-- Line a <a href='https://amzn.to/3YY2H9q'>9" square pan</a> with parchment paper.
-
-- Place your <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a> in the base of the pan.
-- <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cookies.jpg' alt='' class='instruction-image'>
+- Place your <a href='https://link.amazon/B0gu10Yu2'>Biscoff cookies</a> in the base of a <a href='https://amzn.to/3YY2H9q'>9" square pan</a>.
+- <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/biscoff.jpg' alt='' class='instruction-image'>
 
 - Add <a href='/misc/dairy#yogurt'>yogurt</a> on top of the cookies.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/yogurt.jpg' alt='' class='instruction-image'>
 
-- Use a sifter to dust the top with <a href='/misc/chocolate-benefits'>cocoa powder</a>. Wipe the edges of the pan with a damp paper towel to clean off the excess <a href='/misc/chocolate-benefits'>cocoa</a>.
+- Use a <a href='https://amzn.to/4q2FwWu'>sifter</a> to dust the top with <a href='/misc/chocolate-benefits'>cocoa powder</a>. Wipe the edges of the pan with a damp paper towel to clean off the excess <a href='/misc/chocolate-benefits'>cocoa</a>.
 - <img src='/assets/Food/Healthier Dessert/Biscoff Tiramisu/cocoa.jpg' alt='' class='instruction-image'>
 
 - Cover with aluminum foil, and chill in the fridge overnight before cutting into 9 squares.

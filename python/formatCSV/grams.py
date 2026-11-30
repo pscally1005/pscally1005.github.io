@@ -2499,6 +2499,8 @@ def grams(food, mass, vol):
             m = "7.75"
         elif vol == "2 cookie" or vol == "2 cookies":
             m = "15.5"
+        elif vol == "12 cookie" or vol == "12 cookies":
+            m = "93"
         elif vol == "13 cookie" or vol == "13 cookies":
             m = "100"
 

@@ -2211,6 +2211,8 @@ def vol_from_mass(food, mass, vol):
             v = "1 cookie"
         elif mass == "15.5":
             v = "2 cookie"
+        elif mass == "93":
+            v = "12 cookie"
         elif mass == "100" or mass == "100.75":
             v = "13 cookie"
 

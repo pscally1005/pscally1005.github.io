@@ -1,5 +1,5 @@
 Nutrient,Amount,Unit,DV
-Calories,95,,
+Calories,91,,
 "Vitamin A, RAE",1,mcg,0 %
 "Carotene, alpha",0,mcg,
 "Carotene, beta",0,mcg,
@@ -28,10 +28,10 @@ Calories,95,,
 "Manganese",0.052,mg,2 %
 "Phosphorus",145,mg,12 %
 "Potassium",159,mg,3 %
-"Selenium",49.66,mcg,90 %
+"Selenium",46.61,mcg,85 %
 "Sodium",36,mg,2 %
 "Zinc",0.6,mg,5 %
-"Protein",8.65,g,17 %
+"Protein",8.6,g,17 %
 "Histidine",0.223,g,20 %
 "Isoleucine",0.403,g,26 %
 "Leucine",0.784,g,23 %
@@ -54,13 +54,13 @@ Calories,95,,
 "Aspartic acid",0.574,g,
 "Hydroxyproline",0,g,
 "Lysine to arginine ratio",2.23,,
-"Carbohydrate",12.15,g,4 %
+"Carbohydrate",11.54,g,4 %
 "Fiber",0.41,g,1 %
-"Sugars",4.35,g,
-"Sugars, added",4.33,g,9 %
-"Net carbs",11.74,g,
-"Fat",2.712,g,3 %
-"Saturated fatty acids",0.93,g,5 %
+"Sugars",4.02,g,
+"Sugars, added",4,g,8 %
+"Net carbs",11.13,g,
+"Fat",2.546,g,3 %
+"Saturated fatty acids",0.875,g,4 %
 "Monounsaturated fatty acids",0.104,g,
 "Polyunsaturated fatty acids",0.017,g,
 "Eicosapentaenoic n-3 acid (EPA)",0,g,

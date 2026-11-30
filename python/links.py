@@ -8255,7 +8255,8 @@ LINKS = {
         "fine mesh strainer",
         "mesh strainer",
         "sift",
-        "strain"
+        "strain",
+        "sifter"
     ],
     "https://amzn.to/49ZXQcQ": [
         "spider"
