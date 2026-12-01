@@ -66,6 +66,8 @@ Description: |
 Instructions:
 - Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until a thick dough forms. Top with <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>, and eat!
 Notes:
+- If your <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> is unsweetened and unsalted, I would recommend adding 1/4 tsp (1.25 g) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> and 1/16 tsp (0.375 g) salt to the cookie dough.
+
 - Any kind of <a href='/misc/dairy#almond-milk'>milk</a> will work here, such as <a href='/misc/dairy#almond-milk'>almond milk</a>, <a href='/misc/dairy#skim-milk'>skim milk</a>, <a href='/misc/dairy#whole-milk'>whole milk</a>, etc.
 
 - Alternatively, you can use <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a> or regular chocolate chips (1 tbsp, 15 g) instead of <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>.
