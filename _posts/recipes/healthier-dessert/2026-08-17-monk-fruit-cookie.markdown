@@ -62,7 +62,7 @@ tags:
 Description: |
   Delicious <a href='/cookies'>cookies</a> made without <a href='/misc/hidden-sugar'>sugar</a> and <a href='/misc/dairy#butter'>butter</a>?<br><br>
 
-  Want more <a href='/misc/protein'>protein</a>? Use <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> or <a href='/misc/dairy#casein'>casein protein</a>.<br><br>
+  Want more <a href='/misc/protein'>protein</a>? Use <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> or <a href='/misc/dairy#casein'>casein protein</a>.<br><br>
 
   <a href='/misc/fats'>Healthy fats</a>? Use <a href='/misc/nuts#almonds'>almond flour</a>.<br><br>
 
@@ -87,7 +87,7 @@ Notes:
 
 - <b>Oatmeal Raisin</b> - cinnamon (1/2 tsp, 1.5 g), <a href='/misc/grains#oats'>oat flour</a> (1 1/3 cup, 120 g), and <a href='/misc/fruit#raisins'>raisins</a> (1/4 cup, 40 g).
 
-- <b>Peanut Chocolate</b> - <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> (1 cup, 92 g), omit the salt, and chopped <a href='/recipes/monkfruit-chocolate-chunks'>sugar free chocolate</a> (1/4 cup, 45 g).
+- <b>Peanut Chocolate</b> - <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> (1 cup, 92 g), omit the salt, and chopped <a href='/recipes/monkfruit-chocolate-chunks'>sugar free chocolate</a> (1/4 cup, 45 g).
 
 - <b>Almond</b> - <a href='https://amzn.to/4khDgIM'>almond extract</a> (1/2 tsp, 2.5 g), and <a href='/misc/nuts#almonds'>almond flour</a> (1 cup, 112 g).
 

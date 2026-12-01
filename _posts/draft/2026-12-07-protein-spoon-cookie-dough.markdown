@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Protein Cookie Dough to Eat with a Spoon
-date:   2026-11-30 00:00:00 -0500
+date:   2026-12-01 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
@@ -24,7 +24,7 @@ beans: no
 permalink: /recipes/protein-spoon-cookie-dough
 image: /assets/Food/Protein Powder/Protein Spoon Cookie Dough/cover.jpg
 file: proteinspooncookiedough
-servingSize: 1 bowl (93 g)
+servingSize: 1 bowl (108 g)
 section1:
 start2:
 section2:
@@ -38,7 +38,7 @@ Prep: 5
 Rest:
 Cook:
 Source1: https://www.instagram.com/reels/DfAPyEyuQ9-/
-Source2:
+Source2: https://www.poormanprotein.com/recipes/low-cal-cookie-dough
 Source3:
 Source4:
 Source5:
@@ -60,12 +60,11 @@ tags:
 - unsweetened vanilla almond milk
 - vic
 Description: |
-  This <a href='/misc/high-protein'>high-protein</a> cookie dough can be enjoyed by the spoonful without you feeling guilty about it. This single serving bowl is made in under 5 minutes, and contains 37 g of <a href='/misc/protein'>protein</a> per 268 <a href='/misc/calories'>calories</a>.<br><br>
+  This <a href='/misc/high-protein'>high-protein</a> cookie dough can be enjoyed by the spoonful without you feeling guilty about it. This single serving bowl is made in under 5 minutes, and contains 37 g of <a href='/misc/protein'>protein</a> per 271 <a href='/misc/calories'>calories</a>.<br><br>
 
   For an even lower <a href='/misc/calories'>calorie</a> cookie dough, check out my <a href='/recipes/low-cal-cookie-dough'>76 Calorie Cookie Dough</a>. You can even <a href='/recipes/low-cal-cookie-dough#protein'>add protein to it</a>!
 Instructions:
-- Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until a thick dough forms. Top with <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>, and eat!
-- <img src='/assets/Food/Protein Powder/Protein Spoon Cookie Dough/bowl.jpg' alt='' class='instruction-image'>
+- Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until a thick dough forms. Top with <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>, and eat!
 Notes:
 - Any kind of <a href='/misc/dairy#almond-milk'>milk</a> will work here, such as <a href='/misc/dairy#almond-milk'>almond milk</a>, <a href='/misc/dairy#skim-milk'>skim milk</a>, <a href='/misc/dairy#whole-milk'>whole milk</a>, etc.
 
@@ -91,9 +90,7 @@ Notes:
 
 - |
   <div id='fiber' class='table-of-contents-2'></div>
-  To make <a href='#recipe'>this</a> into a <a href='/misc/fiber'>high-fiber</a> cookie dough, add 2 tbsp (18 g) <a href='https://link.amazon/B04N3ngTi'>oat fiber</a> and increase the <a href='/misc/dairy#almond-milk'>milk</a> from 2 tbsp (30 g) to 1/4 cup (60 g).<br><br>
-
-  Below are the nutrition facts for each variation.
+  To make <a href='#recipe'>this</a> into a <a href='/misc/fiber'>high-fiber</a> cookie dough, add 2 tbsp (18 g) <a href='https://link.amazon/B04N3ngTi'>oat fiber</a> and double the <a href='/misc/dairy#almond-milk'>milk</a> from 3 tbsp (45 g) to 6 tbsp (90 g). Below are the nutrition facts for each variation.
 - |
   COMPARE(
     "proteinspooncookiedoughfiber",

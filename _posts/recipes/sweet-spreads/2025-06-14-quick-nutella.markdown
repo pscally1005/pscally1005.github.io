@@ -55,7 +55,7 @@ tags:
 Description: |
   If you want just one serving of a delicious chocolate spread that has no <a href='/misc/hidden-sugar'>added sugar</a>, then look no further. Though you could absolutely scale it up and store a larger batch in the fridge of healthy <a href='/misc/fake-healthy-foods#nutella'>nutella</a>.<br><br>
 
-  <a href='https://amzn.to/4sgDH9S'>Powdered peanut butter</a> as a base provides <a href='/misc/nuts#peanuts'>peanut</a> flavor and <a href='/misc/protein'>protein</a> for minimal <a href='/misc/calories'>calories</a>, while <a href='https://amzn.to/4rhYDwh'>carob powder</a> gives it that rich and slightly sweet chocolate taste. This easy <a href='/misc/fake-healthy-foods#nutella'>Nutella</a> substitute is perfect on <a href='/recipes/ww-bread'>toast</a>, in <a href='/recipes/crepe'>crepes</a>, or as a dip for <a href='/misc/fruit'>fruit</a>.<br><br>
+  <a href='https://link.amazon/B00O6lMNe'>Powdered peanut butter</a> as a base provides <a href='/misc/nuts#peanuts'>peanut</a> flavor and <a href='/misc/protein'>protein</a> for minimal <a href='/misc/calories'>calories</a>, while <a href='https://amzn.to/4rhYDwh'>carob powder</a> gives it that rich and slightly sweet chocolate taste. This easy <a href='/misc/fake-healthy-foods#nutella'>Nutella</a> substitute is perfect on <a href='/recipes/ww-bread'>toast</a>, in <a href='/recipes/crepe'>crepes</a>, or as a dip for <a href='/misc/fruit'>fruit</a>.<br><br>
 
   For other <a href='/copycat'>copycat</a> <a href='/misc/fake-healthy-foods#nutella'>Nutella</a> recipes, check out my <a href='/recipes/nutella'>Roasted Hazelnut Nutella</a>, <a href='/recipes/protein-nutella'>Protein Copycat Nutella</a>, and <a href='/recipes/chickpea-nutella'>No Nut Chickpea Nutella</a>!
 Instructions:

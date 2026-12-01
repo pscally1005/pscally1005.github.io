@@ -57,7 +57,7 @@ Description: These oatmeal cookies are a healthier alternative to the classic ch
 Instructions:
 - In a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, mash your <a href='/misc/fruit#banana'>banana</a> with the back of a fork, until smooth
 
-- To the bowl, add your <a href='/misc/natural-sweeteners#honey'>honey</a>, <a href='https://amzn.to/43MkDqr'>vanilla</a>, baking powder, cinnamon, salt, and <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>.  Mix with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until fully combined
+- To the bowl, add your <a href='/misc/natural-sweeteners#honey'>honey</a>, <a href='https://amzn.to/43MkDqr'>vanilla</a>, baking powder, cinnamon, salt, and <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>.  Mix with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until fully combined
 
 - Fold in the <a href='/misc/grains#oats'>rolled oats</a> and chocolate chips (minis preferred).  Chill the dough in the fridge for 30 minutes, so the <a href='/misc/grains#oats'>oats</a> can absorb the moisture
 - <img src='/assets/Food/Healthier Dessert/Oatmeal Chip/bowl.jpg' alt='' class='instruction-image'>
@@ -74,5 +74,5 @@ Notes:
 
 - Optionally, add 1/4 tsp <a href='https://amzn.to/4gl7OK1'>butter extract</a>
 
-- <a href='/misc/nuts#coconut'>Coconut flour</a> or <a href='/misc/grains#oats'>oat flour</a> will work in place of <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>
+- <a href='/misc/nuts#coconut'>Coconut flour</a> or <a href='/misc/grains#oats'>oat flour</a> will work in place of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>
 ---

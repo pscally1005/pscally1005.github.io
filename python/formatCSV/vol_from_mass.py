@@ -629,6 +629,8 @@ def vol_from_mass(food, mass, vol):
             v = "9 tbsp"
         elif mass == "150":
             v = "1/2 cup + 2 tbsp"
+        elif mass == "157.5":
+            v = "10 1/2 tbsp"
         elif mass == "160":
             v = "2/3 cup"
         elif mass == "180":

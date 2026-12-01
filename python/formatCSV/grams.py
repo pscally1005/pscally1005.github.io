@@ -620,6 +620,8 @@ def grams(food, mass, vol):
             m = "135"
         elif vol == "10 tbsp" or vol == "1/2 cup + 2 tbsp":
             m = "150"
+        elif vol == "10 1/2 tbsp":
+            m = "157.5"
         elif vol == "2/3 cup":
             m = "160"
         elif vol == "3/4 cup" or vol == "12 tbsp":

@@ -7833,7 +7833,7 @@ LINKS = {
     "https://amzn.to/45wOzIv": [
         "liquid stevia"
     ],
-    "https://amzn.to/4sgDH9S": [
+    "https://link.amazon/B00O6lMNe": [
         "powdered peanut butter",
         "peanut flour",
         "powdered peanuts"
@@ -9492,6 +9492,7 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate banana bread instead",
+    "invert the cake",
     'about 12" long',
     "potato cubes",
     "want the tiramisu",
@@ -9641,8 +9642,8 @@ EXCLUDED_PHRASES = [
     "cost per gram",
     "tried quite a few protein bars",
     "a protein bar would be",
-    "brownie-inspired",
-    "brownie inspired",
+    # "brownie-inspired",
+    # "brownie inspired",
     "criterion for a protein bar",
     "spread the",
     "protein bar base",

@@ -64,7 +64,7 @@ Instructions:
 
 - Beat in the <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, <a href='https://amzn.to/43MkDqr'>vanilla</a>, cinnamon, baking powder, and salt on low speed
 
-- Lightly fold in the <a href='https://amzn.to/4rhYDwh'>carob powder</a> and <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, trying to deflate the mixture as little as possible
+- Lightly fold in the <a href='https://amzn.to/4rhYDwh'>carob powder</a> and <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, trying to deflate the mixture as little as possible
 - <img src='/assets/Food/Healthier Dessert/Chocolate cloud/bowl.jpg' alt='' class='instruction-image'>
 
 - Transfer the raw batter to the pan
@@ -76,7 +76,7 @@ Instructions:
 - Slice into 9 bars, and store in the fridge. I wouldn't recommend freezing these
 - <img src='/assets/Food/Healthier Dessert/Chocolate cloud/sliced.jpg' alt='' class='instruction-image'>
 Notes:
-- If you want a frosting, may I suggest using my <a href='/recipes/quick-nutella'>Quick Nutella</a>, which is made with similar ingredients (<a href='https://amzn.to/4rhYDwh'>carob powder</a> and <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>).  A triple batch of the <a href='/recipes/quick-nutella'>Single Serving Quick Nutella</a> should do the trick
+- If you want a frosting, may I suggest using my <a href='/recipes/quick-nutella'>Quick Nutella</a>, which is made with similar ingredients (<a href='https://amzn.to/4rhYDwh'>carob powder</a> and <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>).  A triple batch of the <a href='/recipes/quick-nutella'>Single Serving Quick Nutella</a> should do the trick
 - |
   COMPARE(
     "choccloud",

@@ -55,7 +55,7 @@ tags:
 Description: |
   After making <a href='/misc/homemade-yogurt'>homemade yogurt</a> the other day, I was left with a bunch of <a href='/misc/homemade-yogurt'>leftover liquid whey</a>. Wanting to use it up all at once, I created these <a href='/protein-bar'>protein bars</a>.<br><br>
 
-  They have a base of <a href='/misc/homemade-yogurt'>liquid whey</a>, are sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, and get their <a href='/misc/protein'>protein</a> from <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> and <a href='/misc/dairy#casein'>casein protein powder</a>.<br><br>
+  They have a base of <a href='/misc/homemade-yogurt'>liquid whey</a>, are sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, and get their <a href='/misc/protein'>protein</a> from <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#casein'>casein protein powder</a>.<br><br>
 
   The result is 12 <a href='/protein-bar'>protein bars</a> each with 13 g of <a href='/misc/protein'>protein</a> in just over 100 <a href='/misc/calories'>calories</a>. They also have 5 g of <a href='/misc/fiber'>fiber</a> each, are low in <a href='/misc/fats'>fat</a>, and contain no <a href='/misc/hidden-sugar'>added sugar</a>.
 Instructions:
@@ -63,7 +63,7 @@ Instructions:
 
 - Beat your <a href='/misc/meat#eggs'>egg</a> in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>. Whisk in the wet ingredients - liquid whey, <a href='/recipes/sugar-free-syrup'>sugar free syrup</a>, <a href='https://amzn.to/43MkDqr'>vanilla extract</a>, and <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>
 
-- Using a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>, stir in all the dry ingredients - <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='/misc/psyllium-husk'>psyllium husk</a>, baking powder, cinnamon, and salt
+- Using a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>, stir in all the dry ingredients - <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='/misc/psyllium-husk'>psyllium husk</a>, baking powder, cinnamon, and salt
 
 - Let the batter rest in the bowl for about 10 minutes for the <a href='/misc/psyllium-husk'>psyllium</a> to thicken the batter
 - <img src='/assets/Food/Protein Powder/Discard Whey Protein Bars/bowl.jpg' alt='' class='instruction-image'>

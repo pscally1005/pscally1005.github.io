@@ -70,7 +70,7 @@ Instructions:
 
 - In a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, whisk together all the wet ingredients until well combined - <a href='/recipes/pumpkin-puree'>pumpkin puree</a>, <a href='/recipes/natural-peanut-butter'>nut butter</a>, <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, and water (or <a href='/misc/dairy#skim-milk'>milk</a>)
 
-- In a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, whisk together all the dry ingredients until well combined - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#whey'>whey protein</a>, <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, <a href='/misc/seeds#chia-seeds'>chia seeds</a>, baking powder, cinnamon, baking soda, <a href='/misc/veggies#ginger'>ginger</a>, salt, and nutmeg
+- In a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, whisk together all the dry ingredients until well combined - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#whey'>whey protein</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='/misc/seeds#chia-seeds'>chia seeds</a>, baking powder, cinnamon, baking soda, <a href='/misc/veggies#ginger'>ginger</a>, salt, and nutmeg
 
 - Add the dry ingredients to the wet, and mix until just fully combined.  Transfer the batter to the pan
 
@@ -79,5 +79,5 @@ Instructions:
 Notes:
 - I've used 1 tsp (5 g) of <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> here as my sweetener, but other good options are 1 tsp (5 g) <a href='https://amzn.to/45wOzIv'>liquid stevia</a>, 2 tbsp (40 g) <a href='/misc/natural-sweeteners#honey'>honey</a>/<a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a>/<a href='/recipes/sugar-free-syrup'>sugar free syrup</a>, or 2 tbsp (25 g) <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a>
 
-- Note that my <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> is unsalted and unsweetened.  If yours is salted, either halve or omit the salt
+- Note that my <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> is unsalted and unsweetened.  If yours is salted, either halve or omit the salt
 ---

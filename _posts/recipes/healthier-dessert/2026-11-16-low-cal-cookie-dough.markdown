@@ -37,7 +37,7 @@ Prep: 5
 Rest:
 Cook:
 Source1: https://s.samsungfood.com/cC4su
-Source2:
+Source2: https://www.poormanprotein.com/recipes/protein-spoon-cookie-dough
 Source3:
 Source4:
 Source5:
@@ -88,9 +88,7 @@ Notes:
 
 - |
   <div id='protein' class='table-of-contents-2'></div>
-  To make <a href='#recipe'>this</a> into a <a href='/misc/high-protein'>high-protein</a> cookie dough, add 1 scoop (30 g) <a href='https://amzn.to/4llkGj5'>vanilla whey protein powder</a> and increase the <a href='/misc/dairy#almond-milk'>milk</a> from 2 tbsp (30 g) to 1/4 cup (60 g).<br><br>
-
-  Below are the nutrition facts for each variation.
+  To make <a href='#recipe'>this</a> into a <a href='/misc/high-protein'>high-protein</a> cookie dough, add 1 scoop (30 g) <a href='https://amzn.to/4llkGj5'>vanilla whey protein powder</a> and increase the <a href='/misc/dairy#almond-milk'>milk</a> from 2 tbsp (30 g) to 1/4 cup (60 g). Below are the nutrition facts for each variation.
 - |
   COMPARE(
     "lowcalcookiedoughprotein",

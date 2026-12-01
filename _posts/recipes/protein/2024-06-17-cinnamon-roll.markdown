@@ -75,7 +75,7 @@ Instructions:
 
 - <a href='https://amzn.to/3FuWETp'>Air fry</a> the cinnamon rolls cut side down at 350F for about 8 minutes, or until lightly golden brown and slightly crispy
 
-- Meanwhile, prepare the glaze by mixing together the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> (<a href='/misc/dairy#skim-milk'>milk</a>, <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, <a href='/misc/olive-oil'>oil</a>, and cinnamon)
+- Meanwhile, prepare the glaze by mixing together the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> (<a href='/misc/dairy#skim-milk'>milk</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='/misc/olive-oil'>oil</a>, and cinnamon)
 
 - Dollop the glaze on top of the baked cinnamon rolls, and enjoy
 - <img src='/assets/Food/Breakfast/Cinnamon Roll/cinnamon-roll-8.jpg' alt='' class='instruction-image'>

@@ -77,7 +77,7 @@ Instructions:
 - Slightly wet your fingers, and flatten each cookie as thin as possible. It's okay if they touch a little bit, since they won't be baking. Freeze to fully harden, about 2 hours
 - <img src='/assets/Food/Protein Powder/Nice Cream/nice-cream-3.jpg' alt='' class='instruction-image'>
 
-- In a <a href='https://amzn.to/4q0AUjI'>food processor</a>, combine the ice cream ingredients - frozen <a href='/misc/fruit#banana'>bananas</a>, frozen <a href='/misc/fruit'>fruit</a> (<a href='/misc/fruit#mangos'>mangos</a> or <a href='/misc/fruit#blueberries'>berries</a> work well), and <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>. Process until you have an ice cream like texture
+- In a <a href='https://amzn.to/4q0AUjI'>food processor</a>, combine the ice cream ingredients - frozen <a href='/misc/fruit#banana'>bananas</a>, frozen <a href='/misc/fruit'>fruit</a> (<a href='/misc/fruit#mangos'>mangos</a> or <a href='/misc/fruit#blueberries'>berries</a> work well), and <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>. Process until you have an ice cream like texture
 - <img src='/assets/Food/Protein Powder/Nice Cream/nice-cream-5.jpg' alt='' class='instruction-image'>
 
 - Take 2 cookies and a scoop of ice cream (about 50 g). Make into a sandwich, and wrap in aluminum foil. Store ice cream sandwiches in the freezer. Makes 12 sandwiches. Work quickly, the cookies thaw fast since they're so thin. Put the cookies back in freezer if needed

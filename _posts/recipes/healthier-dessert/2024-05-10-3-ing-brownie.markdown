@@ -73,7 +73,7 @@ Instructions:
 Notes:
 - Choose <a href='/misc/fruit#banana'>bananas</a> that are as brown and soft as possible for the sweetest <a href='/brownies'>brownies</a>. I've used <a href='/recipes/natural-peanut-butter'>natural peanut butter</a> here, but any other <a href='/recipes/natural-peanut-butter'>natural nut or seed butter</a> will work, like <a href='/misc/nuts#almonds'>almond butter</a> or <a href='/misc/seeds#sunflower-seeds'>sunflower seed butter</a>. <a href='/recipes/apple-spread'>No Sugar Added Apple Spread</a> or <a href='/misc/fruit#apple'>unsweetened applesauce</a> would also work in place of <a href='/misc/fruit#banana'>bananas</a>
 
-- Using <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> in place of <a href='/misc/chocolate-benefits'>cocoa powder</a> would probably work to make it a <a href='/brownies'>blondie</a> instead and add more <a href='/misc/protein'>protein</a>, but I haven't personally tried it yet
+- Using <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> in place of <a href='/misc/chocolate-benefits'>cocoa powder</a> would probably work to make it a <a href='/brownies'>blondie</a> instead and add more <a href='/misc/protein'>protein</a>, but I haven't personally tried it yet
 
 - Optionally, mix in some other flavors. You can use 1 tsp (5 g) <a href='https://amzn.to/43MkDqr'>vanilla</a> (or almond) extract, 1/4 tsp (1.5 g) salt, 2 tsp (5 g) cinnamon, or 1/3 cup (60 g) of mix-ins (chocolate chips, chopped <a href='/misc/nuts'>nuts</a>, <a href='/misc/fruit#raisins'>raisins</a>, etc.). For a cakier <a href='/brownies'>brownie</a>, add a 1/2 tsp (2.4 g) of baking powder
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  High Protein Reese's Lava Cake
-date:   2026-11-30 00:00:00 -0500
+date:   2026-12-01 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
@@ -22,9 +22,9 @@ vic: no
 protein_bar: no
 beans: no
 permalink: /recipes/lava-cake
-image: /assets/Food/Protein Powder/Lava Cake/cover.jpg
+image: /assets/Food/Protein Powder/Lava Cake/bite.jpg
 file: lava
-servingSize: 1 cake (~TODO g)
+servingSize: 1 cake
 section1: Filling
 start2: Whey protein powder, vanilla
 section2: Cake
@@ -62,28 +62,31 @@ tags:
 - sugar-free
 - sugar free
 - whey protein powder
-Description: With a chocolate cake exterior, gooey peanut butter center, and a creamy chocolate frosting, this <a href='/misc/high-protein'>high protein</a> <a href='https://amzn.to/4rwHsZL'>Reese's</a>-inspired lava cake is the ultimate healthy dessert for <a href='/misc/chocolate-benefits'>chocolate</a> and <a href='/recipes/natural-peanut-butter</a>peanut butter</a> lovers. Each cake packs over 50 g of <a href='/misc/protein'>protein</a> into under 400 <a href='/misc/calories'>calories</a>, with 10 g of <a href='/misc/fiber'>fiber</a> and <a href='/misc/hidden-sugar'>added sugar</a>.
+Description: With a chocolate cake exterior, gooey peanut butter center, and a creamy chocolate frosting, this <a href='/misc/high-protein'>high protein</a> <a href='https://amzn.to/4rwHsZL'>Reese's</a>-inspired lava cake is the ultimate healthy dessert for <a href='/misc/chocolate-benefits'>chocolate</a> and <a href='/recipes/natural-peanut-butter'>peanut butter</a> lovers. Each cake packs over 50 g of <a href='/misc/protein'>protein</a> in 400 <a href='/misc/calories'>calories</a>, with 10 g of <a href='/misc/fiber'>fiber</a> and no <a href='/misc/hidden-sugar'>added sugar</a>.
 Instructions:
-- Mix together <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a> and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> to form a thick dough. Shape into a ball, and freeze for 30 minutes.
+- Mix together <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> to form a thick dough. Shape into a ball, and freeze for 30 minutes.
 - <img src='/assets/Food/Protein Powder/Lava Cake/filling.jpg' alt='' class='instruction-image'>
 
-- Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, <a href='https://amzn.to/4sgDH9S'>powdered peanut butter</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>, baking powder, <a href='/misc/dairy#almond-milk'>almond milk</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a>.
+- Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>, baking powder, <a href='/misc/dairy#almond-milk'>almond milk</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a>.
 - <img src='/assets/Food/Protein Powder/Lava Cake/bowl.jpg' alt='' class='instruction-image'>
 
-- Pour the cake batter into a <a href='https://link.amazon/B00fjxkKE'>lightly greased</a> <a href='https://amzn.to/4wzvob5'>ramekin</a>. Place the frozen peanut butter filling in the center, and gently press it down until mostly submerged.
+- Line a <a href='https://amzn.to/4zyFnzN'>small bowl</a> with parchment paper, and <a href='https://link.amazon/B00fjxkKE'>lightly grease it with oil</a>. Pour the cake batter into the prepared bowl. Place the frozen peanut butter filling in the center, and gently press it down until fully submerged.
 - <img src='/assets/Food/Protein Powder/Lava Cake/raw.jpg' alt='' class='instruction-image'>
 
-- Bake at 350F for 12 minutes in the oven or 8 minutes in the <a href='https://amzn.to/3FuWETp'>air fryer</a>, or until the top and sides are just set to the touch.
+- Bake at 350F for about 12 minutes in the oven or about 8 minutes in the <a href='https://amzn.to/3FuWETp'>air fryer</a>, or until the top and sides are just set to the touch, but the inside is still gooey.
 - <img src='/assets/Food/Protein Powder/Lava Cake/baked.jpg' alt='' class='instruction-image'>
-
-- Let it cool for 5 minutes before inverting onto a plate.
-- <img src='/assets/Food/Protein Powder/Lava Cake/plate.jpg' alt='' class='instruction-image'>
 
 - Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a>.
 - <img src='/assets/Food/Protein Powder/Lava Cake/frosting.jpg' alt='' class='instruction-image'>
 
+- Invert the cake onto a small plate.
+- <img src='/assets/Food/Protein Powder/Lava Cake/plate.jpg' alt='' class='instruction-image'>
+
 - Spread the frosting on top of the lava cake.
 - <img src='/assets/Food/Protein Powder/Lava Cake/frosted.jpg' alt='' class='instruction-image'>
 Notes:
-- I'm using <a href='https://amzn.to/4llkGj5'>vanilla whey</a> in the cake and <a href='https://amzn.to/3HXUMDC'>chocolate whey</a> in the frosting, but you can do the other way around, or use all vanilla or all chocolate in both; whichever you have on hand.
+- If your <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> is unsweetened and unsalted, I would recommend adding 1/4 tsp (0.7 g) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> and 1/16 tsp (0.375 g) salt to the peanut butter filling mixture.
+
+- I'm using <a href='https://amzn.to/4llkGj5'>vanilla whey</a> in the cake and <a href='https://amzn.to/3HXUMDC'>chocolate whey</a> in the frosting, but you can do the other way around, or use all <a href='https://amzn.to/4llkGj5'>vanilla</a> or all <a href='https://amzn.to/3HXUMDC'>chocolate</a> in both; whichever you have on hand.
+- <img src='/assets/Food/Protein Powder/Lava Cake/cut.jpg' alt='' class='instruction-image'>
 ---
