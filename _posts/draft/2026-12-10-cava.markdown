@@ -23,7 +23,7 @@ protein_bar: no
 beans: no
 permalink: /recipes/copycat-cava
 image: /assets/Food/Chicken/Cava/cover.jpg
-file: cava
+file: cavacopycat
 servingSize: 1 bowl (578 g)
 section1: Chicken
 start2: Kale
