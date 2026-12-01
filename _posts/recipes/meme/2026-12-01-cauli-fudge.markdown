@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  2 Ingredient Cauliflower Fudge
-date:   2026-11-28 00:00:00 -0500
+date:   2026-12-01 00:00:00 -0500
 categories:
 - Recipes
 - Meme Recipes
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
