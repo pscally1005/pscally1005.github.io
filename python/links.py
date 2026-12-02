@@ -6883,6 +6883,10 @@ LINKS = {
     ],
 
     # AMAZON
+    "https://link.amazon/B09s0TMrc": [
+        "old bay"
+        "old bay seasoning"
+    ],
     "https://amzn.to/4fopp1E": [
         "lemon pepper"
     ],

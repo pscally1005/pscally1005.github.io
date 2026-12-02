@@ -89,6 +89,7 @@ Notes:
     "Added Sugar",
     "Serving Size"
   )
+- <img src='/assets/Food/Protein Powder/Protein Spoon Cookie Dough/choc-chips.jpg' alt='' class='instruction-image'>
 
 - |
   <div id='fiber' class='table-of-contents-2'></div>

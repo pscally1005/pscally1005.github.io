@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Copycat Cava Bowl
-date:   2026-11-28 00:00:00 -0500
+date:   2026-12-02 00:00:00 -0500
 categories:
 - Recipes
 - Chicken
@@ -26,7 +26,7 @@ image: /assets/Food/Chicken/Cava/cover.jpg
 file: cavacopycat
 servingSize: 1 bowl (578 g)
 section1: Chicken
-start2: Kale
+start2: Spring mix
 section2: Veggies
 start3: Tzatziki
 section3: Toppings
@@ -55,6 +55,7 @@ tags:
 - kalamata olives
 - feta cheese
 - kale
+- spring mix
 - tomatoes
 - cucumber
 - onions
@@ -63,26 +64,24 @@ tags:
 Description: I hardly ever eat out, but when I do it tends to be Cava, because it's so cheap, pretty healthy, and very delicious. But what if it could be even cheaper and healthier? I'm recreating my Cava order today for a fraction of the <a href='/misc/costs'>cost</a>, and it may taste even better because of my <a href='/recipes/tzatziki'>Homemade Tzatziki</a>.
 Instructions:
 - |
-  Preheat a <a href='https://amzn.to/4rdR0HI'>large pan</a> over medium heat with <a href='/misc/olive-oil'>olive oil</a>. Cut your <a href='/misc/meat#chicken-breast'>chicken</a> into small, bitesized cubes. Add to the pan, and cook for about 5-7 minutes, or until lightly browned and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> reaches <a href='https://amzn.to/4kmobG2'>160F</a>.<br><br>
+  Preheat a <a href='https://amzn.to/4rdR0HI'>large pan</a> over medium heat with <a href='/misc/olive-oil'>olive oil</a>. Cut your <a href='/misc/meat#chicken-breast'>chicken</a> into small, bite-sized cubes. Add to the pan, and cook for about 5-7 minutes, or until lightly browned and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> reaches <a href='https://amzn.to/4kmobG2'>160F</a>.<br><br>
 
   Mix in paprika, garlic powder, onion powder, salt, pepper, and <a href='/misc/fruit#lemon-juice'>lemon juice</a>. Cook for an additional 30 seconds, until fragrant. Remove from the heat.
-- <img src='/assets/Food/Chicken/Cava/pan.png' alt='' class='instruction-image'>
+- <img src='/assets/Food/Chicken/Cava/pan.jpg' alt='' class='instruction-image'>
 
-- As the <a href='/misc/meat#chicken-breast'>chicken</a> cooks, cut up the <a href='/misc/veggies'>veggies</a>. Wash your <a href='https://amzn.to/4jlDKwc'>knife</a> and <a href='https://amzn.to/43gNqmY'>cutting board</a>, and roughly chop the <a href='/misc/veggies#kale'>kale</a>. Halve the <a href='/misc/veggies#tomato'>tomatoes</a>, quarter the <a href='/misc/veggies#cucumber'>cucumber</a>, and cut the <a href='/misc/veggies#onion'>onion</a> into a small dice.
-- <img src='/assets/Food/Chicken/Cava/veggies.png' alt='' class='instruction-image'>
+- As the <a href='/misc/meat#chicken-breast'>chicken</a> cooks, cut up the <a href='/misc/veggies'>veggies</a>. Wash your <a href='https://amzn.to/4jlDKwc'>knife</a> and <a href='https://amzn.to/43gNqmY'>cutting board</a>. Halve the <a href='/misc/veggies#tomato'>tomatoes</a>, quarter the <a href='/misc/veggies#cucumber'>cucumber</a>, and cut the <a href='/misc/veggies#onion'>onion</a> into a small dice.
 
 - |
   Evenly divide the <a href='/misc/veggies'>veggies</a> across 4 bowls, where each bowl gets the following:<br>
   <ul>
-    <li>4 oz (<i>113 g</i>) <a href='/misc/veggies#kale'>Kale</a></li>
+    <li>4 oz (<i>113 g</i>) Spring mix</li>
     <li>2 oz (<i>56 g</i>) <a href='/misc/veggies#tomato'>Tomatoes</a></li>
     <li>2 oz (<i>56 g</i>) <a href='/misc/veggies#cucumber'>Cucumbers</a></li>
     <li>2 oz (<i>56 g</i>) <a href='/misc/veggies#onion'>Onions</a></li>
   </ul>
-- <img src='/assets/Food/Chicken/Cava/bowls.png' alt='' class='instruction-image'>
 
 - Add your cooked chicken on top of the <a href='/misc/veggies'>veggies</a>, about <b>90 g</b> per bowl.
-- <img src='/assets/Food/Chicken/Cava/chicken.png' alt='' class='instruction-image'>
+- <img src='/assets/Food/Chicken/Cava/chicken.jpg' alt='' class='instruction-image'>
 
 - |
   Top each bowl with the following:<br>
@@ -93,7 +92,7 @@ Instructions:
     <li>1 oz (<i>28 g</i>) Kalamata <a href='/misc/fruit#olives'>olives</a></li>
     <li>1 oz (<i>28 g</i>) Crumbled <a href='/misc/dairy#feta'>feta cheese</a></li>
   </ul>
-- <img src='/assets/Food/Chicken/Cava/topped.png' alt='' class='instruction-image'>
+- <img src='/assets/Food/Chicken/Cava/toppings.jpg' alt='' class='instruction-image'>
 Notes:
 - |
   Here's my Cava order:<br>
@@ -110,7 +109,7 @@ Notes:
     <li>Crumbled <a href='/misc/dairy#feta'>feta</a></li>
   </ul><br>
 
-  This comes in at <b>$12.45</b> per bowl. <a href='#recipe'>My version</a> on the other hand costs <b>$5.21</b> per serving, <b>less than half the price</b>! <a href='#recipe'>My version</a> also has 414 <a href='/misc/calories'>calories</a> per serving, compard to Cava's 505.
+  This comes in at <b>$12.45</b> per bowl. <a href='#recipe'>My version</a> on the other hand costs <b>$5.21</b> per serving, <b>less than half the price</b>! <a href='#recipe'>My version</a> also has 414 <a href='/misc/calories'>calories</a> per serving, compared to Cava's 505.
 - <a href='https://cava.com/'><img src='/assets/Food/Chicken/Cava/cava1.png' alt='' class='larger-image'></a>
 
 - You can also keep the <a href='/recipes/tzatziki'>tzatziki</a> on the side, and add it on top when you're ready to eat. Adding the <a href='/recipes/tzatziki'>tzatziki</a> ahead of time could cause the <a href='/misc/veggies'>veggies</a> to get soggy.

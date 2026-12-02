@@ -48,6 +48,8 @@ tags:
 - salmon
 - lemon pepper
 - vic
+- dijon mustard
+- old bay
 Description: You should be <a href='https://amzn.to/3FuWETp'>air frying</a> your <a href='/misc/fish#salmon'>salmon</a>. It's dead simple and delicious, with a crispy crust and skin, and a flaky center. It's my preferred way of making any <a href='/misc/fish'>fish</a>, but it's amazing for <a href='/misc/fish#salmon'>salmon</a> in particular.
 Instructions:
 - Preheat your <a href='https://amzn.to/3FuWETp'>air fryer</a> to 400F.
@@ -60,4 +62,7 @@ Instructions:
 Notes:
 - I like 15 minutes at 400F for a crispy outside and a well done interior. Reduce the cooking time if you prefer your <a href='/misc/fish#salmon'>salmon</a> on the rarer side, although then the outside won't be as crispy.
 - <img src='/assets/Food/Fish/Air Fry Salmon/plate.jpg' alt='' class='instruction-image'>
+
+- Another good option is to rub the raw salmon with dijon mustard and sprinkle it with <a href='https://link.amazon/B09s0TMrc'>Old Bay</a> before air frying.
+- <img src='/assets/Food/Fish/Air Fry Salmon/mustard.jpg' alt='' class='instruction-image'>
 ---

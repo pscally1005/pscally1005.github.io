@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Banana Coconut Rum Cookies
-date:   2026-11-22 00:00:00 -0500
+date:   2026-12-02 00:00:00 -0500
 categories:
 - Recipes
 - Healthier Desserts
@@ -22,9 +22,9 @@ vic: yes
 protein_bar: no
 beans: no
 permalink: /recipes/banana-coconut-cookies
-image: /assets/Food/Healthier Dessert/Banana Coconut/cover.jpg
+image: /assets/Food/Healthier Dessert/Banana Coconut/plate-chocolate.jpg
 file: bananacoconut
-servingSize: 1 cookie (TODO g)
+servingSize: 1 cookie (23 g)
 section1:
 start2:
 section2:
@@ -35,14 +35,14 @@ section4:
 start5:
 section5:
 Prep: 8
-Rest: 40
+Rest:
 Cook: 12
 Source1: https://www.instagram.com/reel/DWG7wBuDuyf/?avpt=NTc4MTIwNjQ2YQ==
 Source2: https://youtu.be/cogeTZEfmgA?t=537
 Source3:
 Source4:
 Source5:
-whisk: TODO
+whisk: https://s.samsungfood.com/JdYom
 tags:
 - bananas
 - overripe bananas
@@ -73,17 +73,14 @@ Instructions:
 - Mash a <a href='/misc/fruit#banana'>banana</a> in a <a href='https://amzn.to/4zyFnzN'>medium bowl</a> until smooth. Add in the salt, baking powder, <a href='https://amzn.to/3TIq7QF'>rum extract</a>, and <a href='/misc/nuts#coconut'>coconut flakes</a>. Mix together with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until you have a smooth and slightly sticky cookie dough.
 - <img src='/assets/Food/Healthier Dessert/Banana Coconut/bowl.jpg' alt='' class='instruction-image'>
 
-- Optionally, fold in 1/4 cup (45 g) chocolate chips. Chill the dough in the fridge for 30 minutes so it can absorb excess moisture.
-- <img src='/assets/Food/Healthier Dessert/Banana Coconut/chocolate.jpg' alt='' class='instruction-image'>
+- Optionally, fold in 1/4 cup (45 g) chocolate chips.
+- <img src='/assets/Food/Healthier Dessert/Banana Coconut/bowl-chocolate.jpg' alt='' class='instruction-image'>
 
-- Scoop your batter onto the pan into 6 servings, about <b>29 g</b> each (or <b>36 g</b> if using chocolate chips). Lightly wet your hands to prevent sticking, and flatten into a 1/4" thick cookie, about 2" diameter.
+- Scoop your batter onto the pan into 6 servings, about <b>29 g</b> each (or <b>36 g</b> if using chocolate chips). Lightly wet your hands to prevent sticking, and flatten into a thin and circular cookie.
 - <img src='/assets/Food/Healthier Dessert/Banana Coconut/raw.jpg' alt='' class='instruction-image'>
 
 - Bake at 350F for 12 minutes, or until golden brown and fully set.
 - <img src='/assets/Food/Healthier Dessert/Banana Coconut/baked.jpg' alt='' class='instruction-image'>
-
-- Transfer the cookies to a <a href='https://amzn.to/4qQNmn2'>wire rack</a> to totally cool. Store in the fridge.
-- <img src='/assets/Food/Healthier Dessert/Banana Coconut/cooled.jpg' alt='' class='instruction-image'>
 Notes:
 - I'm using finely shredded <a href='https://amzn.to/4kyFvXL'>coconut flakes</a>. If yours are larger, I would recommend pulsing them in a <a href='https://amzn.to/4q0AUjI'>food processor</a>.
 
