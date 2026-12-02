@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  Soy-Cured Egg Yolks
-date:   2026-11-28 00:00:00 -0500
+date:   2026-12-02 00:00:00 -0500
 categories:
 - Recipes
 - Sides
-- Draft
 showPercentage: vitMin
 hummus: no
 oatmeal: no
