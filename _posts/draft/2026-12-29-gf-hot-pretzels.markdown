@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Gluten Free Hot Pretzels
-date:   2026-11-24 00:00:00 -0500
+date:   2026-12-02 00:00:00 -0500
 categories:
 - Recipes
 - Bread
@@ -60,9 +60,9 @@ tags:
 - granulated monk fruit
 Description: |
   These Gluten Free Hot Pretzels will remind you of all those baseball games and Auntie Anne's visits from before you were diagnosed with <a href='/misc/celiac'>Celiac disease</a>. They have that classic flavor, texture, and taste, but without any of the <a href='/misc/celiac'>gluten</a>.<br><br>
-  
+
   Using this <a href='https://link.amazon/B02kdkQzE'>King Arthur Gluten Free Flour Blend</a>, along with <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a> and <a href='/misc/olive-oil'>extra virgin olive oil</a>, we can create not only a gluten free hot pretzel, but a healthy one as well.<br><br>
-  
+
   For another gluten free pretzel recipe, check out my <a href='/recipes/gluten-free-pretzels'>Gluten Free Savory Pretzels</a>, which use <a href='/misc/nuts#almonds'>almond flour</a>, <a href='/misc/dairy#mozzarella'>mozzarella cheese</a>, and garlic powder for a cheesy and savory pretzel. Or for a standard hot pretzel, see my <a href='/recipes/pretzel'>Whole Wheat Hot Pretzels</a> recipe!
 Instructions:
 - Combine the <a href='https://link.amazon/B02kdkQzE'>flour</a>, <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>, yeast, salt, <a href='https://link.amazon/B0ipykmPW'>xanthan gum</a>, and baking powder in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>. Add the water, <a href='/misc/meat#eggs'>egg</a>, and <a href='/misc/olive-oil'>oil</a>, and mix until a dough forms.

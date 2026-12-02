@@ -13,6 +13,17 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/sweet-potato pizza": [
+        "sweet potato pizza",
+        "sweet potato pizza crust",
+        "sweet potato pizzas",
+        "gluten free sweet potato pizza",
+        "gluten free sweet potato pizza crust",
+        "gluten free sweet potato pizzas",
+        "gluten-free sweet potato pizza",
+        "gluten-free sweet potato pizza crust",
+        "gluten-free sweet potato pizzas",
+    ],
     "/recipes/copycat-cava": [
         "copycat cava",
         "copycat cava recipe",
@@ -11849,7 +11860,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-09")):
+            if not file.startswith(("2026-12-11")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 
