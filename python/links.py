@@ -14,6 +14,12 @@ LINKS = {
 
     # RECIPES
     "/recipes/sweet-potato pizza": [
+        # "gluten free pizza crust",
+        # "gluten free pizza",
+        # "gluten free pizzas",
+        # "gluten-free pizza crust",
+        # "gluten-free pizza",
+        # "gluten-free pizzas",
         "sweet potato pizza",
         "sweet potato pizza crust",
         "sweet potato pizzas",
@@ -4549,8 +4555,8 @@ LINKS = {
         "keto bread"
     ],
     "/recipes/cauliflower-pizza": [
-        "gluten free pizza crust",
-        "gluten free pizza",
+        # "gluten free pizza crust",
+        # "gluten free pizza",
         "cauliflower flaxseed pizza crust",
         "cauliflower flax seed pizza crust",
         "cauliflower flaxseed pizza",
@@ -9508,6 +9514,7 @@ EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate banana bread instead",
     "invert the cake",
+    "healthy, gluten free pizza crust",
     'about 12" long',
     "potato cubes",
     "want the tiramisu",

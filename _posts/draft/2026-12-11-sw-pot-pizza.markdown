@@ -56,26 +56,26 @@ tags:
 - low-moisture
 - part skim
 - part-skim
-Description: This healthy, gluten free pizza crust is made with just 4 simple ingredients. Sweet potato adds flavor, color, and vitamin A. Almond flour supplies healthy fats, while egg binds it together and salt brings out all the flavors. Topped with my Simple Pasta Sauce and some shredded mozzarella, each of these delicious and healthy pizzas has about 250 calories, making it a great side dish!
+Description: This healthy, gluten free pizza crust is made with just 4 simple ingredients. <a href='/misc/veggies#sweet-potato'>Sweet potato</a> adds flavor, color, and <a href='/misc/nutrient-alphabet#A'>vitamin A</a>. <a href='/misc/nuts#almonds'>Almond flour</a> supplies <a href='/misc/fats'>healthy fats</a>, while <a href='/misc/meat#eggs'>egg</a> binds it together and salt brings out all the flavors. Topped with my <a href='/recipes/pasta-sauce'>Simple Pasta Sauce</a> and some <a href='/misc/dairy#mozzarella'>shredded mozzarella</a>, each of these delicious and healthy pizzas has about 250 <a href='/misc/calories'>calories</a>, making it a great <a href='/recipes/sides'>side dish</a>!
 Instructions:
-- Preheat your oven to 400F. Line 2 large cookie sheets with parchment paper.
+- Preheat your oven to 400F. Line 2 large <a href='https://amzn.to/45sRAsB'>cookie sheets</a> with parchment paper.
 
-- In a large bowl, mix together sweet potato puree, almond flour, egg, and salt to form a dough.
+- In a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, mix together <a href='/recipes/sweet-potato-puree'>sweet potato puree</a>, <a href='/misc/nuts#almonds'>almond flour</a>, <a href='/misc/meat#eggs'>egg</a>, and salt to form a dough.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/bowl.jpg' alt='' class='instruction-image'>
 
-- Divide your dough into 4 equal pieces, about <b>94 g</b> each. Flatten into a 1/8" thick, 8" diameter circle on your cookie sheets.
+- Divide your dough into 4 equal pieces, about <b>94 g</b> each. Flatten into a 1/8" thick, 8" diameter circle on your <a href='https://amzn.to/45sRAsB'>cookie sheets</a>.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/raw.jpg' alt='' class='instruction-image'>
 
 - Bake at 400F for about 25 minutes, or until lightly browned and set to the touch.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/baked.jpg' alt='' class='instruction-image'>
 
-- Top each crust with sauce (<b>2 tbsp</b>, <b>32 g</b>), cheese (<b>2 tbsp</b>, <b>14 g</b>), and any other desired toppings.
+- Top each crust with <a href='/recipes/pasta-sauce'>sauce</a> (<b>2 tbsp</b>, <b>32 g</b>), <a href='/misc/dairy#mozzarella'>cheese</a> (<b>2 tbsp</b>, <b>14 g</b>), and any other desired toppings.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/topped.jpg' alt='' class='instruction-image'>
 
-- Return the pizzas to the oven. Bake at 400F for an additional 10 minutes, or until the cheese is melted and the sauce is hot.
+- Return the pizzas to the oven. Bake at 400F for an additional 10 minutes, or until the <a href='/misc/dairy#mozzarella'>cheese</a> is melted and the <a href='/recipes/pasta-sauce'>sauce</a> is hot.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/finished.jpg' alt='' class='instruction-image'>
 
-- Let the pizzas rest for 5 minutes before cutting each one into 4 slices.
+- Let the pizzas rest for 5 minutes before cutting each into 4 slices.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/cut.jpg' alt='' class='instruction-image'>
 Notes:
 ---
