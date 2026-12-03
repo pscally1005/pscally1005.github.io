@@ -18,7 +18,7 @@ dressing: no
 brownie: no
 cookie: yes
 copycat: no
-vic: yes
+vic: no
 protein_bar: no
 beans: no
 permalink: /recipes/protein-spoon-cookie-dough

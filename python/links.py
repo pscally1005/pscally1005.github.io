@@ -6900,6 +6900,11 @@ LINKS = {
     ],
 
     # AMAZON
+    "https://link.amazon/B09p8wToA": [
+        "chips ahoy cookies",
+        "chips ahoy cookie",
+        "chips ahoy",
+    ],
     "https://link.amazon/B09s0TMrc": [
         "old bay"
         "old bay seasoning"

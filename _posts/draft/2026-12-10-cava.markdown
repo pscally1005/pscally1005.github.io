@@ -69,7 +69,7 @@ Instructions:
   Mix in paprika, garlic powder, onion powder, salt, pepper, and <a href='/misc/fruit#lemon-juice'>lemon juice</a>. Cook for an additional 30 seconds, until fragrant. Remove from the heat.
 - <img src='/assets/Food/Chicken/Cava/pan.jpg' alt='' class='instruction-image'>
 
-- As the <a href='/misc/meat#chicken-breast'>chicken</a> cooks, cut up the <a href='/misc/veggies'>veggies</a>. Wash your <a href='https://amzn.to/4jlDKwc'>knife</a> and <a href='https://amzn.to/43gNqmY'>cutting board</a>. Halve the <a href='/misc/veggies#tomato'>tomatoes</a>, quarter the <a href='/misc/veggies#cucumber'>cucumber</a>, and cut the <a href='/misc/veggies#onion'>onion</a> into a small dice.
+- As the <a href='/misc/meat#chicken-breast'>chicken</a> cooks, wash your <a href='https://amzn.to/4jlDKwc'>knife</a> and <a href='https://amzn.to/43gNqmY'>cutting board</a>. Halve the <a href='/misc/veggies#tomato'>tomatoes</a>, quarter the <a href='/misc/veggies#cucumber'>cucumber</a>, and cut the <a href='/misc/veggies#onion'>onion</a> into a small dice.
 
 - |
   Evenly divide the <a href='/misc/veggies'>veggies</a> across 4 bowls, where each bowl gets the following:<br>
