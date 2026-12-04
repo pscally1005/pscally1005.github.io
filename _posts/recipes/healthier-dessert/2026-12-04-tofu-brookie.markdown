@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  Tofu Brookies
-date:   2026-11-29 00:00:00 -0500
+date:   2026-12-04 00:00:00 -0500
 categories:
 - Recipes
 - Healtheir Dessert
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
