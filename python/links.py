@@ -16,7 +16,8 @@ LINKS = {
     "/recipes/cacao-nib-butter": [
         "cacao nib butter",
         "cacao butter",
-        "chocolate butter"
+        "chocolate butter",
+        'chocolate "nut" butter',
     ],
     "/recipes/sweet-potato pizza": [
         # "gluten free pizza crust",
@@ -8754,7 +8755,8 @@ LINKS = {
     "/nut-butter": [
         # "nut butter",
         "nut butter recipes here",
-        "nut butter recipes"
+        "nut butter recipes",
+        '"nut" butter',
     ],
     "/pesto": [
         "pesto recipes here",
@@ -9051,6 +9053,7 @@ LINKS = {
         "72% bar",
         "super dark chocolate",
         "unsweetened chocolate",
+        "unsweetened dark chocolate",
         "cocoa powder",
         "cocoa",
         "cacao powder",
@@ -9525,6 +9528,7 @@ EXCLUDED_PHRASES = [
     "chocolate banana bread instead",
     "invert the cake",
     "healthy, gluten free pizza crust",
+    'can "butter"',
     'about 12" long',
     "potato cubes",
     "want the tiramisu",

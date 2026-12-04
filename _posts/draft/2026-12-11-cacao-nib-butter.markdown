@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Cacao Nib Butter
-date:   2026-03-28 00:00:00 -0500
+date:   2026-12-04 00:00:00 -0500
 categories:
 - Recipes
 - Sweet Spreads
@@ -56,21 +56,27 @@ tags:
 - chocolate peanut butter
 - chocolate almond butter
 - food processor
-Description: Cacao nibs are small, crunchy, unsweetened bits of cacao beans, with a similar flavor to unsweetened dark chocolate. But did you know that they have a remarkably similar fat to calorie ratio as nuts? This means that you can "butter" cacao beans like you would peanuts or almonds. By blending roasted cacao nibs in a food processor, you'll end up with a creamy, chocolate "nut" butter that's naturally bittersweet and full of antioxidants!
+Description: |
+  <a href='https://link.amazon/B0dAdVfzm'>Cacao nibs</a> are small, crunchy, unsweetened bits of cacao beans, with a similar flavor to <a href='/misc/chocolate-benefits'>unsweetened dark chocolate</a>. But did you know that their <a href='/misc/fats'>fat</a>-to-<a href='/misc/calories'>calorie</a> ratio is remarkably similar to that of <a href='/misc/nuts'>nuts</a>?<br><br>
+
+  This means that you can "butter" <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a> like you would <a href='/misc/nuts#peanuts'>peanuts</a> or <a href='/misc/nuts#almonds'>almonds</a>. By blending roasted <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a> in a <a href='https://amzn.to/4q0AUjI'>food processor</a>, you'll end up with a creamy, chocolate "<a href='/nut-butter'>nut butter</a>" that's naturally bittersweet and full of <a href='/misc/phytochemicals'>antioxidants</a>!
 Instructions:
-- Add your cacao nibs to an air fryer liner. Air fry at 300F for 10 minutes, or until lightly darkened. Transfer to a food processor.
+- Add your <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a> to an <a href='https://amzn.to/43AzcfI'>air fryer liner</a>. <a href='https://amzn.to/3FuWETp'>Air fry</a> at 300F for 10 minutes, or until lightly darkened and fragrant. Transfer to a <a href='https://amzn.to/4q0AUjI'>food processor</a>.
 - <img src='/assets/Food/Sweet Spreads/Cacao Nib Butter/before.jpg' alt='' class='instruction-image'>
 
-- Blend on high for about 10 minutes, stopping to scrape the sides every minute or so, until you have a smooth and creamy "nut butter". Add pure granulated monk fruit and salt to taste.
+- Blend on high for about 10 minutes, stopping to scrape the sides every minute or so, until you have a smooth and creamy "<a href='/recipes/natural-peanut-butter'>nut butter</a>". Add <a href='https://amzn.to/3Sg1Z7p'>sweetener</a> and salt to taste.
 - <img src='/assets/Food/Sweet Spreads/Cacao Nib Butter/after.jpg' alt='' class='instruction-image'>
 
-- Transfer to a mason jar. Store at room temperature for up to a week.
+- Transfer to a <a href='https://amzn.to/4vamaBm'>mason jar</a>. Store at room temperature for up to a week.
 Notes:
-- If you've ever made nut butter, you know that you need to be patient when blending. The nuts will naturally release their oils as they blend, forming a creamy nut butter without the need for any oil or water. Cacao nibs are the same way, but it may take a bit longer. Have faith, and wear ear plugs. I promise you'll end up with cacao nib butter if you have a strong food processor.
+- |
+  If you've ever made <a href='/recipes/natural-peanut-butter'>nut butter</a>, you know that you need to be patient when blending. The <a href='/misc/nuts'>nuts</a> will naturally release their <a href='/misc/fats'>oils</a> as they blend, forming a creamy <a href='/recipes/natural-peanut-butter'>nut butter</a> without the need for any oil.<br><br>
 
-- Note that even with the pure granulated monk fruit, this is a very bittersweet chocolate, verging on bitter. If you don't like ~85% chocolate, you will need more pure granulated monk fruit.
+  <a href='https://link.amazon/B0dAdVfzm'>Cacao nibs</a> are the same way, but it may take a bit longer. Have faith, and wear earplugs. I promise you'll end up with cacao nib butter if you have a strong <a href='https://amzn.to/4q0AUjI'>food processor</a>.
 
-- Below is a nutritional comparison per <b>2 tbsp</b> (<b>32 g</b>) of <a href='#recipe'>Cacao Nib Butter</a> versus Natural Peanut Butter.
+- Note that even with the <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>, this is a very bittersweet chocolate, verging on <a href='/misc/five-tastes#bitter'>bitter</a>. If you don't like <a href='/misc/chocolate-benefits'>85% chocolate</a>, you will need more <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>.
+
+- Below is a nutritional comparison per <b>2 tbsp</b> (<b>32 g</b>) of <a href='#recipe'>Cacao Nib Butter</a> versus <a href='/recipes/natural-peanut-butter'>Natural Peanut Butter</a>.
 - |
   COMPARE(
     "cacaonibbutter",
@@ -85,4 +91,6 @@ Notes:
     "Net Carbs",
     "Fiber"
   )
+
+- Note that 1 serving (<b>2 tbsp</b>, <b>32 g</b>) of <a href='#recipe'>Cacao Nib Butter</a> contains 42 mg of <a href='/misc/caffeine'>caffeine</a>, which is nearly half the amount in an 8 oz cup of <a href='/misc/caffeine'>coffee</a>.
 ---
