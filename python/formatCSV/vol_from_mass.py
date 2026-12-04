@@ -1060,6 +1060,8 @@ def vol_from_mass(food, mass, vol):
             v = "1 cup"
         elif mass == "240":
             v = "1 2/3 cup"
+        elif mass == "252":
+            v = "1 3/4 cup"
 
     # GF flour blend
     elif food == "Gluten free flour blend":

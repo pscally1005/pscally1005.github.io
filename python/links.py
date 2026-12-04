@@ -13,6 +13,11 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/cacao-nib-butter": [
+        "cacao nib butter",
+        "cacao butter",
+        "chocolate butter"
+    ],
     "/recipes/sweet-potato pizza": [
         # "gluten free pizza crust",
         # "gluten free pizza",

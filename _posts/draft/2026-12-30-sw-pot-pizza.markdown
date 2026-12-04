@@ -78,4 +78,19 @@ Instructions:
 - Let the pizzas rest for 5 minutes before cutting each into 4 slices.
 - <img src='/assets/Food/Sides/Sw Pot Pizza/cut.jpg' alt='' class='instruction-image'>
 Notes:
+- Below are the nutrition facts for the topped pizza with sauce and cheese, versus just the crust on its own.
+- |
+  COMPARE(
+    "swpotpizza",
+    "swpotpizzacrustonly";
+
+    "<a href='#recipe'>Topped</a>",
+    "<a href='#notes'>Crust<br>Only</a>";
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Fiber"
+  )
 ---

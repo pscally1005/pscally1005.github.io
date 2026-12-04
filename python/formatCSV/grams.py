@@ -1059,6 +1059,8 @@ def grams(food, mass, vol):
             m = "144"
         elif vol == "1 2/3 cup":
             m = "240"
+        elif vol == "1 3/4 cup":
+            m = "252"
 
     # GF flour blend
     elif food == "Gluten free flour blend":
