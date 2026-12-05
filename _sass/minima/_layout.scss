@@ -1132,6 +1132,10 @@ a.button {
   overflow-wrap: anywhere;
 }
 
+.page-content {
+  overflow-x: clip;
+}
+
 
 // Jump to links
 #top-post,
