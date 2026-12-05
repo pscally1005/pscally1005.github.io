@@ -4,7 +4,7 @@ title:  Tofu Brookies
 date:   2026-12-04 00:00:00 -0500
 categories:
 - Recipes
-- Healtheir Dessert
+- Healthier Dessert
 showPercentage: no
 hummus: no
 oatmeal: no
