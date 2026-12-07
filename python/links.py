@@ -367,7 +367,12 @@ LINKS = {
         "high protein cookie dough to eat with a spoon",
         "high protein cookie dough you can eat with a spoon",
         "protein cookie dough by the spoonful",
-        "high protein cookie dough by the spoonful"
+        "high protein cookie dough by the spoonful",
+        "high-protein cookie dough",
+        "high-protein spoon cookie dough",
+        "high-protein cookie dough to eat with a spoon",
+        "high-protein cookie dough you can eat with a spoon",
+        "high-protein cookie dough by the spoonful"
     ],
     "/recipes/peanut-butter-jelly-cookies": [
         "peanut butter jelly cookies",
@@ -9528,6 +9533,7 @@ EXCLUDED_PHRASES = [
     "chocolate banana bread instead",
     "invert the cake",
     "healthy, gluten free pizza crust",
+    "such as reese's peanut butter cup",
     'can "butter"',
     'about 12" long',
     "potato cubes",

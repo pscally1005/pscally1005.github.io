@@ -1,11 +1,10 @@
 ---
 layout: post
-title:  Protein Cookie Dough to Eat with a Spoon
-date:   2026-12-01 00:00:00 -0500
+title:  High Protein Cookie Dough
+date:   2026-12-07 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
@@ -58,7 +57,14 @@ tags:
 - cacao nibs
 - chocolate chips
 - unsweetened vanilla almond milk
-- vic
+- protein cookie dough to eat with a spoon
+- high protein cookie dough by the spoonful
+- high-protein cookie dough by the spoonful
+- high-protein cookie dough
+- high-protein cookies
+- high protein cookie dough
+- high protein cookies
+- protein cookies to eat with a spoon
 Description: |
   This <a href='/misc/high-protein'>high-protein</a> cookie dough can be enjoyed by the spoonful without you feeling guilty about it. This single serving bowl is made in under 5 minutes, and contains 37 g of <a href='/misc/protein'>protein</a> per 271 <a href='/misc/calories'>calories</a>.<br><br>
 
