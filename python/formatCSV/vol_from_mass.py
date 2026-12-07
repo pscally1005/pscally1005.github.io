@@ -1244,7 +1244,7 @@ def vol_from_mass(food, mass, vol):
             v = "1 1/2 cup"
 
     # Nut butters & sauce
-    elif food == "Almond butter" or food == "Peanut butter" or food == "Natural peanut butter" or food == "Natural peanut butter, or tahini" or food == "Walnut butter" or food == "Cashew butter" or food == "Sunflower seed butter" or food == "Sunflower butter" or food == "Pistachio butter" or food == "Pumpkin seed butter" or food == "Tahini, or any other nut/seed butter" or food == "Tahini" or food == "Nutella" or food == "Protein nutella" or food == "Pea butter" or food == "Simple pasta sauce" or food == "Creamy peanut butter":
+    elif food == "Almond butter" or food == "Peanut butter" or food == "Natural peanut butter" or food == "Natural peanut butter, or tahini" or food == "Walnut butter" or food == "Cashew butter" or food == "Sunflower seed butter" or food == "Sunflower butter" or food == "Pistachio butter" or food == "Pumpkin seed butter" or food == "Tahini, or any other nut/seed butter" or food == "Tahini" or food == "Nutella" or food == "Protein nutella" or food == "Pea butter" or food == "Simple pasta sauce" or food == "Creamy peanut butter" or food == "Sweet Baby Ray's BBQ Sauce" or food == "Sweet Baby Ray's BBQ Sauce, sugar free":
         if mass == "5" or mass == "6":
             v = "1 tsp"
         elif mass == "8":

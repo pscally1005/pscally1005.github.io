@@ -186,6 +186,10 @@ def ingredients(food):
         f = "Gochujang"
     elif food == "Sugar free bbq sauce by G HUGHES SMOKEHOUSE" or food == "bbq":
         f = "Unsweetened BBQ sauce"
+    elif food == "Barbeque sauce, sugar free":
+        f = "Sweet Baby Ray's BBQ Sauce, sugar free"
+    elif food == "Barbeque sauce":
+        f = "Sweet Baby Ray's BBQ Sauce"
     elif food == "ketchup":
         f = "Date sweetened ketchup"
     elif food == "Salad dressing, regular, mayonnaise":

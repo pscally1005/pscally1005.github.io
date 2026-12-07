@@ -53,9 +53,27 @@ tags:
 - apple cider vinegar
 - vanilla whey
 - protein powder
-Description: You know this protein trend is getting out of hand when we're shoving it into BBQ sauce. Or is it?  The vanilla whey adds the sweetness normally found in barbeque sauce without any added sugar. The tomato paste and apple cider vinegar are our basis, and we got chili powder, paprika, cumin, garlic, and onion powder for spices!
+Description: You know this <a href='/misc/protein'>protein</a> trend is getting out of hand when we're shoving it into BBQ sauce. Or is it?  The <a href='https://amzn.to/4llkGj5'>vanilla whey</a> adds the sweetness normally found in <a href='/misc/fake-healthy-foods#dips'>barbecue sauce</a> without any <a href='/misc/hidden-sugar'>added sugar</a>. <a href='/misc/veggies#tomato'>Tomato paste</a> and <a href='/misc/apple-cider-vinegar'>apple cider vinegar</a> form the base, while chili powder, paprika, cumin, garlic powder, and onion powder bring the flavor!
 Instructions:
-- Combine all the ingredients in a small bowl. Cover with a lid, and store in the fridge.
+- Combine all the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until smooth. Cover with a lid, and store in the fridge.
 - <img src='/assets/Food/Savory Sauces/Protein BBQ/bowl.jpg' alt='' class='instruction-image'>
 Notes:
+- Below is a nutritional comparison of <a href='#recipe'>this recipe</a> against <a href='https://link.amazon/B0j3xmm7s'>Sweet Baby Ray's original</a> and <a href='https://link.amazon/B00Lc8ay9'>sugar-free</a> BBQ sauces, per <b>2 tbsp</b>.
+- |
+  COMPARE(
+    "proteinbbq",
+    "sweet-baby-rays",
+    "sweet-baby-rays-sf";
+
+    "<a href='#recipe'>Homemade</a>",
+    "<a href='https://link.amazon/B0j3xmm7s'>Original</a>,
+    "<a href='https://link.amazon/B00Lc8ay9'>Sugar<br>Free</a>";
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Added Sugar",
+    "Sodium"
+  )
 ---

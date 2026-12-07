@@ -4017,6 +4017,9 @@ LINKS = {
         "ricotta"
     ],
     "/recipes/bbq-sauce": [
+        "bbq sauce",
+        "barbeque sauce",
+        "barbecue sauce",
         "homemade bbq sauce",
         "unsweetened bbq sauce",
         "sugar-free bbq sauce",
@@ -4024,7 +4027,11 @@ LINKS = {
         "homemade barbeque sauce",
         "unsweetened barbeque sauce",
         "sugar-free barbeque sauce",
-        "sugar free barbeque sauce"
+        "sugar free barbeque sauce",
+        "homemade barbecue sauce",
+        "unsweetened barbecue sauce",
+        "sugar-free barbecue sauce",
+        "sugar free barbecue sauce",
     ],
     "/recipes/ketchup": [
         "sugar free ketchup",
@@ -6940,6 +6947,30 @@ LINKS = {
     ],
 
     # AMAZON
+    "https://link.amazon/B00Lc8ay9": [
+        "sweet baby ray's bbq sauce, sugar free",
+        "sweet baby ray's barbeque sauce, sugar free",
+        "sweet baby ray's barbeque sauce, sugar free",
+        "sweet baby's rays, sugar free",
+        "sweet baby ray's bbq sauce, sugar-free",
+        "sweet baby ray's barbeque sauce, sugar-free",
+        "sweet baby ray's barbeque sauce, sugar-free",
+        "sweet baby's rays, sugar-free",
+        "sugar free sweet baby ray's bbq sauce",
+        "sugar free sweet baby ray's barbeque sauce",
+        "sugar free sweet baby ray's barbeque sauce",
+        "sugar free sweet baby's rays",
+        "sweet baby ray's bbq sauce",
+        "sugar-free sweet baby ray's barbeque sauce",
+        "sugar-free sweet baby ray's barbeque sauce",
+        "sugar-free sweet baby's rays"
+    ],
+    "https://link.amazon/B0j3xmm7s": [
+        "sweet baby ray's bbq sauce",
+        "sweet baby ray's barbeque sauce",
+        "sweet baby ray's barbeque sauce",
+        "sweet baby's rays"
+    ],
     "https://link.amazon/B09p8wToA": [
         "chips ahoy cookies",
         "chips ahoy cookie",
@@ -9131,12 +9162,14 @@ LINKS = {
         "mayo-based",
         # "mayo",
         "ketchup",
+        # "bbq sauces",
+        # "bbq sauce",
+        # "barbeque sauces",
+        # "barbeque sauce"
+        # "barbecue sauces",
+        # "barbecue sauce",
         "commercial bbq sauces",
         "commercial bbq sauce",
-        "bbq sauces",
-        "bbq sauce",
-        "barbeque sauces",
-        "barbeque sauce"
     ],
     "/misc/fake-healthy-foods#sauces": [
         "jarred pasta sauces",
@@ -9602,6 +9635,7 @@ EXCLUDED_PHRASES = [
     '8" diameter',
     "chicken mixture",
     "garlic, and oregano",
+    "garlic, and onion",
     "sealing in the jelly",
     "orea mint ice cream",
     "random protein cookie dough recipe",
