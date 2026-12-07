@@ -13,6 +13,35 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/protein-bbq-sauce": [
+        "protein bbq sauce",
+        "protein barbecue sauce",
+        "protein barbeque sauce",
+        "high protein bbq sauce",
+        "high protein barbecue sauce",
+        "high protein barbeque sauce",
+        "high-protein bbq sauce",
+        "high-protein barbecue sauce",
+        "high-protein barbeque sauce",
+        "protein...bbq sauce",
+        "protein...bbq sauce?",
+        "high protein...bbq sauce",
+        "high protein...bbq sauce?",
+        "high-protein...bbq sauce",
+        "high-protein...bbq sauce?"
+        "protein...barbecue sauce",
+        "protein...barbecue sauce?",
+        "high protein...barbecue sauce",
+        "high protein...barbecue sauce?",
+        "high-protein...barbecue sauce",
+        "high-protein...barbecue sauce?",
+        "protein...barbeque sauce",
+        "protein...barbeque sauce?",
+        "high protein...barbeque sauce",
+        "high protein...barbeque sauce?",
+        "high-protein...barbeque sauce",
+        "high-protein...barbeque sauce?"
+    ],
     "/recipes/cacao-nib-butter": [
         "cacao nib butter",
         "cacao butter",
@@ -11887,7 +11916,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-11")):
+            if not file.startswith(("2026-12-31")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 
