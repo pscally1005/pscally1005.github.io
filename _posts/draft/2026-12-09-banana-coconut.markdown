@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Banana Coconut Rum Cookies
-date:   2026-12-02 00:00:00 -0500
+date:   2026-12-09 00:00:00 -0500
 categories:
 - Recipes
 - Healthier Desserts
@@ -84,21 +84,35 @@ Instructions:
 Notes:
 - I'm using finely shredded <a href='https://amzn.to/4kyFvXL'>coconut flakes</a>. If yours are larger, I would recommend pulsing them in a <a href='https://amzn.to/4q0AUjI'>food processor</a>.
 
-- Below is a nutritional comparison both without and with chocolate chips (1/4 cup, 45 g).
+- |
+  <div id='oats' class='table-of-contents-2'></div>
+  You can also substitute 3/4 cup (60 g) <a href='/misc/grains#oats'>rolled oats</a> for the <a href='/misc/nuts#coconut'>coconut flakes</a> for a <a href='/misc/fats'>lower-fat</a>, <a href='/misc/carbs'>higher-carb</a>, <a href='/misc/calories'>lower-calorie</a>, and more <a href='/misc/costs'>budget-friendly</a> <a href='/cookies'>cookie</a>.
+
+- |
+  <div id='chocolate' class='table-of-contents-2'></div>
+  Optionally, fold in 1/4 cup (45 g) chocolate chips.
+
+- Below is a nutritional comparison of the <a href='#recipe'>coconut</a> and <a href='#oats'>oat</a> versions, both with and without <a href='#chocolate'>chocolate chips</a>.
 - |
   COMPARE(
+    "bananacoconutchocolate",
     "bananacoconut",
-    "bananacoconutchocolate";
+    "bananaoatchocolate",
+    "bananaoat";
 
-    "<a href='#recipe'>Without<br>Chocolate</a>",
-    "<a href='#notes'>With<br>Chocolate</a>";
+    "<a href='#recipe'>Coconut</a><br><a href='#chocolate'>Chocolate</a>",
+    "<a href='#recipe'>Coconut</a><br>Plain</a>",
+    "<a href='#oats'>Oats</a><br><a href='#chocolate'>Chocolate</a>",
+    "<a href='#oats'>Oats</a><br>Plain</a>";
 
     "Calories",
     "Protein",
     "Fat",
     "Net Carbs",
     "Fiber",
-    "Added Sugar"
+    "Added Sugar",
+    "Cost"
   )
-- <img src='/assets/Food/Healthier Dessert/Banana Coconut/plate.jpg' alt='' class='instruction-image'>
+# - <a href='#recipe'><img src='/assets/Food/Healthier Dessert/Banana Coconut/plate.jpg' alt='' class='instruction-image'></a>
+- <a href='#oats'><img src='/assets/Food/Healthier Dessert/Banana Coconut/oats.jpg' alt='' class='instruction-image'></a>
 ---

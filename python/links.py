@@ -6750,6 +6750,10 @@ LINKS = {
         "carbohydrate",
         "low carb",
         "low-carb",
+        "lower carb",
+        "lower-carb",
+        "higher carb",
+        "higher-carb",
         "high carb",
         "high-carb",
         "total carbohydrates",
@@ -6819,6 +6823,10 @@ LINKS = {
         "heart healthy mono unsaturated fat",
         "high fat",
         "low fat",
+        "lower fat",
+        "lower-fat",
+        "higher fat",
+        "higher-fat",
         "low-fat",
         "high-fat",
         "lowfat",
@@ -6931,6 +6939,10 @@ LINKS = {
         "high-calories",
         "low calorie",
         "high calorie",
+        "lower calorie",
+        "lower-calorie",
+        "higher calorie",
+        "higher-calorie",
         "low-calorie",
         "high-calorie",
         "zero calories",
@@ -8614,7 +8626,9 @@ LINKS = {
     "/misc/costs": [
         # "costs",
         "cost",
-        "cost analysis"
+        "cost analysis",
+        "budget friendly",
+        "budget-friendly"
     ],
     "/misc/chicken-leg-quarters": [
         "chicken leg quarters",
