@@ -5,7 +5,6 @@ date:   2026-12-09 00:00:00 -0500
 categories:
 - Recipes
 - Healthier Desserts
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
