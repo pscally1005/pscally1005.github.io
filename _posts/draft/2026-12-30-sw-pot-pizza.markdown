@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Sweet Potato Pizza
-date:   2026-12-02 00:00:00 -0500
+date:   2026-12-10 00:00:00 -0500
 categories:
 - Recipes
 - Sides
