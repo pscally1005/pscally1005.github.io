@@ -9168,6 +9168,17 @@ LINKS = {
         "rice cakes",
         "rice cake"
     ],
+    "/misc/fake-healthy-foods#condiments": [
+      "ketchup",
+      # "bbq sauces",
+      # "bbq sauce",
+      # "barbeque sauces",
+      # "barbeque sauce"
+      # "barbecue sauces",
+      # "barbecue sauce",
+      "commercial bbq sauces",
+      "commercial bbq sauce",
+    ],
     "/misc/fake-healthy-foods#dips": [
         # "dips",
         # "dessert hummus",
@@ -9178,16 +9189,7 @@ LINKS = {
         "ranch",
         "french onion dip",
         "mayo-based",
-        # "mayo",
-        "ketchup",
-        # "bbq sauces",
-        # "bbq sauce",
-        # "barbeque sauces",
-        # "barbeque sauce"
-        # "barbecue sauces",
-        # "barbecue sauce",
-        "commercial bbq sauces",
-        "commercial bbq sauce",
+        # "mayo"
     ],
     "/misc/fake-healthy-foods#sauces": [
         "jarred pasta sauces",

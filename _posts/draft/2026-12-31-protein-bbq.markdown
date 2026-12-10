@@ -54,7 +54,7 @@ tags:
 - apple cider vinegar
 - vanilla whey
 - protein powder
-Description: You know this <a href='/misc/protein'>protein</a> trend is getting out of hand when we're shoving it into BBQ sauce. Or is it?  The <a href='https://amzn.to/4llkGj5'>vanilla whey</a> adds the sweetness normally found in <a href='/misc/fake-healthy-foods#dips'>barbecue sauce</a> without any <a href='/misc/hidden-sugar'>added sugar</a>. <a href='/misc/veggies#tomato'>Tomato paste</a> and <a href='/misc/apple-cider-vinegar'>apple cider vinegar</a> form the base, while chili powder, paprika, cumin, garlic powder, and onion powder bring the flavor!
+Description: You know this <a href='/misc/protein'>protein</a> trend is getting out of hand when we're shoving it into BBQ sauce. Or is it?  The <a href='https://amzn.to/4llkGj5'>vanilla whey</a> adds the sweetness normally found in <a href='/misc/fake-healthy-foods#condiments'>barbecue sauce</a> without any <a href='/misc/hidden-sugar'>added sugar</a>. <a href='/misc/veggies#tomato'>Tomato paste</a> and <a href='/misc/apple-cider-vinegar'>apple cider vinegar</a> form the base, while chili powder, paprika, cumin, garlic powder, and onion powder bring the flavor!
 Instructions:
 - Combine all the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until smooth. Cover with a lid, and store in the fridge.
 - <img src='/assets/Food/Savory Sauces/Protein BBQ/bowl.jpg' alt='' class='instruction-image'>

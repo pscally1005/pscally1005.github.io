@@ -76,38 +76,11 @@ Instructions:
 - Use as you would <a href='/recipes/natural-peanut-butter'>peanut butter</a>.
 - <img src='/assets/Food/Meme/Pea Butter/jar.jpg' alt='' class='instruction-image'>
 Notes:
+- I'm using <a href='https://amzn.to/4aXnK21'>unflavored pea protein powder</a>, but can also use <a href='https://amzn.to/4llkGj5'>vanilla</a>, <a href='https://amzn.to/3HXUMDC'>chocolate</a>, or <a href='/misc/dairy#whey'>unflavored whey protein powder</a>. I have not yet tried <a href='#recipe'>this recipe</a> with <a href='/misc/dairy#casein'>casein</a>, but I imagine it would work.
+
 - I'm using <a href='/misc/olive-oil'>EVOO</a>, but any other <a href='/misc/olive-oil'>oil</a>, like <a href='/misc/nuts#coconut'>virgin coconut oil</a> or avocado oil would work here.
 
 - 1/2 tbsp (2.5 g) <a href='/misc/psyllium-husk'>psyllium husk</a> can be used in place of <a href='https://amzn.to/47w8h7R'>inulin</a>.
-
-# - |
-#   I prefer <a href='/misc/grains#oats'>oat flour</a> because of it's nutty flavor, as well as it's slightly coarse texture, making it feel like a <a href='/recipes/natural-peanut-butter'>homemade nut butter</a>, halfway between creamy and crunchy.  <a href='/misc/grains#oats'>Oat flour</a> also provides nearly identical amounts of <a href='/misc/carbs'>net carbs</a> to make this <a href='/copycat'>copycat</a> <a href='/recipes/natural-peanut-butter'>nut butter</a> match a standard <a href='/recipes/natural-peanut-butter'>peanut butter</a>.<br><br>
-
-#   Other options besides <a href='/misc/grains#oats'>oat flour</a> though include <a href='/misc/nuts#almonds'>almond flour</a>, <a href='/misc/nuts#coconut'>coconut flour</a>, <a href='/misc/seeds#flax-seeds'>ground flaxseed</a>, cornstarch, or even <a href='/misc/chocolate-benefits'>cocoa powder</a>.  Just make sure to use <b>6 g</b> of each (volume may vary).
-# - |
-#   COMPARE(
-#     "peabutter",
-#     "peabutteralmond",
-#     "peabuttercoconut",
-#     "peabutterflax",
-#     "peabuttercornstarch",
-#     "peabuttercocoa";
-
-#     "<a href='/misc/grains#oats'>Oat</a><br><a href='/misc/grains#white-wheat'>Flour</a>",
-#     "<a href='/misc/nuts#almonds'>Almond</a><br><a href='/misc/grains#white-wheat'>Flour</a>",
-#     "<a href='/misc/nuts#coconut'>Coconut</a><br><a href='/misc/grains#white-wheat'>Flour</a>",
-#     "Ground<br><a href='/misc/seeds#flax-seeds'>Flax</a>",
-#     "<a href='/misc/grains#corn'>Corn</a><br><a href='/misc/carbs'>Starch</a>",
-#     "<a href='/misc/chocolate-benefits'>Cocoa</a><br>Powder";
-
-#     "<a href='/misc/calories'>Calories</a>",
-#     <a href='/misc/protein'>"Protein"</a>,
-#     "<a href='/misc/fats'>Fat</a>",
-#     "<a href='/misc/carbs'>Net Carbs</a>",
-#     "<a href='/misc/fiber'>Fiber</a>",
-#     "<a href='/misc/sodium'>Sodium</a>",
-#     "<a href='/misc/potassium'>Potassium</a>"
-#   )
 
 - |
   Below are some uses for <a href='#recipe'>Pea Butter</a> that I've tried so far:<br>

@@ -94,7 +94,7 @@ Notes:
 # - <img src='/assets/Food/Bread/4 Cal Wrap/double/bowl.jpg' alt='' class='instruction-image'>
 # - <img src='/assets/Food/Bread/4 Cal Wrap/double/raw1.jpg' alt='' class='instruction-image'>
 # - <img src='/assets/Food/Bread/4 Cal Wrap/double/raw2.jpg' alt='' class='instruction-image'>
-- <img src='/assets/Food/Bread/4 Cal Wrap/double/baked.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Bread/4 Cal Wrap/double/bakedNew.png' alt='' class='instruction-image'>
 
 - |
   COMPARE(
