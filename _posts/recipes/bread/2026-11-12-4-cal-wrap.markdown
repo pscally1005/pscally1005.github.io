@@ -5,7 +5,7 @@ date:   2026-11-12 00:00:00 -0500
 categories:
 - Recipes
 - Bread
-showPercentage: no
+showPercentage: yes
 hummus: no
 oatmeal: no
 yogurt: no
@@ -35,8 +35,8 @@ section4:
 start5:
 section5:
 Prep: 10
-Rest:
-Cook: 10
+Rest: 5
+Cook: 12
 Source1: https://www.powerhungry.com/2024/02/28/oat-fiber-tortillas-13-calories/#wprm-recipe-container-35681
 Source2:
 Source3:
@@ -71,10 +71,40 @@ Instructions:
 - Divide the dough into 4 equal portions, about <b>82 g</b> each. Roll into a wide and thin circle between 2 sheets of parchment paper, about 8" diameter and 1/16" thick. Transfer to 2 <a href='https://amzn.to/45sRAsB'>cookie sheets</a> on the parchment paper.
 - <img src='/assets/Food/Bread/4 Cal Wrap/rolled.jpg' alt='' class='instruction-image'>
 
-- Bake at 300F for about 10 minutes, or until the top looks dry.
+- Bake at 300F for about 12 minutes, or until the top looks dry. Let it cool on the pan for about 5 minutes before removing.
 - <img src='/assets/Food/Bread/4 Cal Wrap/baked.jpg' alt='' class='instruction-image'>
 
 - Let the wraps cool completely before transferring to an airtight bag, separating each wrap with parchment paper. Store in the fridge for up to 1 week, or in the freezer indefinitely.
 - <img src='/assets/Food/Bread/4 Cal Wrap/plate.jpg' alt='' class='instruction-image'>
 Notes:
+- |
+  Here's how I've been making this most often lately:
+  <ol>
+    <li>Mix together a half batch (ingredients below) in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>.</li>
+
+    <li><b>Immediately</b> (before it has a chance to thicken into a dough) spread the batter onto a <a href='https://amzn.to/44T3n3X'>small silicone baking mat</a>.</li>
+
+    <li><a href='https://amzn.to/3FuWETp'>Air fry</a> at 300F for 12 minutes, or until the surface looks dry and feels set. Let it rest for 5 minutes before removing from the <a href='https://amzn.to/44T3n3X'>mat</a>.</li>
+
+    <li>Makes 1 large, double-sized, wrap.</a>
+  </ol>
+
+- INGREDIENTS(doublewrapsalt)
+
+# - <img src='/assets/Food/Bread/4 Cal Wrap/double/bowl.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Bread/4 Cal Wrap/double/raw1.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Bread/4 Cal Wrap/double/raw2.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Bread/4 Cal Wrap/double/baked.jpg' alt='' class='instruction-image'>
+
+- |
+  COMPARE(
+    "4calwrap",
+    "doublewrapsalt";
+
+    "<a href='#recipe'>Single</a>",
+    "<a href='#notes'>Double</a>";
+
+    "Calories",
+    "Fiber"
+  )
 ---

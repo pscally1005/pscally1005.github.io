@@ -446,6 +446,8 @@ def grams(food, mass, vol):
             m = "2.5"
         elif vol == "1 tbsp":
             m = "5"
+        elif vol == "1.5 tbsp" or vol == "1 1/2 tbsp":
+            m = "7.5"
         elif vol == "2 tbsp":
             m = "10"
         elif vol == "3 tbsp":

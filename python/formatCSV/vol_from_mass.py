@@ -673,7 +673,6 @@ def vol_from_mass(food, mass, vol):
             v = "4 medium"
 
     # Psyllium wrap
-    # Psyllium wrap
     elif food == "High Fiber Psyllium Wrap":
         if mass == "80":
             v = "1 medium"
@@ -740,6 +739,8 @@ def vol_from_mass(food, mass, vol):
             v = "1/2 tbsp"
         elif mass == "5" or mass == "6":
             v = "1 tbsp"
+        elif mass == "7.5":
+            v = "1 1/2 tbsp"
         elif mass == "10":
             v = "2 tbsp"
         elif mass == "15":
