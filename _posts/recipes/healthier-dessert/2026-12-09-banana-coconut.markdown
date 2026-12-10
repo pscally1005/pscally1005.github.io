@@ -4,7 +4,7 @@ title:  Banana Coconut Rum Cookies
 date:   2026-12-09 00:00:00 -0500
 categories:
 - Recipes
-- Healthier Desserts
+- Healthier Dessert
 showPercentage: no
 hummus: no
 oatmeal: no
