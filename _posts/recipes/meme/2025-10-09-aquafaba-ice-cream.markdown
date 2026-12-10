@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/aquafaba-ice-cream
 image: /assets/Food/Meme/Aquafaba Ice Cream/aquafaba-ice-cream.jpg
 file: aquafabaicecreammaplesyrup

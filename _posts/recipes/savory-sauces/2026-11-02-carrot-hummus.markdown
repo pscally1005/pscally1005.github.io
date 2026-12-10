@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/carrot-hummus
 image: /assets/Food/Savory Sauces/Carrot hummus/cover.jpg
 file: carrothummus

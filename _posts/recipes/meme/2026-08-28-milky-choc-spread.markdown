@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/milky-chocolate-spread
 image: /assets/Food/Meme/Milky Choc Spread/cover.jpg
 file: milkychocspread

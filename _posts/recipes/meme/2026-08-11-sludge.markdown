@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/sludge-brick
 image: /assets/Food/Meme/Sludge/bite.jpg
 file: sludge

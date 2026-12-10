@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pita
 image: /assets/Food/Bread/Pita/pita-cover.jpg
 file: pita

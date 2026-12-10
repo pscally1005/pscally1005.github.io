@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/lentil-loaf
 image: /assets/Food/Bread/Lentil Loaf/cover.jpg
 file: lentilloaf

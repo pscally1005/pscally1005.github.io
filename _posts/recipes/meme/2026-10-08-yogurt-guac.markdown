@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/yogurt-guac
 image: /assets/Food/Meme/Yogamole/cover.jpg
 file: yogamole

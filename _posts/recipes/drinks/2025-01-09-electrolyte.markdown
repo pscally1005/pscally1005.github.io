@@ -20,6 +20,7 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/electrolyte-powder
 image: /assets/Food/Drinks/LMNT/coverNew.jpg
 file: lmntglycinate

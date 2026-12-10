@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/double-chocolate-date-cookies
 image: /assets/Food/Healthier Dessert/Double Choc Cookie/cover.jpg
 file: doublechoccookie

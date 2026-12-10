@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/irish-soda-bread
 image: /assets/Food/Bread/Irish/irish-cover.jpg
 file: irish

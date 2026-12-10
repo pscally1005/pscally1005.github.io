@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/granola-bars
 image: /assets/Food/Finger Food/Granola Bar/granola-bar-cover.jpg
 file: granolabar

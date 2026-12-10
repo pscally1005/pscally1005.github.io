@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cuccidati
 image: /assets/Food/Healthier Dessert/Cuccidati/cover.jpg
 file: cuccidati

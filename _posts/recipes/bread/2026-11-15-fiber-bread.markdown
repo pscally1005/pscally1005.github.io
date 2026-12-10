@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/fiber-bread
 image: /assets/Food/Bread/Fiber Bread/cover.jpg
 file: fiberbread

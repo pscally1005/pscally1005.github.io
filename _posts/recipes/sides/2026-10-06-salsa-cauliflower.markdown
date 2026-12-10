@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/salsa-cauliflower
 image: /assets/Food/Sides/Salsa Cauliflower/cover.jpg
 file: salsacauliflower

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sweet-potato-banana-muffins
 image: /assets/Food/Breakfast/Sw Pot Ban Muff/muffin-cover.jpg
 file: muffin

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/rosemary-sweet-potatoes
 image: /assets/Food/Sides/Rosemary Sw Pot/cover.jpg
 file: rosemaryswpot

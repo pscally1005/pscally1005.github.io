@@ -21,6 +21,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pickled-onions
 image: /assets/Food/Savory Sauces/Quick Pickles/quick-pickles.jpg
 file: quickpickle

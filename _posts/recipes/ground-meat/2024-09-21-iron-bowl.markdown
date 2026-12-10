@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/iron-bowl
 image: /assets/Food/Ground Meat/Iron Bowl/iron-bowl-cover.jpg
 file: ironbowl

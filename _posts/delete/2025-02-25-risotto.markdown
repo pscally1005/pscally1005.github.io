@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/brown-rice-risotto
 image: /assets/Food/Sides/Risotto/cover.jpg
 file: risotto

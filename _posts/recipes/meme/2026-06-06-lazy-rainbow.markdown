@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/lazy-rainbow-cookies
 image: /assets/Food/Meme/Lazy rainbow/cover.jpg
 file: lazyrainbow

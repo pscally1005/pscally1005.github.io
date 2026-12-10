@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/banana-coconut-cookies
 image: /assets/Food/Healthier Dessert/Banana Coconut/plate-chocolate.jpg
 file: bananacoconut

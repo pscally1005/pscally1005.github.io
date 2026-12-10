@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/butternut-yogurt
 image: /assets/Food/Breakfast/Butternut yogurt/one.jpg
 file: butternutyogurt

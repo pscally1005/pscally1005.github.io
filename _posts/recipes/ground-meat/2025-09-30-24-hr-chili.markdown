@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/24-hour-chili
 image: /assets/Food/Ground Meat/24 Hour Chili/cover.jpg
 file: 24hourchili

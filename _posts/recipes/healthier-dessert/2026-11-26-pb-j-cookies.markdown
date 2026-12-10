@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/peanut-butter-jelly-cookies
 image: /assets/Food/Healthier Dessert/PB&J Cookies/cover.jpg
 file: pbjcookie

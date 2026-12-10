@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/ramekin-brownies
 image: /assets/Food/Protein Powder/Ramekin/cover.jpg
 file: ramekin

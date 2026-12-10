@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/feta-pasta
 image: /assets/Food/Meatless/Feta pasta/separate.jpg
 file: fetapasta

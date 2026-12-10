@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pumpkin-pops
 image: /assets/Food/Protein Powder/Pumpkin Pops/cover-2.jpg
 file: pumpkinproteinpop

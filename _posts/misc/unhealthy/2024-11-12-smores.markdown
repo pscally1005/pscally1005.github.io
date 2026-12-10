@@ -19,6 +19,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/smores
 image: /assets/Misc/Unhealthy/Smores/smores-cover.jpg
 file: smores

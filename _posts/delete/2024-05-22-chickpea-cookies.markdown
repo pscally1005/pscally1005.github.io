@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/chickpea-cookies
 image: /assets/Food/Healthier Dessert/Chickpea Cookies/chickpea-cookies.jpg
 file: chickpeacookies

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cheesecake-bars
 image: /assets/Food/Healthier Dessert/Cheesecake Bar/cheesecake-bar-cover.jpg
 file: cheesecakebar

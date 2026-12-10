@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sourdough-flatbread
 image: /assets/Food/Bread/Discard flatbread/cover.jpg
 file: sourdoughflatbread

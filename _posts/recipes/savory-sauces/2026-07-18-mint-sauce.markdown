@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/mint-sauce
 image: /assets/Food/Savory Sauces/Mint Sauce/cover.jpg
 file: mintsauce

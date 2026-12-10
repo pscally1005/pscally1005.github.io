@@ -20,6 +20,7 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/quinoa-scotcheroos
 image: /assets/Food/Finger Food/Quinoa Scotcheroos/cover.jpg
 file: quinoascotcheroos

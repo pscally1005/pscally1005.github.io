@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/protein-bbq-sauce
 image: /assets/Food/Savory Sauces/Protein BBQ/cover.jpg
 file: proteinbbq

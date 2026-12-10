@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/put-milk-back-together-beans
 image: /assets/Food/Meme/Milk tg/cover.jpg
 file: putmilkbacktg

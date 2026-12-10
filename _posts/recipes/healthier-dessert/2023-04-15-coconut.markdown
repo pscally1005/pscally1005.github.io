@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/coconut-macaroons
 image: /assets/Food/Healthier Dessert/Coconut/cover.jpg
 file: coconut

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/lentil-meat
 image: /assets/Food/Ground Meat/Lentil meat/Lentil/cover.jpg
 file: lentilmeat

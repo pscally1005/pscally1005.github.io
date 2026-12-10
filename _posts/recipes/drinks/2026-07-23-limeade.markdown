@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/limeade
 image: /assets/Food/Drinks/Limeade/coverNew.jpg
 file: limeade

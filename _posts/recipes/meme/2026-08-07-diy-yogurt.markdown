@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/diy-yogurt
 image: /assets/Food/Meme/DIY Yogurt/coverNew.jpg
 file: diyyogurt

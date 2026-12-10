@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/chocolate-peanut-butter-mousse
 image: /assets/Food/Healthier Dessert/Mousse/mousse.jpg
 file: chickpeamousse

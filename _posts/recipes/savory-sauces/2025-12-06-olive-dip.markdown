@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/olive-dip
 image: /assets/Food/Savory Sauces/Olive Dip/cover.jpg
 file: olivedip

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/lentil-hummus
 image: /assets/Food/Savory Sauces/Lentil hummus/cover2.jpg
 file: lentilhummus

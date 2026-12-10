@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/steamed-veggies
 image: /assets/Food/Sides/Steamed Veggies/cover.jpg
 file: steamedveggies

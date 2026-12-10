@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/berry-jam
 image: /assets/Food/Sweet Spreads/Berry Jam/berry-jam.jpg
 file: jam

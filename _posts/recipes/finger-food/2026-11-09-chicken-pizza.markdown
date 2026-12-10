@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/ground-chicken-pizza
 image: /assets/Food/Finger Food/Chicken Pizza/cover.jpg
 file: chickenpizza

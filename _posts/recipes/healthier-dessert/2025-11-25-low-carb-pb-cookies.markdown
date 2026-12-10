@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/low-carb-pb-cookies
 image: /assets/Food/Healthier Dessert/Low Carb PB/in.jpg
 file: lowcarbpbcookies

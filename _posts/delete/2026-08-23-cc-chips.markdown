@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cottage-cheese-chips
 image: /assets/Food/Finger Food/CC Chips/cover.jpg
 file: ccchipsff

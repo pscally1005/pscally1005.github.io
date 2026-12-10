@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/bean-pie
 image: /assets/Food/Healthier Dessert/Mooncakes/Pie/cover1.jpg
 file: beanpie

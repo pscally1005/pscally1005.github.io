@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/copycat-harvest-bowl
 image: /assets/Food/Chicken/Sweetgreen/cover.jpg
 file: sweetgreencopycat

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: yes
+pizza: no
 permalink: /recipes/beanana-bread
 image: /assets/Food/Meme/Beanana Bread/cover.jpg
 file: beanana

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/italian-dressing
 image: /assets/Food/Savory Sauces/Italian dressing/cover-1.jpg
 file: italiandressing

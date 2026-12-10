@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/bulking-brownies
 image: /assets/Food/Healthier Dessert/Bulking brownies/cover.jpg
 file: bulkbrownieshoney

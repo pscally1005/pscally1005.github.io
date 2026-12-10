@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pea-butter
 image: /assets/Food/Meme/Pea Butter/spoon.jpg
 file: peabutter

@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/artificial-brownies
 image: /assets/Food/Meme/Artificial/cover.jpg
 file: artificial

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/new-england-clam-chowder
 image: /assets/Food/Fish/NE Clam Chowder/pot.jpg
 file: newengland

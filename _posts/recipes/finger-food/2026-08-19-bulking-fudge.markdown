@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/three-ingredient-fudge
 image: /assets/Food/Finger Food/Bulking Fudge/cover.jpg
 file: bulkingfudgeplain

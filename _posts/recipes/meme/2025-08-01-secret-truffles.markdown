@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/secret-truffles
 image: /assets/Food/Meme/Secret/cover.jpg
 file: secret

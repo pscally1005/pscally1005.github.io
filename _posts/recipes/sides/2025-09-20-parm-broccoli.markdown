@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/parmesan-broccoli
 image: /assets/Food/Sides/Parm Broccoli/cover.jpg
 file: parmbroccoli

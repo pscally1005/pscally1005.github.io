@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pound-cake
 image: /assets/Food/Meme/Pound/cover.jpg
 file: lbcake

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/roasted-onion
 image: /assets/Food/Meme/Onion/onion.jpg
 file: roastedonion

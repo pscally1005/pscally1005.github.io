@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/carob-peanut-bars
 image: /assets/Food/Finger Food/Carob Peanut/cover.jpg
 file: carobpbbar

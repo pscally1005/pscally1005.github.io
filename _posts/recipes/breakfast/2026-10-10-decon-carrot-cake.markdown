@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/deconstructed-carrot-cake
 image: /assets/Food/Meme/Deconstructed Carrot Cake/cover.jpg
 file: deconstructedcarrotcake

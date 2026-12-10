@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/spring-rolls
 image: /assets/Food/Finger Food/Spring Rolls/cover.jpg
 file: springrolls

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/salsa-chicken
 image: /assets/Food/Chicken/Salsa Chicken/cover.jpg
 file: salsachicken

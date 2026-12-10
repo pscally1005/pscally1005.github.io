@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/no-protein-bar
 image: /assets/Food/Meme/No protein bar/cover.jpg
 file: noproteinbar

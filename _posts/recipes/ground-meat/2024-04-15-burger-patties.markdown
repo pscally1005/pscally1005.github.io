@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/burger-patties
 image: /assets/Food/Ground Meat/Burger Patties/patty-cover.jpg
 file: patty

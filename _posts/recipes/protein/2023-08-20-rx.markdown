@@ -20,6 +20,7 @@ copycat: yes
 vic: yes
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/rx-bars
 image: /assets/Food/Protein Powder/RX/cover.jpg
 file: rxnew

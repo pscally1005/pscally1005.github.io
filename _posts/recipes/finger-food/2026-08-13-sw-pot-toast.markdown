@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sweet-potato-toast
 image: /assets/Food/Finger Food/Sw Pot Toast/cover.jpg
 file: swpottoast

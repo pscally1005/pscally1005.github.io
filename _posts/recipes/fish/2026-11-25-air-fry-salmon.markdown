@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/air-fried-salmon
 image: /assets/Food/Fish/Air Fry Salmon/cover.jpg
 file: airfrysalmon

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/lava-cake
 image: /assets/Food/Protein Powder/Lava Cake/bite.jpg
 file: lava

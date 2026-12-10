@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/burger-buns
 image: /assets/Food/Bread/Burger Buns/buns-cover.jpg
 file: buns

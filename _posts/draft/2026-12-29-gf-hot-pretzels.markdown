@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/gluten-free-hot-pretzels
 image: /assets/Food/Bread/GF Hot Pretzels/cover.jpg
 file: gfpretzels

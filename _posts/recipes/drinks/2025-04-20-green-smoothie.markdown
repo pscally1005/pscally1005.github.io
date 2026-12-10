@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/green-smoothie
 image: /assets/Food/Drinks/Green smoothie/cover.jpg
 file: greensmoothie

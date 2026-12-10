@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/no-bean-hummus
 image: /assets/Food/Savory Sauces/No bean hummus/cover.jpg
 file: nobeanhummus

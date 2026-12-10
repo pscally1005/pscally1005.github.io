@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/caramel-protein-bars
 image: /assets/Food/Protein Powder/Caramel Protein Bars/cover.jpg
 file: caramelproteinbarsfs

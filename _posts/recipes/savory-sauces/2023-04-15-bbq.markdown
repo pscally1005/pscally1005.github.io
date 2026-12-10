@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/bbq-sauce
 image: /assets/Food/Savory Sauces/BBQ/bbq-sauce-cover.jpg
 file: bbqnew

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/scones
 image: /assets/Food/Healthier Dessert/Scones/cover1.jpg
 file: scones

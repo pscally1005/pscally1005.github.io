@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/whole-wheat-bagels
 image: /assets/Food/Bread/WW Bagels/cover.jpg
 file: wwbagels

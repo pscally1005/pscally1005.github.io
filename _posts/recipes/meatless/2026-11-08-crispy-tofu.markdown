@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/crispy-tofu
 image: /assets/Food/Meatless/Crispy Tofu/cover.jpg
 file: crispytofu

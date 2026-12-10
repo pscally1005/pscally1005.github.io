@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cubano-casserole
 image: /assets/Food/Chicken/Cubano/cover2.jpg
 file: cubano

@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/nutella
 image: /assets/Food/Sweet Spreads/Nutella/cover.jpg
 file: nutella

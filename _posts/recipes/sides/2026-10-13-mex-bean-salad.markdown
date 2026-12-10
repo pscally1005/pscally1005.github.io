@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/mexican-bean-salad
 image: /assets/Food/Sides/Mex Bean Salad/cover.jpg
 file: mexbeansalad

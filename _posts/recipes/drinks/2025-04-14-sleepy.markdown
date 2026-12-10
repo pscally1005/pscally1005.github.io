@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sleepy-smoothie
 image: /assets/Food/Drinks/Sleepy/sleepy.jpg
 file: sleepy

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/dubai-chocolate-yogurt-bowl
 image: /assets/Food/Breakfast/Dubai Yogurt/cover3.jpg
 file: dubaiyogurt

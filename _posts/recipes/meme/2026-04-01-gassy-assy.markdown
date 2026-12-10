@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/gassy-assy
 image: /assets/Food/Meme/Gassy Assy/cover.jpg
 file: gassy

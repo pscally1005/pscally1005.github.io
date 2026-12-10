@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/bulgur
 image: /assets/Food/Sides/Bulgur/cover.jpg
 file: rawbulgur

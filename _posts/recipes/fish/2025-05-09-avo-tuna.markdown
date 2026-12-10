@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/avocado-tuna-salad
 image: /assets/Food/Fish/Avocado Tuna Salad/plate.jpg
 file: avotuna

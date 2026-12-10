@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cheesy-rice-and-broccoli
 image: /assets/Food/Meatless/Cheesy Rice/cover.jpg
 file: cheesyrice

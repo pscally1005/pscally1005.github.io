@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/vegetarian-soup
 image: /assets/Food/Meatless/Vegetarian Soup/cover.jpg
 file: vicsoup

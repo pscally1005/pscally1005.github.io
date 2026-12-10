@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/monkfruit-chocolate-chunks
 image: /assets/Food/Finger Food/Monk Fruit Chocolate/chocolate.jpg
 file: monkfruitchoc

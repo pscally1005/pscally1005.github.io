@@ -22,6 +22,7 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/homemade-electrolyte-powder
 image: /assets/Food/Drinks/Electrolyte Powder/cover.jpg
 file: electrolyte-base

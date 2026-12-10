@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chocolate-cake
 image: /assets/Misc/Unhealthy/Cake/cut.jpg
 file: cake

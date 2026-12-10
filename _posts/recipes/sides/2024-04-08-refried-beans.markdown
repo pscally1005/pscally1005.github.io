@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/refried-beans
 image: /assets/Food/Sides/Refried/refried-cover.jpg
 file: refried

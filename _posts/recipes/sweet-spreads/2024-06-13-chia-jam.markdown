@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/strawberry-chia-jam
 image: /assets/Food/Sweet Spreads/Chia Jam/chia-jam.jpg
 file: chiajam

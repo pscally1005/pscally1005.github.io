@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/german-chocolate-cake
 image: /assets/Food/Healthier Dessert/German/coverNew1.jpg
 file: germancake

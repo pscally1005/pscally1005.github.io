@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/raspberry-brownies
 image: /assets/Food/Healthier Dessert/Raspberry Brownies/cover-2.jpg
 file: raspberrybrownies

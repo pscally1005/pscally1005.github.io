@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chocolate-kefir
 image: /assets/Food/Drinks/Kefir/cover.jpg
 file: kefir

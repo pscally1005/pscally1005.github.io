@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/chocolate-chili
 image: /assets/Food/Meme/Chocolate chili/cover.jpg
 file: chocolatechili

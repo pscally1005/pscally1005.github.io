@@ -20,6 +20,7 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/buckeyes
 image: /assets/Misc/Unhealthy/Buckeyes/Balls/cover.jpg
 file: buckeyes

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/fajita-peppers
 image: /assets/Food/Sides/Fajita Peppers/cover.jpg
 file: fajitapeppers

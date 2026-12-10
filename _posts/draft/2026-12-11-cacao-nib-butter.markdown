@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cacao-nib-butter
 image: /assets/Food/Sweet Spreads/Cacao Nib Butter/cover.jpg
 file: cacaonibbutter

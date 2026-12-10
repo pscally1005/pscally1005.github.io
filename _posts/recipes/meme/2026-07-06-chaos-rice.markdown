@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chaos-rice
 image: /assets/Food/Meme/Chaos rice/cover.jpg
 file: chaosrice

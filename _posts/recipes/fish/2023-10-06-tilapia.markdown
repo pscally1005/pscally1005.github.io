@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/tilapia
 image: /assets/Food/Fish/Tilapia/tilapia.jpg
 file: tilapia

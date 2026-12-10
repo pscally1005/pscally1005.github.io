@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/copycat-cava
 image: /assets/Food/Chicken/Cava/cover.jpg
 file: cavacopycat

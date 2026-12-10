@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pb-bread
 image: /assets/Food/Breakfast/PB Bread/pb-bread-cover.jpg
 file: pbbread

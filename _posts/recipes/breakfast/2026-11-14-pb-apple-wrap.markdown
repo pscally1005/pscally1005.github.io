@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pb-apple-wrap
 image: /assets/Food/Breakfast/PB Apple Wrap/cut.jpg
 file: pbapplewraplowcarb

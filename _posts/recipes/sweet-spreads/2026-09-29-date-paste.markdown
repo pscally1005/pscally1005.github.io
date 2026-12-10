@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/date-paste
 image: /assets/Food/Sweet Spreads/Date paste/cover.jpg
 file: datepaste

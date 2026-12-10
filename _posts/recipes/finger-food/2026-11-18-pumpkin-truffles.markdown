@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pumpkin-truffles
 image: /assets/Food/Finger Food/Pumpkin Truffle/cover.jpg
 file: pumpkintruffles

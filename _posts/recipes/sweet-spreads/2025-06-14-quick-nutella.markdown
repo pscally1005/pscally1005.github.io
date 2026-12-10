@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/quick-nutella
 image: /assets/Food/Sweet Spreads/Quick Nutella/coverNew.jpg
 file: quicknutella

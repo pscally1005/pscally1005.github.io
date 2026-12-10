@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sloppy-joe
 image: /assets/Food/Ground Meat/Sloppy Joe/cover.jpg
 file: sloppyjoe

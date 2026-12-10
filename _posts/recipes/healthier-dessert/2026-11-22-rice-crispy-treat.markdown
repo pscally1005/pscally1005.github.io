@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/rice-crispy-treats
 image: /assets/Food/Healthier Dessert/Rice Crispy Treat/cover.jpg
 file: ricecrispytreats

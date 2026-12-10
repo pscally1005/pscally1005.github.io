@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/vegan-biscuits
 image: /assets/Food/Finger Food/Cauli Biscuits/cover.jpg
 file: veganbiscuits

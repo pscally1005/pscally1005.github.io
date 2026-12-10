@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/fro-yo
 image: /assets/Food/Healthier Dessert/Fro Yo/cover.jpg
 file: froyoallulose

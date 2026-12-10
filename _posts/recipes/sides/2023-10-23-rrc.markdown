@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/running-club-broccoli
 image: /assets/Food/Sides/RRC/cover.jpg
 file: rrc

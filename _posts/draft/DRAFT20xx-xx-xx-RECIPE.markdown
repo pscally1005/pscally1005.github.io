@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/TODO
 image: /assets/Food/TODO/TODO/TODO.jpg
 file: TODO

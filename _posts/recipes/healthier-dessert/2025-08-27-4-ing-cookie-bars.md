@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/4-ingredient-cookie-bars
 image: /assets/Food/Healthier Dessert/4 Ing Cookie Bars/cover.jpg
 file: 4ingcookiebars

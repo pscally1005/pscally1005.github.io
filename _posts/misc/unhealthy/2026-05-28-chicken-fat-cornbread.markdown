@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chicken-fat-cornbread
 image: /assets/Misc/Unhealthy/Cornbread/cover2.jpg
 file: chickenfatcornbread

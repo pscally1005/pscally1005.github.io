@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/watermelon-sorbet
 image: /assets/Food/Healthier Dessert/Watermelon Sorbet/cover.jpg
 file: watermelonsorbet

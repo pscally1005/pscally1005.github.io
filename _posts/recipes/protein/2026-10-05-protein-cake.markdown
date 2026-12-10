@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/protein-cake
 image: /assets/Food/Protein Powder/Protein Cake/cover1.jpg
 file: proteincake

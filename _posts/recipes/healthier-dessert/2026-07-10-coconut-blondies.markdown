@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/coconut-blondies
 image: /assets/Food/Healthier Dessert/Coconut Blondies/cover.jpg
 file: coconutblondies

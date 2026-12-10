@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/acai-bowl
 image: /assets/Food/Breakfast/Acai Bowl/cover.jpg
 file: acaibowl

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/smoothie
 image: /assets/Food/Drinks/Smoothie/smoothie-cover.jpg
 file: smoothie

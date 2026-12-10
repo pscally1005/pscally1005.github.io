@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/shepards-pie
 image: /assets/Food/Ground Meat/Shepards/shepards-cover.jpg
 file: shepards

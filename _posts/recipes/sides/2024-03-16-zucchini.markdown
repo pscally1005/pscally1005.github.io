@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/zucchini-wedges
 image: /assets/Food/Sides/Zucchini/zucchini-cover.jpg
 file: zucchini

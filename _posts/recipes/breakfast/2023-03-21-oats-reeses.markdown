@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/oats-reeses
 image: /assets/Food/Breakfast/Oatmeal/oats-reeses.jpg
 file: oatsreeses

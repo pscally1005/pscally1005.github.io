@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/black-bean-burger
 image: /assets/Food/Meatless/Bean Burger/coverNew.jpg
 file: beanburgerpea

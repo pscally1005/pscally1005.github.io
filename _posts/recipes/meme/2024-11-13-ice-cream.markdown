@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/poor-mans-ice-cream
 image: /assets/Food/Meme/Ice Cream/ice-cream-cover.jpg
 file: pooricecream

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pistachio-truffles
 image: /assets/Misc/Unhealthy/Pistachio Truffle/cover1.jpg
 file: pistachiotruffle

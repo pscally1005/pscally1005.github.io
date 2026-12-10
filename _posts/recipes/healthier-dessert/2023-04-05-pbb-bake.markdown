@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/peanut-butter-banana-bake
 image: /assets/Food/Healthier Dessert/PB Banana Bake/pbb-cover.jpg
 file: pbbbake

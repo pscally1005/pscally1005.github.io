@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/apple-pie
 image: /assets/Food/Healthier Dessert/Apple Pie/apple-pie-cover.jpg
 file: applepie

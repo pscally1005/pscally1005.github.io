@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/chickpea-nutella
 image: /assets/Food/Sweet Spreads/Chickpea nutella/cover.jpg
 file: chickpeanutella

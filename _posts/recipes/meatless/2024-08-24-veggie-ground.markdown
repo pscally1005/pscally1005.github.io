@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/veggie-ground
 image: /assets/Food/Meatless/Veggie Ground/coverNew.jpg
 file: veggieground

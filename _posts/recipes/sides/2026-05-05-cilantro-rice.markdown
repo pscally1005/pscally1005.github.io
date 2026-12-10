@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cilantro-lime-rice
 image: /assets/Food/Sides/Cilantro Lime/cover.jpg
 file: cilantrolimerice

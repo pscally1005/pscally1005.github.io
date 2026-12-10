@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/condensed-milk
 image: /assets/Food/Sweet Spreads/Condensed Milk/coverFinal.jpg
 file: condensedmilksfs

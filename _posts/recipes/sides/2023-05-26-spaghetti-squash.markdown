@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/spaghetti-squash
 image: /assets/Food/Sides/Spaghetti Squash/spaghetti-squash-cover.jpg
 file: spaghettisquash

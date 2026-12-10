@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/easy-pizza-dough
 image: /assets/Food/Bread/Easy Pizza/easy-pizza-cut.jpg
 file: easypizza

@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/stuffed-grape-leaves
 image: /assets/Food/Finger Food/Grape/grape-cover.jpg
 file: grape

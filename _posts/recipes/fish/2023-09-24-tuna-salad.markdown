@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/tuna-salad
 image: /assets/Food/Fish/Tuna Salad/tuna-salad.jpg
 file: tunasalad

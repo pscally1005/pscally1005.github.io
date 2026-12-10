@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/fools-gold-loaf
 image: /assets/Food/Meme/Fools Gold/cover.png
 file: foolsgold1

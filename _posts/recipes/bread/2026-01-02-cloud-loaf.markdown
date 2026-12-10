@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cloud-bread-loaf
 image: /assets/Food/Bread/Cloud Loaf/cover.jpg
 file: cloudloaf

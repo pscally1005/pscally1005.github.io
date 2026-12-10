@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/cottage-cheese-pizza-bowls
 image: /assets/Food/Meatless/CC Pizza Bowls/with-pepperoni.jpg
 file: ccpizzabowls

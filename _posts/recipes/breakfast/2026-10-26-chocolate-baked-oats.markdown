@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chocolate-baked-oats
 image: /assets/Food/Breakfast/Baked Oats/Chocolate/cover.jpg
 file: proteinbakedoatschocolate

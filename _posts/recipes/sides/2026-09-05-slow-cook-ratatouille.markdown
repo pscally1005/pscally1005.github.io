@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/slow-cooker-ratatouille
 image: /assets/Food/Sides/Slow Cook Ratatouille/cover.jpg
 file: slowcookrat

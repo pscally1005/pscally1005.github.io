@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/vanilla-almond-milk
 image: /assets/Food/Drinks/Vanilla Almond Milk/cover.jpg
 file: vanillamilk

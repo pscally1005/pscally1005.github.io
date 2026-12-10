@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/copycat-carb-balance
 image: /assets/Food/Bread/Carb Balance/cover.jpg
 file: carbbalance

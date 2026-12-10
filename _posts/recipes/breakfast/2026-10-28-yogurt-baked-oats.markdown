@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/yogurt-baked-oats
 image: /assets/Food/Breakfast/Baked Oats/yogurt.jpg
 file: proteinbakedoatsyogurt

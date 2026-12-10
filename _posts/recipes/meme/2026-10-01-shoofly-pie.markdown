@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/shoofly-pie
 image: /assets/Food/Meme/Shoofly/cover.jpg
 file: shoofly

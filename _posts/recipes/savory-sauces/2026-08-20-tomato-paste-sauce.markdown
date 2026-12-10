@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/tomato-paste-sauce
 image: /assets/Food/Savory Sauces/Tomato Paste Sauce/cover.jpg
 file: tomatopastesauce

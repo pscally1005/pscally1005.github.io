@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/spaghetti-and-meatballs
 image: /assets/Food/Ground Meat/Spaghetti and Meatballs/cover.jpg
 file: meatballsspaghettisquash

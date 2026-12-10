@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/cauliflower-pizza
 image: /assets/Food/Bread/Cauli Pizza/cauli-pizza-cover.jpg
 file: caulipizza

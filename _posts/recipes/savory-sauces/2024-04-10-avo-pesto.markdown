@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/avocado-pesto
 image: /assets/Food/Savory Sauces/Avo Pesto/cover.jpg
 file: avopesto

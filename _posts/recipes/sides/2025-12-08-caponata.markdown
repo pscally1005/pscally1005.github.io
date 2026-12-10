@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/caponata
 image: /assets/Food/Sides/Caponata/cover.jpg
 file: caponata

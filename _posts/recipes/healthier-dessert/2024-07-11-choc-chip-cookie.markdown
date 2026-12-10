@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/chocolate-chip-date-cookies
 image: /assets/Food/Healthier Dessert/Choc Chip Cookie/chickpea-date-cover.jpg
 file: chocchipcookie

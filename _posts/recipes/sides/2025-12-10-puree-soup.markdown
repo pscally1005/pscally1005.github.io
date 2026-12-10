@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/puree-veggie-soup
 image: /assets/Food/Sides/Puree Soup/cover.jpg
 file: pureesoup

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/banana-baked-oats
 image: /assets/Food/Breakfast/Baked Oats/Banana/cover.jpg
 file: proteinbakedoatsbanana

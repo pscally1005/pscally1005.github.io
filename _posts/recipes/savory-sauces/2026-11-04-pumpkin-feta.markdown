@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pumpkin-whipped-feta
 image: /assets/Food/Savory Sauces/Pumpkin Feta/cover.jpg
 file: pumpkinfeta

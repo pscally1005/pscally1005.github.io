@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/vegetarian-meal
 image: /assets/Food/Meatless/Vegetarian/cover.jpg
 file: vegetarian

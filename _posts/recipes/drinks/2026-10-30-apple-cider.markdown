@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/apple-cider
 image: /assets/Food/Drinks/Apple Cider/cover1.jpg
 file: applecider

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/white-bean-milkshake
 image: /assets/Food/Meme/Milkshake/bean-shake.jpg
 file: beanicecream

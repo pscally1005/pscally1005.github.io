@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cannoli-dip
 image: /assets/Food/Sweet Spreads/Cannoli dip/cover2.jpg
 file: cannolidip

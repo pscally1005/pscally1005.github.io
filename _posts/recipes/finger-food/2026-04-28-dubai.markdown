@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/dubai-chocolate
 image: /assets/Food/Finger Food/Dubai/cover.jpg
 file: dubai

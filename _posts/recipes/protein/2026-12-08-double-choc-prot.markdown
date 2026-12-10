@@ -19,6 +19,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/double-chocolate-protein-bars
 image: /assets/Food/Protein Powder/Double Choc Prot/cover.jpg
 file: doublechocprot

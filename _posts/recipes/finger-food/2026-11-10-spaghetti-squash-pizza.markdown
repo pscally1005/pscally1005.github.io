@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/spaghetti-squash-pizza
 image: /assets/Food/Finger Food/Spaghetti Squash Pizza/cover.jpg
 file: spaghettisquashpizza

@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cauliflower-gnocchi
 image: /assets/Food/Meatless/Gnocchi/cover-1.jpg
 file: gnocchi

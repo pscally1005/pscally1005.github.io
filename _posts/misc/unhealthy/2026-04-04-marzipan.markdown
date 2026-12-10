@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chocolate-covered-marzipan
 image: /assets/Misc/Unhealthy/Marzipan/cover1.jpg
 file: chocolatemarzipanstore

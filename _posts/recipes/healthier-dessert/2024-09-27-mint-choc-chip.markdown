@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/mint-chocolate-chip-date-cookies
 image: /assets/Food/Healthier Dessert/Mint Chip/mint-chip-cover-green.jpg
 file: mintchip

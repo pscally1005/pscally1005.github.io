@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/tropical-salsa
 image: /assets/Food/Savory Sauces/Tropical Salsa/salsa.jpg
 file: tropical

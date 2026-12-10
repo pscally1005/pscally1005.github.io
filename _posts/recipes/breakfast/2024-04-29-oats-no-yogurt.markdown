@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/no-yogurt-oatmeal
 image: /assets/Food/Breakfast/No Yo/cover.jpg
 file: oatsnoyogurt

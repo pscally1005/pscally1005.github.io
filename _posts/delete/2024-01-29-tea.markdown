@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/banana-tea
 image: /assets/Food/Drinks/Banana Tea/tea-cover.jpg
 file: tea

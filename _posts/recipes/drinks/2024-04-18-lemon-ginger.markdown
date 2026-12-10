@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/lemon-ginger-tea
 image: /assets/Food/Drinks/Lemon Ginger/cover.jpg
 file: lemonginger

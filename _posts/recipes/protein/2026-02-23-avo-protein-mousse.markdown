@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/avocado-protein-mousse
 image: /assets/Food/Protein Powder/Avo protein mousse/cover.jpg
 file: avoprotmousse

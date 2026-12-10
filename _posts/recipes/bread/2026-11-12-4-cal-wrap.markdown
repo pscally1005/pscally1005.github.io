@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/four-calorie-wraps
 image: /assets/Food/Bread/4 Cal Wrap/cover.jpg
 file: 4calwrap

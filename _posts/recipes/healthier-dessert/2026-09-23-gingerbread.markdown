@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/gingerbread
 image: /assets/Food/Healthier Dessert/Gingerbread/cover.jpg
 file: gingerbreadwwsfs

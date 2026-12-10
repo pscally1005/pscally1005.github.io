@@ -21,6 +21,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/no-nut-fudge-bars
 image: /assets/Food/Healthier Dessert/No Nut Fudge Bars/cover.jpg
 file: nonutfudgebars

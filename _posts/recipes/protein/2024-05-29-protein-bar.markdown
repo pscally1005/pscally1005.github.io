@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: yes
 beans: no
+pizza: no
 permalink: /recipes/protein-bar
 image: /assets/Food/Protein Powder/Protein Bar/protein-bar.jpg
 file: proteinbar

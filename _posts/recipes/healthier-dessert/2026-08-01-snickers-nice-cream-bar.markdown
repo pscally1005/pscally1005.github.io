@@ -20,6 +20,7 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/snickers-nice-cream-bar
 image: /assets/Food/Healthier Dessert/Snickers Nice Cream/cover1.jpg
 file: snickersicecream

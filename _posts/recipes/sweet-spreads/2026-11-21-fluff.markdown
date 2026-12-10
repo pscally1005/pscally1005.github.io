@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/marshmallow-fluff
 image: /assets/Food/Sweet Spreads/Fluff/bowl.jpg
 file: fluffmaple

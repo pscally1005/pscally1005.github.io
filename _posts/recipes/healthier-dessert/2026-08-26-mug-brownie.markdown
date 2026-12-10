@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/mug-brownie
 image: /assets/Food/Healthier Dessert/Mug Brownie/cover.jpg
 file: mugbrownie

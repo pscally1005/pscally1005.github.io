@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/raspberry-chocolate-banana-bread
 image: /assets/Food/Healthier Dessert/Rasp Choc Ban Bread/cover.jpg
 file: raspchocbananabread

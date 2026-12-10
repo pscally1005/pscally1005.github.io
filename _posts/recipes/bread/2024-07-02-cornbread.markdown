@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cornbread
 image: /assets/Food/Bread/Cornbread/cornbread-cover.jpg
 file: cornbread

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/coffee-loaf
 image: /assets/Food/Meme/Coffee Loaf/cover.jpg
 file: coffeeloaf

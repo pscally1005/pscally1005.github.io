@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/deep-dish-pizza
 image: /assets/Food/Meatless/Deep Dish/cover.jpg
 file: deepdish

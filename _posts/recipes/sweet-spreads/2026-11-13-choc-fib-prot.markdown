@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/chocolate-fiber-protein-spread
 image: /assets/Food/Sweet Spreads/Choc Fib Prot/topped.jpg
 file: chocfibprotspread

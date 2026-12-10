@@ -21,6 +21,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/cauliflower-cookies
 image: /assets/Food/Meme/Cauli cookies/cover.jpg
 file: caulicookies

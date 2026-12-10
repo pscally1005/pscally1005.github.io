@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/nutty-veggies
 image: /assets/Food/Meme/Nutty Veggies/cover2.jpg
 file: nuttyveggiesalmond

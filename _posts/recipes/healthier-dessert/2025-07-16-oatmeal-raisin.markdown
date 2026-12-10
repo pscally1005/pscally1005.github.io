@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/oatmeal-raisin-cookies
 image: /assets/Food/Healthier Dessert/Oatmeal Raisin/cover.jpg
 file: oatmealraisin

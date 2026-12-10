@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/barlotto
 image: /assets/Food/Sides/Barlotto/cover.jpg
 file: barlotto

@@ -21,6 +21,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/sweet-potato-pizza
 image: /assets/Food/Sides/Sw Pot Pizza/cover.jpg
 file: swpotpizzaoat

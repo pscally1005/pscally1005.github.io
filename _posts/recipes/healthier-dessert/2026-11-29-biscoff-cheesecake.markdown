@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/biscoff-cheesecake
 image: /assets/Food/Healthier Dessert/Biscoff Cheesecake/cover.jpg
 file: biscoffcheesecake

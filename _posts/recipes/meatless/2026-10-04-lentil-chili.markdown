@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/lentil-tofu-chili
 image: /assets/Food/Meatless/Lentil Chili/cover.jpg
 file: lentilchili

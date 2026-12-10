@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/mooncakes
 image: /assets/Food/Healthier Dessert/Mooncakes/cover-1.jpg
 file: mooncakes

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/roasted-vegetables
 image: /assets/Food/Sides/Roasted Veggie/cover.jpg
 file: veggies

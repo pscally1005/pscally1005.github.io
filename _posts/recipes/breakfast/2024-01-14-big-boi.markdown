@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/big-boi
 image: /assets/Food/Breakfast/Big Boi/big-boi.jpg
 file: bigboi

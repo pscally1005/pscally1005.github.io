@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/apple-cider-donuts
 image: /assets/Food/Healthier Dessert/Apple Cider Donuts/cover.jpg
 file: ciderdonuts

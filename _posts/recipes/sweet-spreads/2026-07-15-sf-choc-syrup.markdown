@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sugar-free-chocolate-syrup
 image: /assets/Food/Sweet Spreads/SF Choc Syrup/cover.jpg
 file: sfchocsyrup

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/english-muffin
 image: /assets/Food/Bread/English Muffin/cover.jpg
 file: englishmuffin

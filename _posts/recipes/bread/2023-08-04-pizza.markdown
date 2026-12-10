@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: yes
 permalink: /recipes/pizza
 image: /assets/Food/Bread/Pizza/pizza-cover.jpg
 file: pizza

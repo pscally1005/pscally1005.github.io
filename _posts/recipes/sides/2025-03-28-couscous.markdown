@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/couscous
 image: /assets/Food/Sides/Couscous/couscous.jpg
 file: couscous

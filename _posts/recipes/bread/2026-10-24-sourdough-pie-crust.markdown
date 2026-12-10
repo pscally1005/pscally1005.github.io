@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/sourdough-pie-crust
 image: /assets/Food/Bread/Sourdough Pie Crust/cover.jpg
 file: sourdoughpiecrust

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/pumpkin-baked-oats
 image: /assets/Food/Breakfast/Baked Oats/Pumpkin/cover.jpg
 file: proteinbakedoatspumpkin

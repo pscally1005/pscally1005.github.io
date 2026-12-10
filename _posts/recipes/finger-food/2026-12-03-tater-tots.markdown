@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/tater-tots
 image: /assets/Food/Finger Food/Tater Tots/no-bite.jpg
 file: tatertots

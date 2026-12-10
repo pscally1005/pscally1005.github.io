@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/oats-banana
 image: /assets/Food/Breakfast/Oatmeal/oats-banana-1.jpg
 file: oatsbanana

@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/soy-cured-egg-yolks
 image: /assets/Food/Sides/Soy Cured/cover.jpg
 file: soycuredegg

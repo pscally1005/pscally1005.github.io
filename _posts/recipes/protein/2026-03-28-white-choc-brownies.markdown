@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/no-bake-white-chocolate-protein-brownies
 image: /assets/Food/Protein Powder/White Choc Brownie/cover1.jpg
 file: whitechocprotbrownie

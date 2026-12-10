@@ -20,6 +20,7 @@ copycat: yes
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/vanilla-yogurt
 image: /assets/Food/Breakfast/Vanilla Yogurt/cover.jpg
 file: vanillayogurtff

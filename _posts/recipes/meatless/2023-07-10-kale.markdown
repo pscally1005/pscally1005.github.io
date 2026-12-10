@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: yes
+pizza: no
 permalink: /recipes/kale
 image: /assets/Food/Meatless/Kale/kale.jpg
 file: kale

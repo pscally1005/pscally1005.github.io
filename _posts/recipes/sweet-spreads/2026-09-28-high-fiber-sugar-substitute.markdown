@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/high-fiber-sugar-substitute
 image: /assets/Food/Sweet Spreads/High fiber sugar substitute/cover.jpg
 file: highfibersugarsub

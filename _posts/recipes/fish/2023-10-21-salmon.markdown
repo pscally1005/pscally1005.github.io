@@ -20,6 +20,7 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/salmon-and-crunchy-salad
 image: /assets/Food/Fish/Salmon/salmon-cover.jpg
 file: salmon

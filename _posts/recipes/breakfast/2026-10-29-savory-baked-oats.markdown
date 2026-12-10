@@ -20,6 +20,7 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
+pizza: no
 permalink: /recipes/savory-baked-oats
 image: /assets/Food/Breakfast/Baked Oats/Savory/cover.jpg
 file: proteinbakedoatssavory
