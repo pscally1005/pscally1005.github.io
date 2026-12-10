@@ -19,7 +19,6 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/classic-fudge
 image: /assets/Misc/Unhealthy/Fudge/fudge-cover.jpg
 file: fudge

@@ -20,7 +20,6 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/nutella-cookie
 image: /assets/Misc/Unhealthy/Nutella Cookie/cover.jpg
 file: nutellacookie

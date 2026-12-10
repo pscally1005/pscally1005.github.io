@@ -20,7 +20,6 @@ copycat: no
 vic: yes
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/chicken-biscuits
 image: /assets/Misc/Unhealthy/Biscuits/White/cover.jpg
 file: biscuits

@@ -20,7 +20,6 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/whipped-evoo
 image: /assets/Misc/Unhealthy/Whipped EVOO/cover.jpg
 file: evoospread

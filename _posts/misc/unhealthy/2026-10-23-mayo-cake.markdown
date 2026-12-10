@@ -20,7 +20,6 @@ copycat: no
 vic: no
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/chocolate-mayo-cake
 image: /assets/Misc/Unhealthy/Mayo Cake/cover.jpg
 file: mayocake

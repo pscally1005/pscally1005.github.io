@@ -20,7 +20,6 @@ copycat: yes
 vic: yes
 protein_bar: no
 beans: no
-pizza: no
 permalink: /recipes/peanut-butter-cups
 image: /assets/Misc/Unhealthy/Peanut Butter Cups/cover2.jpg
 file: peanutbuttercups
