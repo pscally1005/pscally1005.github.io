@@ -70,7 +70,7 @@ Instructions:
 - Transfer to a <a href='https://amzn.to/4vamaBm'>mason jar</a>. Store at room temperature for up to a week.
 Notes:
 - |
-  If you've ever made <a href='/recipes/natural-peanut-butter'>nut butter</a>, you know that you need to be patient when blending. The <a href='/misc/nuts'>nuts</a> will naturally release their <a href='/misc/fats'>oils</a> as they blend, forming a creamy <a href='/recipes/natural-peanut-butter'>nut butter</a> without the need for any oil.<br><br>
+  If you've ever made <a href='/recipes/natural-peanut-butter'>nut butter</a>, you know that you need to be patient when blending. The <a href='/misc/nuts'>nuts</a> will naturally release their oils as they blend, forming a creamy <a href='/recipes/natural-peanut-butter'>nut butter</a> without the need for any <a href='/misc/fake-healthy-foods#seed-oil'>oil</a>.<br><br>
 
   <a href='https://link.amazon/B0dAdVfzm'>Cacao nibs</a> are the same way, but it may take a bit longer. Have faith, and wear earplugs. I promise you'll end up with cacao nib butter if you have a strong <a href='https://amzn.to/4q0AUjI'>food processor</a>.
 

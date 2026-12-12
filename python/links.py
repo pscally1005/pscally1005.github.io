@@ -9613,6 +9613,7 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate banana bread instead",
+    "release their oils",
     "invert the cake",
     "healthy, gluten free pizza crust",
     "such as reese's peanut butter cup",
