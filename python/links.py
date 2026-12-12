@@ -8944,6 +8944,16 @@ LINKS = {
         "bean recipes",
         "bean recipe"
     ],
+    "/pizza": [
+        "pizza",
+        "pizzas",
+        "pizza dough",
+        "pizza doughs"
+        "pizza recipe",
+        "pizza recipes",
+        "pizza crust",
+        "pizza crusts"
+    ],
 
     # RECIPE TYPES
     "/recipes/bread": [
@@ -9615,7 +9625,7 @@ EXCLUDED_PHRASES = [
     "chocolate banana bread instead",
     "release their oils",
     "invert the cake",
-    "healthy, gluten free pizza crust",
+    # "healthy, gluten free pizza crust",
     "such as reese's peanut butter cup",
     'can "butter"',
     'about 12" long',
@@ -10113,7 +10123,7 @@ EXCLUDED_PHRASES = [
     "corn cake",
     "bodily fat",
     "body fat",
-    "pizza crust",
+    # "pizza crust",
     "1 dessert",
     "double chocolate",
     "cookie is set",
