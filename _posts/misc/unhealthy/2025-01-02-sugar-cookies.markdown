@@ -5,8 +5,6 @@ date:   2025-01-03 00:00:00 -0500
 categories:
 - Misc.
 - Unhealthy Recipes
-cookie: yes
-copycat: no
 hummus: no
 oatmeal: no
 yogurt: no
@@ -16,7 +14,7 @@ soup_stew: no
 salad: no
 dressing: no
 brownie: no
-cookie: no
+cookie: yes
 copycat: no
 vic: yes
 protein_bar: no
