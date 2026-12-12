@@ -34,6 +34,11 @@
       "email": "test@example.com",
       "token": "sT122Lmfhl9aWZHOAfliDghoatpPaAOe",
       "subscribed_at": "2026-12-12T21:00:10+00:00"
+    },
+    {
+      "email": "loler4332@gmail.com",
+      "token": "NOAElwMa6-s79B1fw-sVH9episBrRkJ8",
+      "subscribed_at": "2026-12-12T21:03:57+00:00"
     }
   ]
 }
