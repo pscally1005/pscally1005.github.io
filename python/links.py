@@ -9624,6 +9624,11 @@ EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate banana bread instead",
     "release their oils",
+    "return the pizzas",
+    "thick pizza",
+    "thick pizza crust",
+    "let the pizzas",
+    "topped pizza",
     "invert the cake",
     # "healthy, gluten free pizza crust",
     "such as reese's peanut butter cup",
@@ -11981,7 +11986,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-31")):
+            if not file.startswith(("2026-12-30")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 
