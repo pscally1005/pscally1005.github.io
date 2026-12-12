@@ -22,7 +22,9 @@ layout: base
 
   {% assign is_misc_page = false %}
   {% if page.categories == "Misc." or page.categories[0] == "Misc." %}
-    {% assign is_misc_page = true %}
+    {% unless page.title == "Unhealthy Recipes" %}
+      {% assign is_misc_page = true %}
+    {% endunless %}
   {% endif %}
 
   <!-- Recipe and article filters -->
