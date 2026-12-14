@@ -84,7 +84,7 @@ Instructions:
 - Chill in the fridge for 2 hours before cutting into 9 squares.
 - <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/cut.jpg' alt='' class='instruction-image'>
 
-- Separate the <a href='/protein-bar'>protein bars</a> with pieces of parchment paper. Transfer to an airtight container or bag. Store in the fridge for up to 1 week or the freezer indefinitely.
+- Separate the <a href='/protein-bar'>protein bars</a> with pieces of parchment paper. Transfer to an airtight container or bag. Store in the freezer indefinitely. Eat them directly out of the freezer.
 - <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/cover.jpg' alt='' class='instruction-image'>
 Notes:
 - |
