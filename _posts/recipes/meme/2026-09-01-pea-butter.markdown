@@ -76,7 +76,7 @@ Instructions:
 - Use as you would <a href='/recipes/natural-peanut-butter'>peanut butter</a>.
 - <img src='/assets/Food/Meme/Pea Butter/jar.jpg' alt='' class='instruction-image'>
 Notes:
-- I'm using <a href='https://amzn.to/4aXnK21'>unflavored pea protein powder</a>, but can also use <a href='https://amzn.to/4llkGj5'>vanilla</a>, <a href='https://amzn.to/3HXUMDC'>chocolate</a>, or <a href='/misc/dairy#whey'>unflavored whey protein powder</a>. I have not yet tried <a href='#recipe'>this recipe</a> with <a href='/misc/dairy#casein'>casein</a>, but I imagine it would work.
+- I'm using <a href='https://amzn.to/4aXnK21'>unflavored pea protein powder</a>, but can also use <a href='https://amzn.to/4llkGj5'>vanilla</a>, <a href='https://amzn.to/3HXUMDC'>chocolate</a>, or <a href='https://amzn.to/4kBoGeY'>unflavored</a> <a href='/misc/dairy#whey'>whey protein powder</a>. I have not yet tried <a href='#recipe'>this recipe</a> with <a href='/misc/dairy#casein'>casein</a>, but I imagine it would work.
 
 - I'm using <a href='/misc/olive-oil'>EVOO</a>, but any other <a href='/misc/olive-oil'>oil</a>, like <a href='/misc/nuts#coconut'>virgin coconut oil</a> or avocado oil would work here.
 

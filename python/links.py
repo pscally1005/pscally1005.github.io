@@ -13,6 +13,46 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/protein-blondie": [
+        "protein blondie",
+        "protein blondies",
+        "high protein blondie",
+        "high protein blondies",
+        "high-protein blondie",
+        "high-protein blondies",
+        "no bake blondie",
+        "no bake blondies",
+        "no-bake protein blondie",
+        "no-bake protein blondies",
+        "no bake high protein blondie",
+        "no bake high protein blondies",
+        "no-bake high-protein blondie",
+        "no-bake high-protein blondies",
+        "chocolate chip protein bar",
+        "chocolate chip protein bars",
+        "chocolate chip high protein bar",
+        "chocolate chip high protein bars",
+        "chocolate chip high-protein bar",
+        "chocolate chip high-protein bars",
+        "cookie dough protein bar",
+        "cookie dough protein bars",
+        "cookie dough high protein bar",
+        "cookie dough high protein bars",
+        "cookie dough high-proteinb bar",
+        "cookie dough high-protein bars",
+        "no bake chocolate chip cookie dough protein bar",
+        "no bake chocolate chip cookie dough protein bars",
+        "no-bake chocolate chip cookie dough protein bar",
+        "no-bake chocolate chip cookie dough protein bars",
+        "no bake chocolate chip cookie dough high protein bar",
+        "no bake chocolate chip cookie dough high protein bars",
+        "no-bake chocolate chip cookie dough high protein bar",
+        "no-bake chocolate chip cookie dough high protein bars",
+        "no bake chocolate chip cookie dough high-protein bar",
+        "no bake chocolate chip cookie dough high-protein bars",
+        "no-bake chocolate chip cookie dough high-protein bar",
+        "no-bake chocolate chip cookie dough high-protein bars",
+    ],
     "/recipes/protein-bbq-sauce": [
         "protein bbq sauce",
         "protein barbecue sauce",
@@ -11986,7 +12026,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2026-12-30")):
+            if not file.startswith(("2027-01-01")):
             # if not file.startswith(("protein_bars", "quest_ranking")):
                 continue
 
