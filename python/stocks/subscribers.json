@@ -54,6 +54,11 @@
       "email": "fscally@yahoo.com",
       "token": "C754glcU3mYT1eguc_xX3gvdPxjG-brg",
       "subscribed_at": "2026-12-14T19:39:10+00:00"
+    },
+    {
+      "email": "test@test.com",
+      "token": "FsztJakGIuwaJKGDXNC5PBRN9wBLjkwT",
+      "subscribed_at": "2026-12-14T19:42:41+00:00"
     }
   ]
 }
