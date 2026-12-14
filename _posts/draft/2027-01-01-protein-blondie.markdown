@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  No-Bake Chocolate Chip Protein Bars
+title:  No-Bake Cookie Dough Protein Bars
 date:   2026-12-14 00:00:00 -0500
 categories:
 - Recipes
@@ -22,9 +22,9 @@ vic: no
 protein_bar: yes
 beans: no
 pizza: no
-permalink: /recipes/protein-blondie
-image: /assets/Food/Protein Powder/Prot Blondie/cover.jpg
-file: proteinblondiemaple
+permalink: /recipes/cookie-dough-protein-bars
+image: /assets/Food/Protein Powder/Cookie Dough Protein Bars/cover.jpg
+file: cookiedoughproteinbarssfs
 servingSize: 1 bar (49 g)
 section1:
 start2:
@@ -50,6 +50,9 @@ tags:
 - cookie dough
 - cookies
 - powdered peanut butter
+- pb2
+- pbfit
+- pb fit
 - high protein
 - high-protein
 - no bake
@@ -65,38 +68,47 @@ tags:
 - sugar free syrup
 - gluten-free
 - gluten free
-Description: These No-Bake Chocolate Chip Cookie Dough Protein Bars are simple and delicious. They're made with a protein-packed base of powdered peanut butter and whey. They're refined sugar free, using maple syrup or any other liquid sweetener of your choice. And the chocolate chips and flaky salt take this cookie dough flavored protein bar to the next level!
+Description: These No-Bake Chocolate Chip Cookie Dough Protein Bars are simple and delicious. Made with a <a href='/misc/protein'>protein</a>-packed base of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, they're sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and topped with chocolate chips and flaky salt. These <a href='/cookies'>cookie dough</a> inspired <a href='/protein-bar'>protein bars</a> are on another level!
 Instructions:
-- Line a 9" square baking pan with parchment paper.
+- Line a <a href='https://amzn.to/3YY2H9q'>9" square baking pan</a> with parchment paper.
 
-- In a large bowl, mix together powdered peanut butter, whey, salt, liquid sweetener, and milk of choice with a silicone spatula until fully combined. You should have a very sticky dough.
-- <img src='/assets/Food/Protein Powder/Prot Blondie/bowl.jpg' alt='' class='instruction-image'>
+- In a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, mix together <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='#proteins'>whey protein powder</a>, salt, <a href='#sweeteners'>liquid sweetener</a>, <a href='#milks'>milk of choice</a>, and <a href='https://amzn.to/43MkDqr'>vanilla extract</a> with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until fully combined. You should have a very sticky dough.
+- <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/bowl.jpg' alt='' class='instruction-image'>
 
-- Transfer the dough to your prepared pan. Lightly wet your spatula to prevent sticking, and press down into an even layer.
-- <img src='/assets/Food/Protein Powder/Prot Blondie/pan.jpg' alt='' class='instruction-image'>
+- Transfer the dough to your prepared <a href='https://amzn.to/3YY2H9q'>pan</a>. Lightly wet your <a href='https://amzn.to/40F2aK0'>spatula</a> to prevent sticking, and press down into an even layer.
+- <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/pan.jpg' alt='' class='instruction-image'>
 
 - Top with chocolate chips and optionally some flaky salt. Press them into the dough.
-- <img src='/assets/Food/Protein Powder/Prot Blondie/choc.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/choc.jpg' alt='' class='instruction-image'>
 
 - Chill in the fridge for 2 hours before cutting into 9 squares.
-- <img src='/assets/Food/Protein Powder/Prot Blondie/cut.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/cut.jpg' alt='' class='instruction-image'>
+
+- Separate the <a href='/protein-bar'>protein bars</a> with pieces of parchment paper. Transfer to an airtight container or bag. Store in the fridge for up to 1 week or the freezer indefinitely.
+- <img src='/assets/Food/Protein Powder/Cookie Dough Protein Bars/cover.jpg' alt='' class='instruction-image'>
 Notes:
-- Any of the following liquid sweetener options will work here:<b></b>
-- INGREDIENTS(proteinblondiesweeteners)
+- |
+  <div id='proteins' class='table-of-contents-2'></div>
+  I'm using <a href='https://amzn.to/4llkGj5'>vanilla</a> <a href='/misc/dairy#whey'>whey</a> here, but <a href='https://amzn.to/3HXUMDC'>chocolate</a> or <a href='https://amzn.to/4kBoGeY'>unflavored</a> will also work. You may need some additional sweetener (<a href='/recipes/sugar-free-syrup'>sugar free syrup</a>) and flavor (<a href='https://amzn.to/43MkDqr'>vanilla extract</a>) if you use <a href='https://amzn.to/4kBoGeY'>unflavored</a> though.
 
-- Any of the following milk options will work here:<b></b>
-- INGREDIENTS(proteinblondiemilks)
+- |
+  <div id='sweeteners' class='table-of-contents-2'></div>
+  Any of the following liquid sweetener options will work here:<b></b>
+- INGREDIENTS(cookiedoughproteinbarssweeteners)
 
-- I'm using <a href='https://amzn.to/4llkGj5'>vanilla</a> <a href='/misc/dairyt#whey'>whey protein powder</a> here, but <a href='https://amzn.to/3HXUMDC'>chocolate</a> or <a href='https://amzn.to/4kBoGeY'>unflavored</a> will also work. You may need some additional sweetener (<a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a>) and flavor (<a href='https://amzn.to/43MkDqr'>vanilla extract</a>) if you use <a href='https://amzn.to/4kBoGeY'>unflavored</a> though.
+- |
+  <div id='milks' class='table-of-contents-2'></div>
+  Any of the following milk options will work here:<b></b>
+- INGREDIENTS(cookiedoughproteinbarsmilks)
 
-- Below is a nutritional comparison of <a href='#recipe'>the recipe as-is</a> (with <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> and standard chocolate chips), versus making the protein bars with sugar free syrup and use sugar free chocolate chips.
+- Below is a nutritional comparison of <a href='#recipe'>the recipe as-is</a> (with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a>) versus making the <a href='/protein-bar'>protein bars</a> with <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> and standard chocolate chips.
 - |
   COMPARE(
-    "proteinblondiemaple",
-    "proteinblondiesfs";
+    "cookiedoughproteinbarssfs",
+    "cookiedoughproteinbarsmaple";
 
-    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple Syrup</a>",
-    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>";
+    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple Syrup</a>";
 
     "Calories",
     "Protein",

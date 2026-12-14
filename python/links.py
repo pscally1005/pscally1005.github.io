@@ -13,7 +13,7 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
-    "/recipes/protein-blondie": [
+    "/recipes/cookie-dough-protein-bars": [
         "protein blondie",
         "protein blondies",
         "high protein blondie",
@@ -7868,7 +7868,9 @@ LINKS = {
     ],
     "https://amzn.to/4kGEfC5": [
         "sugar free chocolate chips",
-        "sugar free chocolate chip"
+        "sugar free chocolate chip",
+        "sugar-free chocolate chips",
+        "sugar-free chocolate chip"
     ],
     "https://amzn.to/43lbOE5": [
         "magnesium glycinate",
@@ -9662,6 +9664,8 @@ LINKS = {
 
 EXCLUDED_PHRASES = [
     "certainly be baking",
+    "following liquid sweetener",
+    "following milk",
     "chocolate banana bread instead",
     "release their oils",
     "return the pizzas",
