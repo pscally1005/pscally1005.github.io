@@ -1,7 +1,8 @@
-# Weekday stock report, target 7:00 AM US Eastern (handles EST/EDT).
+# Weekday stock report, targeting 7:00 AM US Eastern (handles EST/EDT).
 #
-# GitHub cron is UTC-only and often starts late. We schedule 11:00 + 12:00 UTC
-# (7 AM EDT and 7 AM EST) and send at most once per Eastern calendar day.
+# GitHub cron is UTC-only and best-effort; runs may start late. Both UTC
+# triggers cover daylight saving time, and scheduled runs send once per
+# Eastern calendar day regardless of runner delay.
 #
 # Required secrets: SMTP_HOST, SMTP_USER, SMTP_PASSWORD
 
@@ -35,17 +36,9 @@ jobs:
           fi
 
           EASTERN_DATE=$(TZ=America/New_York date +%Y-%m-%d)
-          EASTERN_HOUR=$(TZ=America/New_York date +%H)
           echo "eastern_date=$EASTERN_DATE" >> "$GITHUB_OUTPUT"
           echo "Eastern now: $(TZ=America/New_York date '+%Y-%m-%d %H:%M %Z')"
-
-          # Allow 7–10 AM Eastern so delayed GitHub runners still send once.
-          if [ "$EASTERN_HOUR" -lt 7 ] || [ "$EASTERN_HOUR" -gt 10 ]; then
-            echo "send=false" >> "$GITHUB_OUTPUT"
-            echo "Outside send window (hour $EASTERN_HOUR Eastern)."
-            exit 0
-          fi
-
+          echo "Scheduled trigger received; sending unless already sent today."
           echo "send=true" >> "$GITHUB_OUTPUT"
 
       - name: Skip if already sent today
