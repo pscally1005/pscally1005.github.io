@@ -68,7 +68,7 @@ tags:
 - sugar free syrup
 - gluten-free
 - gluten free
-Description: These No-Bake Chocolate Chip Cookie Dough Protein Bars are simple and delicious. Made with a <a href='/misc/protein'>protein</a>-packed base of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, they're sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and topped with chocolate chips and flaky salt. These <a href='/cookies'>cookie dough</a> inspired <a href='/protein-bar'>protein bars</a> are on another level!
+Description: These No-Bake <a href='/cookies'>Cookie Dough</a> <a href='/protein-bar'>Protein Bars</a> are simple and delicious. Made with a <a href='/misc/protein'>protein</a>-packed base of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, they're sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and topped with chocolate chips and flaky salt. These <a href='/cookies'>cookie dough</a> inspired <a href='/protein-bar'>protein bars</a> are on another level!
 Instructions:
 - Line a <a href='https://amzn.to/3YY2H9q'>9" square baking pan</a> with parchment paper.
 
