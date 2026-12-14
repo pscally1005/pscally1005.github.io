@@ -59,6 +59,11 @@
       "email": "test@test.com",
       "token": "FsztJakGIuwaJKGDXNC5PBRN9wBLjkwT",
       "subscribed_at": "2026-12-14T19:42:41+00:00"
+    },
+    {
+      "email": "test2@test2.com",
+      "token": "fMBaNQN0lBS5u0ZeK1okxM6c-HYyLegA",
+      "subscribed_at": "2026-12-14T19:43:57+00:00"
     }
   ]
 }
