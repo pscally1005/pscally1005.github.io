@@ -1642,6 +1642,8 @@ def grams(food, mass, vol):
             m = "90"
         elif vol == "16 tbsp" or vol == "1 cup":
             m = "96"
+        elif vol == "24 tbsp" or vol == "1.5 cup" or vol == "1 1/2 cup":
+            m = "144"
 
 
     # Chia seeds

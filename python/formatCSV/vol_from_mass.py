@@ -1549,6 +1549,8 @@ def vol_from_mass(food, mass, vol):
             v = "15 tbsp"
         elif mass == "96":
             v = "1 cup"
+        elif mass == "144":
+            v = "1 1/2 cup"
 
     # Chia seeds
     elif food == "Chia seeds":

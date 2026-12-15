@@ -8,11 +8,23 @@ POSTS_DIR = r"C:\Users\mets1\Documents\website\_posts"
 # POSTS_DIR = r"C:\Users\mets1\Documents\website\_includes"
 # POSTS_DIR = r"C:\Users\mets1\Documents\GitHub\pscally1005.github.io\_posts"
 DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
-DATA_FILES = ("protein_bars.yml", "quest_ranking.yml")
+# DATA_FILES = ("protein_bars.yml", "quest_ranking.yml")
 
 LINKS = {
 
     # RECIPES
+    "/recipes/no-protein-powder-brownies": [
+        "no protein powder brownies",
+        "no protein powder brownies",
+        "high protein brownies (without protein powder)",
+        "high-protein brownies (without protein powder)",
+        "high protein brownies without protein powder",
+        "high-protein brownies without protein powder",
+        "high protein brownie (without protein powder)",
+        "high-protein brownie (without protein powder)",
+        "high protein brownie without protein powder",
+        "high-protein brownie without protein powder",
+    ],
     "/recipes/cookie-dough-protein-bars": [
         "protein blondie",
         "protein blondies",
@@ -4425,6 +4437,8 @@ LINKS = {
         "classic cookie dough",
         "typical homemade cookie",
         "standard version of cookies",
+        "regular cookies",
+        "regular cookie"
     ],
     "/recipes/chocolate-chip-date-cookies": [
         "chocolate chip date cookies",
@@ -7165,7 +7179,7 @@ LINKS = {
         "aloha",
         "alohas"
     ],
-    "https://amzn.to/4j6wd7T": [
+    "https://link.amazon/B0hTpS3gf": [
         "atkins bars",
         "atkins bar",
         "atkins protein bars",
@@ -7190,7 +7204,7 @@ LINKS = {
         "built",
         "builts"
     ],
-    "https://amzn.to/4sjBewv": [
+    "https://link.amazon/B0d9BwPed": [
         "clif builders bars",
         "clif builders bar",
         "clif builder bars",
@@ -7307,7 +7321,7 @@ LINKS = {
         "no cows",
         "nocows"
     ],
-    "https://amzn.to/4k6zt3F": [
+    "https://link.amazon/B0aSsEsSV": [
         # "one",
         # "one's",
         # "ones",
@@ -7318,7 +7332,7 @@ LINKS = {
         "one bar protein bars",
         "one bar protein bar",
     ],
-    "https://amzn.to/3VXWuvO": [
+    "https://link.amazon/B0cd07K7l": [
         "perfect bars",
         "perfect bar",
         "perfect protein bars",
@@ -7326,7 +7340,7 @@ LINKS = {
         "perfect snacks",
         "perfect bar",
     ],
-    "https://amzn.to/4xXZMxi": [
+    "https://link.amazon/B00HJb6dF": [
         "power crunch bars",
         "power crunch bar",
         "powercrunch bars",
@@ -7348,7 +7362,7 @@ LINKS = {
         "pure proteins",
         "pureproteins"
     ],
-    "https://link.amazon/B0fJCrTM7": [
+    "https://link.amazon/B05BA4Gfs": [
         "quest bars",
         "quest bar",
         "quest protein bars",
@@ -7392,8 +7406,26 @@ LINKS = {
         "standard clif bars",
         "standard clif bar"
     ],
+    "https://link.amazon/B0j6MybJb": [
+        "stars & honey",
+        "stars and honey",
+        "stars + honey",
+        "stars & honey bars",
+        "stars and honey bars",
+        "stars + honey bars",
+        "stars & honey bar",
+        "stars and honey bar",
+        "stars + honey bar",
+        "stars & honey protein bars",
+        "stars and honey protein bars",
+        "stars + honey protein bars",
+        "stars & honey protein bar",
+        "stars and honey protein bar",
+        "stars + honey protein bar"
+    ],
     "https://link.amazon/B0fJCrTM7": [
-        "quest bar variety pack"
+        "quest bar variety pack",
+        "quest variety pack"
     ],
     "https://link.amazon/B04N3ngTi": [
         "oat fiber"
@@ -8018,7 +8050,11 @@ LINKS = {
         "granular sweeteners",
         "granular sweetener"
         "zero calorie sweetener",
-        "low calorie sweetener"
+        "low calorie sweetener",
+        "erythritol + monk fruit blend",
+        "erythritol + monk fruit",
+        "monk fruit + erythritol blend",
+        "monk fruit + erythritol"
     ],
     "https://amzn.to/43vQs5E": [
         "powdered monk fruit",
@@ -9690,8 +9726,16 @@ EXCLUDED_PHRASES = [
     "chocolate chip granola",
     "oreo mint ice cream",
     "like marshmallows",
+    "for a protein bar",
+    "chocolate base",
+    "for a protein bar",
+    "best protein bar I've",
+    "there's a peanut butter and",
+    "coated in chocolate",
+    "(total) sugar",
     "bad marshmallow",
     "happy birthday, s'mores",
+    "chocolate sea salt",
     "peanut butter cup was the",
     "peanut butter flavored inside",
     "protein powder. A Lara Bar",
@@ -12068,8 +12112,8 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            # if not file.startswith(("2027-01-01")):
-            if not file.startswith(("protein_bars")):
+            if not file.startswith(("2027-01-02")):
+            # if not file.startswith(("protein_bars")):
                 continue
 
             # exclude some files
@@ -12094,24 +12138,24 @@ def main():
                 print(f"Updated: {path}")
                 count += 1
 
-    for file in DATA_FILES:
-        path = os.path.join(DATA_DIR, file)
+    # for file in DATA_FILES:
+    #     path = os.path.join(DATA_DIR, file)
 
-        with open(path, "r", encoding="utf-8") as f:
-            original = f.read()
+    #     with open(path, "r", encoding="utf-8") as f:
+    #         original = f.read()
 
-        updated = process_yaml_descriptions(
-            original,
-            ALIAS_LOOKUP,
-            EXCLUDED_PHRASES
-        )
+    #     updated = process_yaml_descriptions(
+    #         original,
+    #         ALIAS_LOOKUP,
+    #         EXCLUDED_PHRASES
+    #     )
 
-        if updated != original:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(updated)
+    #     if updated != original:
+    #         with open(path, "w", encoding="utf-8") as f:
+    #             f.write(updated)
 
-            print(f"Updated: {path}")
-            count += 1
+    #         print(f"Updated: {path}")
+    #         count += 1
 
     print(f"Total files updated: {count}")
 
