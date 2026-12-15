@@ -39,7 +39,7 @@ Rest:
 Cook:
 Source1: https://www.instagram.com/reels/DfAPyEyuQ9-/
 Source2: https://www.poormanprotein.com/recipes/low-cal-cookie-dough
-Source3:
+Source3: https://www.poormanprotein.com/recipes/cookie-dough-protein-bars
 Source4:
 Source5:
 whisk: https://s.samsungfood.com/kJqcV
@@ -67,9 +67,11 @@ tags:
 - high protein cookies
 - protein cookies to eat with a spoon
 Description: |
-  This <a href='/misc/high-protein'>high-protein</a> cookie dough can be enjoyed by the spoonful without you feeling guilty about it. This single serving bowl is made in under 5 minutes, and contains 37 g of <a href='/misc/protein'>protein</a> per 271 <a href='/misc/calories'>calories</a>.<br><br>
+  This <a href='/misc/high-protein'>high-protein</a> <a href='/cookies'>cookie dough</a> can be enjoyed by the spoonful without you feeling guilty about it. This single serving bowl is made in under 5 minutes, and contains 37 g of <a href='/misc/protein'>protein</a> per 271 <a href='/misc/calories'>calories</a>.<br><br>
 
-  For an even lower <a href='/misc/calories'>calorie</a> cookie dough, check out my <a href='/recipes/low-cal-cookie-dough'>76 Calorie Cookie Dough</a>. You can even <a href='/recipes/low-cal-cookie-dough#protein'>add protein to it</a>!
+  For an even lower <a href='/misc/calories'>calorie</a> <a href='/cookies'>cookie dough</a>, check out my <a href='/recipes/low-cal-cookie-dough'>76 Calorie Cookie Dough</a>. You can even <a href='/recipes/low-cal-cookie-dough#protein'>add protein to it</a>!
+
+  Or for another <a href='/cookies'>cookie dough recipe</a> with <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, check out my <a href='/recipes/cookie-dough-protein-bars'>No-Bake Cookie Dough Protein Bars</a>, which is larger batch of <a href='/misc/high-protein'>high protein</a>, <a href='/cookies'>cookie dough</a> flavored <a href='/protein-bar'>protein bars</a>!
 Instructions:
 - Mix together <a href='/misc/dairy#whey'>protein powder</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, and <a href='/misc/dairy#almond-milk'>almond milk</a> in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until a thick dough forms. Top with <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>, and eat!
 Notes:

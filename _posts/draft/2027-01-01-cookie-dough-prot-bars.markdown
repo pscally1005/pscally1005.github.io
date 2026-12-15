@@ -38,7 +38,7 @@ section5:
 Prep: 15
 Rest: 120
 Cook:
-Source1:
+Source1: https://www.poormanprotein.com/recipes/protein-spoon-cookie-dough
 Source2:
 Source3:
 Source4:
@@ -68,7 +68,10 @@ tags:
 - sugar free syrup
 - gluten-free
 - gluten free
-Description: These No-Bake <a href='/cookies'>Cookie Dough</a> <a href='/protein-bar'>Protein Bars</a> are simple and delicious. Made with a <a href='/misc/protein'>protein</a>-packed base of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, they're sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and topped with chocolate chips and flaky salt. These <a href='/cookies'>cookie dough</a> inspired <a href='/protein-bar'>protein bars</a> are on another level!
+Description: |
+  These No-Bake <a href='/cookies'>Cookie Dough</a> <a href='/protein-bar'>Protein Bars</a> are simple and delicious. Made with a <a href='/misc/protein'>protein</a>-packed base of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, they're sweetened with <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> and topped with chocolate chips and flaky salt. These <a href='/cookies'>cookie dough</a> inspired <a href='/protein-bar'>protein bars</a> are on another level!<br><br>
+
+  For another <a href='/cookies'>cookie dough recipe</a> with <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and <a href='/misc/dairy#whey'>whey protein powder</a>, check out my <a href='/recipes/protein-spoon-cookie-dough'>High Protein Cookie Dough</a>, which is a single serving, <a href='/misc/high-protein'>high protein</a>, <a href='/cookies'>cookie dough recipe</a> that you can eat with a spoon!
 Instructions:
 - Line a <a href='https://amzn.to/3YY2H9q'>9" square baking pan</a> with parchment paper.
 
@@ -108,7 +111,7 @@ Notes:
     "cookiedoughproteinbarsmaple";
 
     "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
-    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple Syrup</a>";
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
 
     "Calories",
     "Protein",

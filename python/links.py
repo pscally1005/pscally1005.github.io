@@ -8,7 +8,7 @@ POSTS_DIR = r"C:\Users\mets1\Documents\website\_posts"
 # POSTS_DIR = r"C:\Users\mets1\Documents\website\_includes"
 # POSTS_DIR = r"C:\Users\mets1\Documents\GitHub\pscally1005.github.io\_posts"
 DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
-# DATA_FILES = ("protein_bars.yml", "quest_ranking.yml")
+DATA_FILES = ("protein_bars.yml", "quest_ranking.yml")
 
 LINKS = {
 
@@ -6940,7 +6940,6 @@ LINKS = {
         "complete proteins",
         "complete protein",
         "Protein: The Essential Building Blocks",
-        "What is the Best Protein Source?",
         "lean protein",
         "protein rich",
         "protein-rich",
@@ -6962,6 +6961,19 @@ LINKS = {
         "protein ratio",
         "protein percentage",
         "protein to calorie ratios",
+    ],
+    "/misc/protein-sources": [
+        "protein sources",
+        "protein source",
+        "What is the Best Protein Source?",
+        "diaas",
+        "digestible indispensable amino acid score",
+        "digestible indispensable amino acid scores",
+        "pdcaas",
+        "protein digestibility corrected amino acid score",
+        "protein digestibility corrected amino acid scores",
+        "digestibility of the protein",
+        "protein quality",
     ],
     "/misc/calories": [
         "It's About More Than Calories",
@@ -8949,6 +8961,9 @@ LINKS = {
         "cookies",
         "cookie recipes",
         "cookie",
+        "cookie dough recipes",
+        "cookie dough recipe",
+        "cookie dough",
         "healthy cookie recipes",
         "healthy cookie recipe",
         "cookie recipe",
@@ -10648,7 +10663,7 @@ EXCLUDED_PHRASES = [
     "thin cookie",
     "oatmeal cookies",
     "oatmeal cookie",
-    "cookie dough",
+    # "cookie dough",
     # "coconut macaroons",
     # "coconut macarons",
     # "coconut macaroon",
@@ -12030,8 +12045,8 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2027-01-01")):
-            # if not file.startswith(("protein_bars", "quest_ranking")):
+            # if not file.startswith(("2027-01-01")):
+            if not file.startswith(("protein_bars")):
                 continue
 
             # exclude some files
@@ -12056,24 +12071,24 @@ def main():
                 print(f"Updated: {path}")
                 count += 1
 
-    # for file in DATA_FILES:
-    #     path = os.path.join(DATA_DIR, file)
+    for file in DATA_FILES:
+        path = os.path.join(DATA_DIR, file)
 
-    #     with open(path, "r", encoding="utf-8") as f:
-    #         original = f.read()
+        with open(path, "r", encoding="utf-8") as f:
+            original = f.read()
 
-    #     updated = process_yaml_descriptions(
-    #         original,
-    #         ALIAS_LOOKUP,
-    #         EXCLUDED_PHRASES
-    #     )
+        updated = process_yaml_descriptions(
+            original,
+            ALIAS_LOOKUP,
+            EXCLUDED_PHRASES
+        )
 
-    #     if updated != original:
-    #         with open(path, "w", encoding="utf-8") as f:
-    #             f.write(updated)
+        if updated != original:
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(updated)
 
-    #         print(f"Updated: {path}")
-    #         count += 1
+            print(f"Updated: {path}")
+            count += 1
 
     print(f"Total files updated: {count}")
 
