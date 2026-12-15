@@ -6895,8 +6895,8 @@ LINKS = {
         "added fat",
         "fats",
         "fat",
-        "added oils",
-        "added oil",
+        # "added oils",
+        # "added oil",
         # "highly refined oils",
         # "highly refined oil",
         # "heavily refined oils",
@@ -6961,6 +6961,8 @@ LINKS = {
         "protein ratio",
         "protein percentage",
         "protein to calorie ratios",
+        "protein-to-calorie ratios",
+        "protein-to-calorie ratio"
     ],
     "/misc/protein-sources": [
         "protein sources",
@@ -6974,6 +6976,10 @@ LINKS = {
         "protein digestibility corrected amino acid scores",
         "digestibility of the protein",
         "protein quality",
+        "quality-adjusted protein",
+        "high-quality protein",
+        "high quality protein",
+        "poor-quality protein"
     ],
     "/misc/calories": [
         "It's About More Than Calories",
@@ -9405,6 +9411,8 @@ LINKS = {
         "waffle/pancake"
     ],
     "/misc/fake-healthy-foods#seed-oil": [
+        "added oils",
+        "added oil",
         "inflammatory oils",
         "inflammatory fats",
         "palm or vegetable oils",
@@ -9679,6 +9687,20 @@ LINKS = {
 
 EXCLUDED_PHRASES = [
     "certainly be baking",
+    "oreo mint ice cream",
+    "like marshmallows",
+    "bad marshmallow",
+    "happy birthday, s'mores",
+    "peanut butter cup was the",
+    "peanut butter flavored inside",
+    "protein powder. A Lara Bar",
+    "taste the protein powder",
+    "<a href='/misc/meat#egg-whites'>egg white</a> protein powder",
+    "<a href='/misc/processed-foods'>ultra-processed</a> protein bar",
+    "ultra processed protein bar",
+    "chocolate coconut flavored",
+    "gross marshmallow",
+    "chocolate chip cookie dough",
     "following liquid sweetener",
     "following milk",
     "chocolate banana bread instead",
