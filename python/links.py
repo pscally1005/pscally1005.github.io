@@ -24,6 +24,10 @@ LINKS = {
         "high-protein brownie (without protein powder)",
         "high protein brownie without protein powder",
         "high-protein brownie without protein powder",
+        "high protein brownies",
+        "high-protein brownies",
+        "high protein brownie",
+        "high-protein brownie"
     ],
     "/recipes/cookie-dough-protein-bars": [
         "protein blondie",
@@ -6979,8 +6983,8 @@ LINKS = {
         "protein-to-calorie ratio"
     ],
     "/misc/protein-sources": [
-        "protein sources",
-        "protein source",
+        # "protein sources",
+        # "protein source",
         "What is the Best Protein Source?",
         "diaas",
         "digestible indispensable amino acid score",
@@ -8305,6 +8309,7 @@ LINKS = {
         "lightly grease with oil",
         "lightly grease the paper with oil",
         "grease the paper with oil",
+        "lightly spray it with oil",
         "lightly spray with oil",
         "lightly spray",
         "grease with oil",
@@ -9726,6 +9731,7 @@ EXCLUDED_PHRASES = [
     "chocolate chip granola",
     "oreo mint ice cream",
     "like marshmallows",
+    "brownie feels",
     "for a protein bar",
     "chocolate base",
     "for a protein bar",
