@@ -9687,6 +9687,7 @@ LINKS = {
 
 EXCLUDED_PHRASES = [
     "certainly be baking",
+    "chocolate chip granola",
     "oreo mint ice cream",
     "like marshmallows",
     "bad marshmallow",
