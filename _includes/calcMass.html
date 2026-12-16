@@ -22,7 +22,7 @@
     {% assign mass = row["Amount"] | times: 1.0 %}
 
     <!-- Calculate total mass (g) -->
-    {% unless page.title == "Copycat Barebell Protein Bars" and (food == "Extra virgin coconut oil" or food == "Cocoa powder"  or food == "Sugar free chocolate chips" or food == "Chocolate chips" ) %}
+    {% unless page.title == "Copycat Barebells Protein Bars" and (food == "Extra virgin coconut oil" or food == "Cocoa powder"  or food == "Sugar free chocolate chips" or food == "Chocolate chips" ) %}
         {% assign recipeMass = recipeMass | plus: mass %}
     {% endunless %}
 {% endfor %}

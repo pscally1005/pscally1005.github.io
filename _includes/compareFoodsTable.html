@@ -56,7 +56,7 @@
                     {% endif %}
 
                     {% if nutrient == "Mass" or nutrient == "Serving Size" %}
-                        {% if page.title == "Copycat Barebell Protein Bars" %}
+                        {% if page.title == "Copycat Barebells Protein Bars" %}
                             <td>Filling<br>Weight</td>
                         {% else %}
                             <td>{% include nutrientLinks.html nutrient=nutrient %}</td>
@@ -273,7 +273,7 @@
 
             {% if include.mass == "true" %}
                 <tr>
-                    {% if page.title == "Copycat Barebell Protein Bars" %}
+                    {% if page.title == "Copycat Barebells Protein Bars" %}
                       <td>Filling<br>Weight</td>
                     {% else %}
                       <td>{% include nutrientLinks.html nutrient="Mass" %}</td>

@@ -59,7 +59,7 @@ Description: |
   These easy to prepare <a href='/protein-bar'>protein bars</a> pack 20 g of <a href='/misc/protein'>protein</a> in less than 180 <a href='/misc/calories'>calories</a>, require only 8 ingredients and 10 minutes to put together, and can be easily taken on the go.  They're <a href='/misc/hidden-sugar'>sugar free</a>, <a href='/misc/celiac'>gluten free</a>, a good source of both <a href='/misc/fats'>healthy fats</a> and <a href='/misc/fiber'>fiber</a>, and of course high in <a href='/misc/protein'>protein</a>.  They also boast a high contents of the <a href='/misc/nutrient-alphabet'>micronutrients</a> <a href='/misc/nutrient-alphabet#R'>riboflavin</a>, <a href='/misc/vitamin-b12'>vitamin B12</a>, <a href='/misc/calcium'>calcium</a>, <a href='/misc/nutrient-alphabet#C'>copper</a>, <a href='/misc/magnesium'>magnesium</a>, <a href='/misc/nutrient-alphabet#M'>manganese</a>, and <a href='/misc/phosphorus'>phosphorus</a>.  For other <a href='/recipes/protein-bar'>protein bar</a> recipes, check out the following
   <ul>
     <li><a href='/recipes/no-protein-bar'>The No-Protein Bar</a></li>
-    <li><a href='/recipes/copycat-barebell'>Copycat Barebell Protein Bars</a></li>
+    <li><a href='/recipes/copycat-barebell'>Copycat Barebells Protein Bars</a></li>
     <li><a href='/recipes/copycat-quest-bars'>Copycat Quest Protein Bars</a></li>
     <li><a href='/recipes/protein-bar'>100 Calorie Protein Bars</a></li>
     <li><a href='/recipes/rx-bars'>Copycat Chocolate RX Bars</a></li>

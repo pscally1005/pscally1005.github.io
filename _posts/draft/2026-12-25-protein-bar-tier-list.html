@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Protein Bar Tier List
-date:   2026-11-25 00:00:00 -0500
+date:   2026-12-15 00:00:00 -0500
 categories:
 - Misc.
 - Other
@@ -45,21 +45,23 @@ tags:
 <div id='tldr' class='table-of-contents-2'></div>
 <b><u><font size='+2'>TL;DR</font></u></b><br>
 <ul>
-  <li><i>Maximum <a href='/misc/protein'>protein</a> per <a href='/misc/calories'>calorie</a></i>: <a href='#david'>David</a></li>
+  <li><i>Highest <a href='/misc/high-protein'>protein density</a></i>: <a href='#david'>David</a></li>
   <li><i>Maximum <a href='/misc/protein'>protein</a> per dollar</i>: <a href='#poormanprotein'>Poor Man Protein</a>.</li>
   <li><i>Best packaged value</i>: <a href='#kirkland'>Kirkland</a></li>
-  <li><i>Best combination of <a href='/misc/high-protein'>high protein</a> density and low <a href='/misc/costs'>cost</a></i>: <a href='#poormanprotein'>Poor Man Protein</a></li>
+  <li><i>Best combination of high <a href='/misc/high-protein'>protein density</a> and low <a href='/misc/costs'>cost</a></i>: <a href='#poormanprotein'>Poor Man Protein</a></li>
 </ul><br>
 
 <div id='overview' class='table-of-contents-2'></div>
 <b><u><font size='+2'>Overview</font></u></b><br>
-I've tried quite a few protein bars over the years, and this is my ranking of them based on taste, texture, <a href='/misc/nutrition'>nutrition</a>, and <a href='/misc/costs'>cost</a>. Nothing on here is for a specific flavor, just the brand overall.<br><br>
+I've tried quite a few protein bars over the years, and this is my ranking of them based on taste, texture, <a href='/misc/nutrition'>nutrition</a>, and <a href='/misc/costs'>cost</a>. This isn't a ranking of individual flavors. I'm evaluating each brand overall, using specific flavors I've tried as examples.<br><br>
 
 In my ideal world, a protein bar would be <a href='/misc/high-protein'>high in protein</a>, low in <a href='/misc/calories'>calories</a>, have no <a href='/misc/hidden-sugar'>added sugars</a>, taste good, and be affordable. The bars on this list are ranked based on how well they meet those criteria.<br><br>
 
-The most important nutritional criterion for a protein bar is it's <a href='/misc/high-protein'>protein percentage</a>. This is represented by the following formula: (grams of <a href='/misc/protein'>protein</a> ÷ number of <a href='/misc/calories'>calories</a>) × 100.<br><br>
+The most important nutritional criterion for a protein bar is its <a href='/misc/high-protein'>protein density</a>. This is represented by grams of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>kcal</a>, calculated as (grams of protein ÷ number of calories) × 100.<br><br>
 
-A good protein bar should have a <a href='/misc/high-protein'>protein percentage</a> of at least <b>10%</b>. So a 220 <a href='/misc/calories'>calorie</a> protein bar should have at least 22 grams of <a href='/misc/protein'>protein</a> to meet this criterion. If a protein bar doesn't meet this criterion, it can't rank any higher than a B.<br><br>
+A good protein bar should have a <a href='/misc/high-protein'>protein density</a> of at least <b>10 g/100 kcal</b>. So a 220 <a href='/misc/calories'>kcal</a> protein bar should have at least 22 grams of <a href='/misc/protein'>protein</a> to meet this criterion. If a protein bar doesn't meet this criterion, it can't rank any higher than a B.<br><br>
+
+As for the <a href='/misc/costs'>cost</a> of a protein bar, I will be taking an <a href='https://www.amazon.com/?tag=poormanprotei-20'>Amazon</a> listing of each item, not the prices I found in my local grocery store or other places. I'd love if each protein bar were less than $1.00 per bar, but that's (<a href='#poormanprotein'>almost</a>) never the case.<br><br>
 
 <b><u><font size='+2'>Table of Contents</font></u></b><br>
 {% assign sorted_protein_bars = site.data.protein_bars | sort: 'name' %}
@@ -125,7 +127,7 @@ A good protein bar should have a <a href='/misc/high-protein'>protein percentage
   {% endif %}
   <i><a href='/misc/protein'>Protein</a></i>: {{ bar_protein }} g<br>
   <i><a href='/misc/calories'>Calories</a></i>: {{ bar_calories }}<br>
-  <i><a href='/misc/high-protein'>Protein Percentage</a></i>: {{ ratio }}%<br>
+  <i><a href='/misc/high-protein'>Protein Density</a></i>: {{ ratio }} g/100 kcal<br>
   <i>Cost per gram of <a href='/misc/protein'>Protein</a></i>: ${{ cost_per_gram_dollars }}.{{ cost_per_gram_remainder }}<br>
 {% endif %}
 
