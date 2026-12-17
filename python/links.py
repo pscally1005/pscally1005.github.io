@@ -13,6 +13,11 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/copycat-david": [
+        "copycat david protein bars",
+        "copycat david protein bar",
+        "copycat david"
+    ],
     "/recipes/no-protein-powder-brownies": [
         "no protein powder brownies",
         "no protein powder brownies",

@@ -443,7 +443,7 @@ def grams(food, mass, vol):
     # Nutritional yeast, cocoa, psyllium
     elif food == "Nutritional yeast" or food == "Cocoa powder" or food == "Carob powder" or food == "Cacao powder" or food == "Psyllium husks, whole":
         if vol == "1/2 tbsp" or vol == "1.5 tsp" or vol == "1 1/2 tsp":
-            m = "2.5"
+            m = "3"
         elif vol == "1 tbsp":
             m = "5"
         elif vol == "1.5 tbsp" or vol == "1 1/2 tbsp":
@@ -600,6 +600,8 @@ def grams(food, mass, vol):
             m = "10"
         elif vol == "1 tbsp":
             m = "15"
+        elif vol == "4 tsp":
+            m = "20"
         elif vol == "1.5 tbsp" or vol == "1 1/2 tbsp" or vol == "4.5 tsp" or vol == "4 1/2 tsp":
             m = "22.5"
         elif vol == "2 tbsp":

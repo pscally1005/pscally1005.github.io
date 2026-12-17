@@ -605,6 +605,8 @@ def vol_from_mass(food, mass, vol):
             v = "2 tsp"
         elif mass == "15":
             v = "1 tbsp"
+        elif mass == "20":
+            v = "4 tsp"
         elif mass == "22.5":
             v = "1 1/2 tbsp"
         elif mass == "30":
@@ -735,7 +737,7 @@ def vol_from_mass(food, mass, vol):
 
     # Nutritional yeast, cocoa, psyllium
     elif food == "Nutritional yeast" or food == "Cocoa powder" or food == "Carob powder" or food == "Cacao powder" or food == "Psyllium husks, whole":
-        if mass == "2.5":
+        if mass == "2.5" or mass == "3":
             v = "1/2 tbsp"
         elif mass == "5" or mass == "6":
             v = "1 tbsp"
@@ -2049,7 +2051,7 @@ def vol_from_mass(food, mass, vol):
             v = "Tiny pinch"
         elif mass == "0.15":
             v = "Small pinch"
-        elif mass == "0.38" or mass == "0.3":
+        elif mass == "0.38" or mass == "0.3" or mass == "0.375":
             v = "1/16 tsp"
         elif mass == "0.75":
             v = "1/8 tsp"
