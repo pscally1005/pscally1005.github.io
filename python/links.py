@@ -7240,7 +7240,8 @@ LINKS = {
         "david protein bars",
         "david protein bar",
         "david",
-        "davids"
+        "davids",
+        "david's"
     ],
     "https://amzn.to/4i8Gq1E": [
         "fit crunch bars",
@@ -9745,8 +9746,10 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate chip granola",
+    "vegetable glycerine",
     "oreo mint ice cream",
     "like marshmallows",
+    "into a protein bar",
     "brownie feels",
     "for a protein bar",
     "chocolate base",
@@ -11564,9 +11567,9 @@ EXCLUDED_PHRASES = [
     "side down",
     "side up",
     "seam side",
-    "almond extract",
-    "butter extract",
-    "coconut extract",
+    # "almond extract",
+    # "butter extract",
+    # "coconut extract",
     "side effects",
     "side effect",
     "corn starch",
@@ -12134,7 +12137,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2027-01-02")):
+            if not file.startswith(("2027-01-04")):
             # if not file.startswith(("protein_bars")):
                 continue
 

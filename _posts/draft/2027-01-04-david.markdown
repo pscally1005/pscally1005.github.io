@@ -67,31 +67,31 @@ tags:
 - gluten free
 - sugar-free
 - sugar free
-Description: I've finally done it. I've recreated the famous David Protein Bar. It exactly matches David's 28 g of protein per 150 calories, all without EPG, vegetable glycerine, or any other ingredients you don't know how to pronounce. Just 7 simple ingredients is all it takes to make this gluten-free, sugar-free, low-carb, low-fat, high-protein, and high-fiber bar that will hold up on the go!
+Description: I've finally done it. I've <a href='/copycat'>recreated</a> the famous <a href='https://amzn.to/4BhgLwm'>David Protein Bar</a>. It exactly matches <a href='https://amzn.to/4BhgLwm'>David's</a> 28 g of <a href='/misc/protein'>protein</a> per 150 <a href='/misc/calories'>calories</a>, all without EPG, vegetable glycerine, or any other ingredients you don't know how to pronounce. Just 7 simple ingredients is all it takes to make this <a href='/misc/celiac'>gluten-free</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/carbs'>low-carb</a>, <a href='/misc/fats'>low-fat</a>, <a href='/misc/high-protein'>high-protein</a>, and <a href='/misc/fiber'>high-fiber</a> bar that will hold up on the go! It's also just $0.99, compared to <a href='https://amzn.to/4BhgLwm'>David's</a> whopping $3.33 per bar!
 Instructions:
-- Combine together the dry ingredients in a small bowl until fully combined - whey, powdered peanut butter, oat fiber, pure granulated monk fruit, and salt.
+- Combine together the dry ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - <a href='/misc/dairy#whey'>whey</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='https://link.amazon/B04N3ngTi'>oat fiber</a>, <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>, and salt.
 
-- Combine together the wet ingredients in a small bowl until fully combined - water and vanilla extract.
+- Combine together the wet ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - water and <a href='https://amzn.to/43MkDqr'>vanilla extract</a>.
 
-- Add the wet ingredients into the dry, and mix togther with a spoon until you have a fully combined dough. It should look like not nearly enough liquid at first, but keep mixing, pushing it with the back of a spoon, until you have a sticky dough.
+- Add the wet ingredients into the dry, and mix together with a spoon until you have a fully combined dough. It may initially look like there's not nearly enough liquid, but keep mixing and pressing with the back of a spoon until a cohesive dough forms.
 - <img src='/assets/Food/Protein Powder/David/bowl.jpg' alt='' class='instruction-image'>
 
-- Line a small plate with parchment paper. Wearing kitchen gloves to prevent sticking, shape your dough into a protein bar. Optionally top with flaky salt, pressing the salt into the bar.
+- Line a small plate with parchment paper. Wearing <a href='https://amzn.to/414BfHP'>kitchen gloves</a> to prevent sticking, shape your dough into a protein bar. Optionally top with flaky salt, pressing the salt into the bar.
 - <img src='/assets/Food/Protein Powder/David/parchment.jpg' alt='' class='instruction-image'>
 
 - Chill it in the fridge for around 2 hours to firm slightly more before eating.
 - <img src='/assets/Food/Protein Powder/David/david.jpg' alt='' class='instruction-image'>
 Notes:
-- This recipe makes just 1 protein bar. If you'd like to scale it up, make an 8x batch, and press the entire dough mixture into a parchment lined 9" square pan. Chill in the fridge for 2 hours before cutting into 8 protein bars.
+- <a href='#recipe'>This recipe</a> makes just 1 <a href='/protein-bar'>protein bar</a>. If you'd like to scale it up, make an 8x batch, and press the entire dough mixture into a parchment lined <a href='https://amzn.to/3YY2H9q'>9" square pan</a>. Chill in the fridge for 2 hours before cutting into 8 <a href='/protein-bar'>protein bars</a>.
 
 - |
   <div id='chocolate' class='table-of-contents-2'></div>
   You can turn this into a chocolate protein bar by doing the following:
   <ul>
-    <li>Swap the vanilla whey for chocoalte whey</li>
-    <li>Reduce the powdered peanut butter from 1 1/2 tbsp (9 g) to 1 tbsp (6 g)</li>
-    <li>Add 1/2 tbsp (3 g) cocoa powder to the dry ingredients</li>
-    <li>Swap the vanilla extract for almond extract</li>
+    <li>Swap the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> for <a href='https://amzn.to/3HXUMDC'>chocolate whey</a>.</li>
+    <li>Reduce the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> from <i>1 1/2 tbsp</i> (<i>9 g</i>) to <i>1 tbsp</i> (<i>6 g</i>).</li>
+    <li>Add <i>1/2 tbsp</i> (<i>3 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> to the dry ingredients.</li>
+    <li>Swap the <a href='https://amzn.to/43MkDqr'>vanilla extract</a> for <a href='https://amzn.to/4khDgIM'>almond extract</a> (or keep it as <a href='https://amzn.to/43MkDqr'>vanilla</a>).</li>
   </ul>
 - INGREDIENTS(davidchocolate)
 - |
@@ -108,7 +108,8 @@ Notes:
     "Protein",
     "Fat",
     "Net Carbs",
-    "Fiber"
+    "Fiber",
+    "Serving Cost"
   )
 - <img src='/assets/Food/Protein Powder/David/choc.jpg' alt='' class='instruction-image'>
 ---
