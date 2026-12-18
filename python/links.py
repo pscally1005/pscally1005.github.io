@@ -4386,7 +4386,9 @@ LINKS = {
         "sugar free baked beans",
         "sugar-free baked beans",
         "homemade baked beans",
-        "unsweetened baked beans"
+        "unsweetened baked beans",
+        "low added sugar baked beans",
+        "low sugar baked beans"
     ],
     "/recipes/smores": [
         "indoor roasted s'mores",
@@ -7056,6 +7058,19 @@ LINKS = {
         "creatine"
     ],
 
+    # OTHER RECIPES
+    "https://www.toineskitchen.com/recipes/thai-peanut-sauce/#recipe": [
+        "traditional peanut sauce",
+        "traditional thai peanut sauce",
+        "traditional peanut sauce recipe",
+        "traditional thai peanut sauce recipe",
+        "traditional peanut sauce recipes",
+        "traditional thai peanut sauce recipes"
+    ],
+    "https://saltandbaker.com/scotcharoos/#recipe": [
+        "traditional scotcheroos"
+    ],
+
     # AMAZON
     "https://link.amazon/B00Lc8ay9": [
         "sweet baby ray's bbq sauce, sugar free",
@@ -7129,9 +7144,6 @@ LINKS = {
         "biscoff cookies",
         "biscoff cookie",
         "biscoff"
-    ],
-    "https://saltandbaker.com/scotcharoos/#recipe": [
-        "traditional scotcheroos"
     ],
     "https://link.amazon/B006FaR62": [
         "storebought crunch bars",
@@ -7674,6 +7686,25 @@ LINKS = {
     "https://amzn.to/43wLkhB": [
         "nutritional yeast",
         "nooch"
+    ],
+    "https://amzn.to/3FmYk1m": [
+        "gochujang"
+    ],
+    "https://link.amazon/A051HyLll": [
+        "curry paste",
+        "thai curry paste",
+        "red curry paste",
+        "thai red curry paste",
+    ],
+    "https://link.amazon/A05gVjyf3": [
+        # "curry paste",
+        # "thai curry paste",
+        "green curry paste",
+        "thai green curry paste",
+    ],
+    "https://amzn.to/49bU693": [
+        "miso",
+        "miso paste"
     ],
     "https://amzn.to/44VXByC": [
         "soy sauce",
@@ -8598,10 +8629,10 @@ LINKS = {
         "acidity",
         "acidic"
     ],
-    # "/misc/five-tastes#sweet": [
+    "/misc/five-tastes#sweet": [
     #     "sweet",
-    #     "sweetness"
-    # ],
+        "sweetness"
+    ],
     "/misc/five-tastes#bitter": [
         "bitter",
         "bitterness"
@@ -9194,7 +9225,10 @@ LINKS = {
         "protein-packed desserts",
         "protein-packed dessert",
         "protein packed dessert",
-        "protein-packed dessert"
+        "protein-packed dessert",
+        "protein baking",
+        "high protein baking",
+        "high-protein baking"
     ],
     "/recipes/savory-sauces": [
         "sauce",
@@ -9752,8 +9786,10 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate chip granola",
+    "ginger, coriander",
     "vegetable glycerine",
     "oreo mint ice cream",
+    "thick sauce",
     "like marshmallows",
     "into a protein bar",
     "brownie feels",

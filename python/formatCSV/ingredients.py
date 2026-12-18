@@ -134,6 +134,8 @@ def ingredients(food):
 
 
     # Oil, vinegar, other liquids
+    elif food == "Miso" or food == "Miso paste" or food == "Miso paste, white" or food == "Miso paste, red" or food == "Miso paste, yellow":
+        f = "Miso"
     elif food == "tzatziki-sauce":
         f = "Tzatziki"
     elif food == "quickpickle":

@@ -454,6 +454,8 @@ Date sweetened ketchup,ketchup-date,1.94,400.00,0.00485,6.9,53,TRUE,TRUE,TRUE,TR
 Salsa,salsa,1.98,454.00,0.00436,4.4,45,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,/recipes/salsa
 Hot sauce,hot-sauce,1.56,336.00,0.00464,4.0,0,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,30,/recipes/hot-sauce
 Gochujang,gochujang,3.99,492.80,0.00810,3.0,46,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,33.3,0.0,0.0,0.0,75,30,https://amzn.to/3FmYk1m
+"Curry paste, red",red-curry,3.50,225.00,0.01556,3.0,35,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,20.0,0.0,0.0,0.0,0,15,https://link.amazon/A051HyLll
+"Curry paste, green",green-curry,3.50,336.00,0.01042,3.0,35,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,17.8,0.0,0.0,0.0,0,15,https://link.amazon/A05gVjyf3
 Dijon mustard,mustard,1.52,336.00,0.00452,5.8,35,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,15,
 Horseradish mustard,mustard,1.52,336.00,0.00452,5.8,35,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,15,
 Mustard,mustard,1.52,336.00,0.00452,5.8,35,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,15,
