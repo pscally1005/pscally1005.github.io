@@ -63,12 +63,17 @@ tags:
 - pbfit
 - honey
 - maple syrup
-Description: These oatmeal fudge bars combine together the delicious internet <a href='/recipes/healthier-dessert'>healthy dessert</a> ingredients - <a href='/misc/fruit#banana'>bananas</a>, chocolate, <a href='/recipes/natural-peanut-butter'>peanut butter</a>, and <a href='/misc/grains#oats'>oats</a>. They can be totally <a href='/misc/hidden-sugar'>added sugar</a> free if you use <a href='/recipes/monkfruit-chocolate-chunks'>sugar free chocolate chips</a>, but here I've decided to make a homemade <a href='/misc/natural-sweeteners#honey'>honey</a> sweetened chocolate for the fudge filling instead. The bottom crust and crumble topping have a delicious <a href='/misc/fruit#banana'>banana</a> <a href='/recipes/natural-peanut-butter'>peanut butter</a> flavor, and the fudge is rich, chocolatey, and full of delicious <a href='/recipes/natural-peanut-butter'>peanut buttery</a> goodness.
+- sugar free syrup
+- sugar-free
+- sugar free
+- gluten-free
+- gluten free
+Description: These oatmeal fudge bars combine delicious ingredients commonly found in <a href='/recipes/healthier-dessert'>healthier desserts</a>, including <a href='/misc/fruit#banana'>bananas</a>, <a href='/misc/chocolate-benefits'>chocolate</a>, <a href='/recipes/natural-peanut-butter'>peanut butter</a>, and <a href='/misc/grains#oats'>oats</a>. They're layered with a homemade <a href='/misc/hidden-sugar'>sugar-free</a> <a href='/misc/chocolate-benefits'>chocolate</a> <a href='/recipes/natural-peanut-butter'>peanut butter</a> fudge filling, sandwiched between a soft <a href='/misc/fruit#banana'>banana</a>-<a href='/misc/grains#oats'>oat</a> crust and crumble topping.
 Instructions:
-- In a bowl, combine together the crust/crumble ingredients - mashed <a href='/misc/fruit#banana'>banana</a>, <a href='/misc/natural-sweeteners#honey'>honey</a>, <a href='https://amzn.to/43MkDqr'>vanilla</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, and <a href='/misc/grains#oats'>rolled oats</a>. Mix until well combined.
+- In a bowl, combine the crust/crumble ingredients - mashed <a href='/misc/fruit#banana'>banana</a>, <a href='#sweetener'>liquid sweetener</a>, <a href='https://amzn.to/43MkDqr'>vanilla</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, and <a href='/misc/grains#oats'>rolled oats</a>. Mix until well combined.
 - <img src='/assets/Food/Healthier Dessert/Oatmeal Fudge/of-oats.jpg' alt='' class='instruction-image'>
 
-- In another bowl, add the <a href='/recipes/natural-peanut-butter'>peanut butter</a>, melted <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='/misc/natural-sweeteners#honey'>honey</a>. Mix with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> to make the fudge.
+- In another bowl, add the <a href='/recipes/natural-peanut-butter'>peanut butter</a>, melted <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='#sweetener'>liquid sweetener</a>. Mix with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> to make the fudge.
 - <img src='/assets/Food/Healthier Dessert/Oatmeal Fudge/of-fudge.jpg' alt='' class='instruction-image'>
 
 - In a lined <a href='https://amzn.to/3YY2H9q'>9" square baking pan</a>, spread 2/3 of the oat mixture (<b>~325 g</b>). Lightly wet your hands to prevent sticking, and flatten to an even thickness.
@@ -83,36 +88,37 @@ Instructions:
 - Refrigerate for at least 2 hours to set before slicing and serving.
 - <img src='/assets/Food/Healthier Dessert/Oatmeal Fudge/of-cut.jpg' alt='' class='instruction-image'>
 Notes:
-- To make the crust/crumble <a href='/misc/nuts'>nut</a> free, use 1/4 cup (30 g) of <a href='/misc/nuts#coconut'>coconut flour</a> in place of the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>.
-
-- To make the fudge <a href='/misc/nuts'>nut</a> free, use 1/2 cup (128 g) of <a href='/misc/seeds#sunflower-seeds'>sunflower seed butter</a>, <a href='/misc/seeds#sesame-seeds'>tahini</a>, or my homemade <a href='/recipes/pea-butter'>Pea Butter</a> in place of the <a href='/recipes/natural-peanut-butter'>peanut butter</a>.
-
-- For the fudge, you could also use 1 cup (170 g) of melted chocolate chips in place of the <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='/misc/natural-sweeteners#honey'>honey</a>.
+- For a nut-free version, replace the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> in the crumble base with <i>1/4 cup (30 g)</i> of <a href='/misc/nuts#coconut'>coconut flour</a>. For the fudge filling, substitute the <a href='/recipes/natural-peanut-butter'>peanut butter</a> with <i>1/2 cup (128 g)</i> of <a href='/misc/seeds#sesame-seeds'>tahini</a>.
 
 - |
-  To make this recipe <a href='/misc/hidden-sugar'>sugar free</a>, replace the <a href='/misc/natural-sweeteners#honey'>honey</a> in the crust with 1 tsp (5 g) of <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, and replace the <a href='/misc/natural-sweeteners#honey'>honey</a> in the fudge with 1 tsp (2.8 g) of <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>.<br><br>
+  <div id='sweetener' class='table-of-contents-2'></div>
+  I'm using <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in the crumble base and fudge filling, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> instead:
+  <ul>
+    <li>
+      <a href='/misc/natural-sweeteners#honey'>Honey</a>
+        <ul>
+          <li><i>1 tbsp</i> (<i>21 g</i>) for the base.</li>
+          <li><i>3 tbsp</i> (<i>63 g</i>) for the fudge.</li>
+        </ul>
+    </li>
+    <li>
+      <a href='/misc/natural-sweeteners#maple-syrup'>Maple syrup</a>
+        <ul>
+          <li><i>1 tbsp</i> (<i>20 g</i>) for the base.</li>
+          <li><i>3 tbsp</i> (<i>60 g</i>) for the fudge.</li>
+        </ul>
+    </li>
+  </ul>
 
-  Alternatively, just omit any <a href='/misc/natural-sweeteners'>sweetener</a> in the crust, and opt for 1 cup (170 g) of melted <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a> in the fudge in place of the <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='/misc/natural-sweeteners#honey'>honey</a>.
-
-- |
-  Since we're already using <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> in the base, you could replace the <a href='/recipes/natural-peanut-butter'>peanut butter</a> with <a href='/recipes/reconstituted-peanut-butter'>Reconstituted Peanut Butter</a>.<br><br>
-
-  Swap out the 1/2 cup (128 g) of <a href='/recipes/natural-peanut-butter'>peanut butter</a> in the fudge with 3/4 cup (72 g) of <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> and an additional 1/4 cup (56 g) <a href='/misc/nuts#coconut'>coconut oil</a>  This means the fudge gets a total of 1/2 cup (112 g) of <a href='/misc/nuts#coconut'>coconut oil</a>.
-
-- For a <a href='/misc/hidden-sugar'>sugar free</a>, lower <a href='/misc/calories'>calorie</a>, and lower <a href='/misc/fats'>fat</a> version, omit the <a href='/misc/natural-sweeteners#honey'>honey</a> in the crust/crumble, and replace the fudge (<a href='/recipes/natural-peanut-butter'>peanut butter</a>, <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, and <a href='/misc/natural-sweeteners#honey'>honey</a>) with 6 servings of my homemade <a href='/recipes/quick-nutella'>Single Serving Quick Nutella</a>.
 - |
   COMPARE(
-    "oatmealfudge",
-    "oatmealfudgenutfree",
-    "oatmealfudgesf",
-    "nonutfudgebars",
-    "oatmealfudgequicknutella";
+    "oatmealfudgesfs",
+    "oatmealfudgehoney",
+    "oatmealfudgemaple";
 
-    "<a href='#recipe'>Original</a>",
-    "<a href='/misc/nuts'>NF</a>",
-    "<a href='/misc/hidden-sugar'>SF</a>",
-    "<a href='/misc/nuts'>NF</a><br>&<br><a href='/misc/hidden-sugar'>SF</a>",
-    "Low<br><a href='/misc/calories'>Cal</a>";
+    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
+    "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
 
     "Calories",
     "Protein",
