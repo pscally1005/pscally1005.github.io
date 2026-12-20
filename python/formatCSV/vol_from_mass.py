@@ -442,6 +442,29 @@ def vol_from_mass(food, mass, vol):
         elif mass == "600":
             v = "6 medium"
 
+    # Apples
+    elif food == "Apple, gala":
+        if mass == "172":
+            v = "1 medium"
+        elif mass == "344":
+            v = "2 medium"
+        elif mass == "516":
+            v = "3 medium"
+        elif mass == "688":
+            v = "4 medium"
+        elif mass == "860":
+            v = "5 medium"
+        elif mass == "1032":
+            v = "6 medium"
+        elif mass == "1204":
+            v = "7 medium"
+        elif mass == "1376":
+            v = "8 medium"
+        elif mass == "1548":
+            v = "9 medium"
+        elif mass == "1720":
+            v = "10 medium"
+
     # Banana
     elif food == "Banana, overripe" or food == "Frozen banana" or food == "Banana, underripe" or food == "Frozen bananas, overripe" or food == "Frozen overripe bananas" or food == "Banana, overripe, or unsweetened applesauce":
         if mass == "55":
