@@ -2150,7 +2150,8 @@ def grams(food, mass, vol):
         elif vol == "3 medium":
             m = "516"
         elif vol == "4 medium":
-            m = "688"
+            # m = "688"
+            m = "600"
         elif vol == "5 medium":
             m = "860"
         elif vol == "6 medium":
