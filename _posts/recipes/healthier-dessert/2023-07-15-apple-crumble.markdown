@@ -78,7 +78,7 @@ Instructions:
 Notes:
 - |
   <div id='sweetener' class='table-of-contents-2'></div>
-  I'm using <i>1 tbsp (20 g)</i> of <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each the apple filling and crisp topping, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1 tbsp, 21 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1 tbsp, 20 g</i>) instead.
+  I'm using <i>1 tbsp (20 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each the apple filling and crisp topping, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1 tbsp, 21 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1 tbsp, 20 g</i>) instead.
 - |
   COMPARE(
     "applecrumblesfs",

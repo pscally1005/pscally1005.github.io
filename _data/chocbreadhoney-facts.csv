@@ -1,0 +1,139 @@
+Nutrient,Amount,Unit,DV
+Calories,96,,
+"Vitamin A, RAE",5,mcg,1 %
+"Carotene, alpha",0,mcg,
+"Carotene, beta",1,mcg,
+"Cryptoxanthin, alpha",0.33,mcg,
+"Cryptoxanthin, beta",0,mcg,
+"Lutein + zeaxanthin",1,mcg,
+"Lutein",5.78,mcg,
+"Lycopene",0,mcg,
+"Retinol",5,mcg,
+"Zeaxanthin",5.76,mcg,
+"cis-Lutein/Zeaxanthin",1.43,mcg,
+"cis-Lycopene",0,mcg,
+"cis-beta-Carotene",0,mcg,
+"trans-Lycopene",0,mcg,
+"trans-beta-Carotene",0,mcg,
+"Thiamin [Vitamin B1]",0.049,mg,4 %
+"Riboflavin [Vitamin B2]",0.061,mg,5 %
+"Niacin [Vitamin B3]",0.712,mg,4 %
+"Pantothenic acid [Vitamin B5]",0.166,mg,3 %
+"Vitamin B6",0.092,mg,5 %
+"Vitamin B12 [Cobalamin]",0.07,mcg,3 %
+"Vitamin B12, added",0,mcg,
+"Folate, DFE [Vitamin B9]",10,mcg,2 %
+"Folate, food",0,mcg,
+"Folic acid",0,mcg,
+"Vitamin C [Ascorbic acid]",2.8,mg,3 %
+"Vitamin D",0.1,mcg,0 %
+"Vitamin D2",0,mcg,
+"Vitamin D3",0.1,mcg,
+"Vitamin E (alpha-tocopherol)",0.23,mg,2 %
+"Vitamin E, added",0,mg,
+"Tocopherol, alpha",0.23,mg,
+"Tocopherol, beta",0,mg,
+"Tocopherol, delta",0,mg,
+"Tocopherol, gamma",0,mg,
+"Tocotrienol, alpha",0,mg,
+"Tocotrienol, beta",0,mg,
+"Tocotrienol, delta",0,mg,
+"Tocotrienol, gamma",0,mg,
+"Vitamin K",0.4,mcg,0 %
+"Vitamin K1 [Phylloquinone]",0,mcg,
+"Betaine",0.1,mg,
+"Biotin [Vitamin B7]",0,mcg,0 %
+"Choline",13.4,mg,2 %
+"Calcium",18,mg,1 %
+"Copper",0.18,mg,20 %
+"Fluoride",0.2,mcg,
+"Iodine",1.23,mcg,1 %
+"Iron",1.02,mg,6 %
+"Magnesium",44,mg,10 %
+"Manganese",0.501,mg,22 %
+"Phosphorus",80,mg,6 %
+"Potassium",171,mg,4 %
+"Selenium",4.03,mcg,7 %
+"Sodium",153,mg,7 %
+"Zinc",0.6,mg,5 %
+"Protein",3.33,g,7 %
+"Histidine",0.091,g,8 %
+"Isoleucine",0.143,g,9 %
+"Leucine",0.261,g,8 %
+"Lysine",0.176,g,6 %
+"Methionine",0.063,g,
+"Phenylalanine",0.178,g,
+"Threonine",0.129,g,8 %
+"Tryptophan",0.044,g,11 %
+"Valine",0.191,g,10 %
+"Phenylalanine + Tyrosine",0.311,g,12 %
+"Methionine + Cysteine",0.171,g,11 %
+"Arginine",0.247,g,
+"Cystine",0.048,g,
+"Cysteine",0.06,g,
+"Glutamic acid",0.667,g,
+"Glycine",0.152,g,
+"Proline",0.204,g,
+"Tyrosine",0.133,g,
+"Alanine",0.155,g,
+"Aspartic acid",0.3,g,
+"Hydroxyproline",0,g,
+"Lysine to arginine ratio",0.71,,
+"Carbohydrate",15.07,g,5 %
+"Fiber",2.44,g,9 %
+"Starch",0,g,
+"Sugars",5.95,g,
+"Sugars, added",3.16,g,6 %
+"Fructose",0,g,
+"Glucose",0.01,g,
+"Lactose",0,g,
+"Maltose",0,g,
+"Sucrose",0,g,
+"Net carbs",12.63,g,
+"Fat",3.614,g,5 %
+"Saturated fatty acids",1.177,g,6 %
+"Butanoic acid [Butyric acid]",0,g,
+"Hexanoic acid [Caproic acid]",0,g,
+"Octanoic acid [Caprylic acid]",0,g,
+"Decanoic acid [Capric acid]",0,g,
+"Dodecanoic acid [Lauric acid]",0,g,
+"Tetradecanoic acid [Myristic acid]",0.001,g,
+"Hexadecanoic acid [Palmitic acid]",0.059,g,
+"Octadecanoic acid [Stearic acid]",0.02,g,
+"Monounsaturated fatty acids",1.457,g,
+"Hexadecenoic acid [mostly palmitoleic acid]",0,g,
+"Cis-hexadecenoic acid [Palmitoleic acid]",0.006,g,
+"Octadecenoic acid [mostly oleic acid]",0,g,
+"Cis-octadecenoic acid [mostly oleic acid]",0.084,g,
+"Eicosenoic acid [mostly gondoic acid]",0,g,
+"Docosenoic acid",0,g,
+"Polyunsaturated fatty acids",0.554,g,
+"Octadecadienoic acid [mostly linoleic acid]",0.001,g,
+"Cis-octadecadienoic acid [mostly linoleic acid]",0.037,g,
+"Linoleic acid n-6 (LA)",0.037,g,
+"Octadecatrienoic acid [mostly α-linolenic acid]",0,g,
+"Cis-octadecatrienoic acid [mostly α-linolenic acid]",0,g,
+"γ-linolenic acid n-6 (GLA)",0,g,
+"Octadecatetraenoic acid [Stearidonic acid (SDA)]",0,g,
+"Cis-eicosatrienoic acid",0.001,g,
+"Dihomo-γ-linolenic acid n-6 (DGLA)",0.001,g,
+"Eicosatetraenoic acid [mostly arachidonic acid]",0,g,
+"Eicosapentaenoic n-3 acid (EPA)",0,g,
+"Docosapentaenoic n-3 acid (DPA)",0,g,
+"Docosahexaenoic n-3 acid (DHA)",0,g,
+"Fatty acids, total trans",0.003,g,
+"Cholesterol",11,mg,4 %
+"Phytosterols",0,mg,
+"25-hydroxycholecalciferol",0.01,mcg,
+"Alcohol, ethyl",0,g,
+"Ash",0.17,g,
+"Caffeine",7,mg,
+"Choline, free",0.02,mg,
+"Choline, from glycerophosphocholine",0.01,mg,
+"Choline, from phosphocholine",7.77,mg,
+"Choline, from phosphotidyl choline",0.01,mg,
+"Choline, from sphingomyelin",0.63,mg,
+"Nitrogen",0.05,g,
+"Serine",0.17,g,
+"Theobromine",66,mg,
+"Water",22.91,g,
