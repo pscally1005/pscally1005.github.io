@@ -344,7 +344,7 @@ def grams(food, mass, vol):
 
 
     # Denser spices
-    elif food == "Nutmeg, ground" or food == "Garlic powder" or food == "Onion powder" or food == "Black pepper, ground" or food == "Paprika" or food == "Cumin, ground" or food == "Chili powder" or food == "Cayenne pepper" or food == "Old Bay" or food == "Turmeric, ground" or food == "Black pepper" or food == "Cinnamon, ground" or food == "Cinnamon" or food == "Xanthan gum":
+    elif food == "Garlic powder" or food == "Onion powder" or food == "Black pepper, ground" or food == "Paprika" or food == "Cumin, ground" or food == "Chili powder" or food == "Cayenne pepper" or food == "Old Bay" or food == "Turmeric, ground" or food == "Black pepper" or food == "Cinnamon, ground" or food == "Cinnamon" or food == "Xanthan gum":
         if vol == "1/16 tsp":
             m = "0.19"
         elif vol == "1/8 tsp":
@@ -370,7 +370,7 @@ def grams(food, mass, vol):
 
 
     # Less dense spices
-    elif food == "Allspice, ground" or food == "Cloves, ground" or food == "Garam masala" or food == "Ginger, ground" or food == "Coriander, ground":
+    elif food == "Allspice, ground" or food == "Cloves, ground" or food == "Garam masala" or food == "Ginger, ground" or food == "Coriander, ground" or food == "Nutmeg, ground":
         if vol == "1/16 tsp":
             m = "0.13"
         elif vol == "1/8 tsp":
