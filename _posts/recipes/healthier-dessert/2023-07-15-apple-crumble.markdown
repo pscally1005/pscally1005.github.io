@@ -23,7 +23,7 @@ beans: no
 pizza: no
 permalink: /recipes/apple-crumble
 image: /assets/Food/Healthier Dessert/Apple Crumble/apple-crumble-cover.jpg
-file: applecrumble
+file: applecrumblesfs
 servingSize:
 section1: Apple Filling
 start2: Rolled oats
@@ -71,10 +71,27 @@ Instructions:
 - Half, core, and thinly slice each <a href='/misc/fruit#apple'>apple</a>. Add to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>.  Add the rest of the <a href='/misc/fruit#apple'>apple</a> mix ingredients (<a href='/recipes/sugar-free-syrup'>liquid sweetener</a>, cornstarch, <a href='/misc/fruit#lemon-juice'>lemon juice</a>, cinnamon, nutmeg, ginger, cloves, and salt), and toss until fully coated.  Transfer to lightly greased <a href='https://amzn.to/4aiCsjh'>9x13" pan</a>.
 - <img src='/assets/Food/Healthier Dessert/Apple Crumble/apple-crumble-raw-apples.jpg' alt='' class='instruction-image'>
 
-- Next, prepare the topping. Mix together the crisp topping ingredients (<a href='/misc/grains#oats'>rolled oats</a>, <a href='/recipes/sugar-free-syrup'>liquid sweetener</a>, coconut oil, cinnamon, nutmeg, ginger, cloves, and salt.  Evenly crumble the mixture on top of the <a href='/misc/fruit#apple'>apples</a>.
+- Next, prepare the topping. Mix together the crisp topping ingredients (<a href='/misc/grains#oats'>rolled oats</a>, coconut oil, <a href='/recipes/sugar-free-syrup'>liquid sweetener</a>, cinnamon, nutmeg, ginger, cloves, and salt.  Evenly crumble the mixture on top of the <a href='/misc/fruit#apple'>apples</a>.
 - <img src='/assets/Food/Healthier Dessert/Apple Crumble/apple-crumble-raw-crisp.jpg' alt='' class='instruction-image'>
 
 - Bake at 350F (covered) for about 60 minutes, or until the top is golden brown and the <a href='/misc/fruit#apple'>apples</a> are syrupy and tender, but not mushy. Broil the top for a few minutes to brown it more if desired. Let cool at least 15 minutes before slicing.
 Notes:
-- I'm using 1 tbsp (20 g) <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> each in the filling and crumble mixtures, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (1 tbsp, 21 g) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (1 tbsp, 20 g).
+- I'm using 1 tbsp (20 g) <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> each in the filling and crumble mixtures, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1 tbsp</i>, <i>21 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1 tbsp</i>, <i>20 g</i>).
+- |
+  COMPARE(
+    "applecrumblesfs",
+    "applecrumblehoney",
+    "applecrumblemaple;
+
+    "<a href='#recipe'>Sugar<br>Free<br>Syrup</a>",
+    "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>;
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Fiber",
+    "Added Sugar"
+  )
 ---
