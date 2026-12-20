@@ -24,7 +24,7 @@ pizza: no
 permalink: /recipes/mom-oatmeal
 image: /assets/Food/Meme/Mom Oats/cover.jpg
 file: momoats
-servingSize:
+servingSize: 1/2 cup (135 g)
 section1:
 start2:
 section2:
@@ -52,10 +52,33 @@ tags:
 - peanut butter
 - jelly
 - sugar free syrup
+- honey
+- maple syrup
 - plain nonfat greek yogurt
-Description: I made this <a href='/oatmeal'>oatmeal</a> recently for my mom when I was visiting my parents. She liked it, but she said it was too big for her, and got full halfway through. So instead, I'm splitting into 2 smaller servings; though personally I'd be eating the whole thing lol.  You can also check out any of my other <a href='/oatmeal'>oatmeal recipes</a>!
+- low sugar berry jam
+- strawberry chia jam
+Description: I made this <a href='/oatmeal'>oatmeal</a> recently for my mom when I was visiting my parents. She liked it, but she said it was too big for her, and got full halfway through. So instead, I'm dividing the recipe into 2 smaller servings.  You can also check out any of my other <a href='/oatmeal'>oatmeal recipes</a>!
 Instructions:
-- In a <a href='https://amzn.to/4zyFnzN'>medium bowl</a>, mix together all ingredients. Split into 2 servings, cover, and refrigerate overnight.  Optionally top with <a href='/misc/fruit#blueberries'>berries</a> (about 1/3 cup, 50 g total, or 25 g in each bowl)
+- In a <a href='https://amzn.to/4zyFnzN'>medium bowl</a>, mix together all ingredients. Divide into 2 servings, cover, and refrigerate overnight.
 Notes:
-- If you want to use unflavored <a href='/misc/dairy#whey'>whey</a> instead of chocolate, just add 1 tbsp (5 g) <a href='/misc/chocolate-benefits'>cocoa powder</a>, and some additional sweetener. Either 1/2 tsp (2.5 g) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, 1 tbsp (12 g) <a href='https://amzn.to/4ceFnvP'>granular sweetener</a>, or another 1 tbsp (20 g) <a href='/recipes/sugar-free-syrup'>sugar free syrup</a>
+- |
+  <div id='sweetener' class='table-of-contents-2'></div>
+  I'm using <i>1 tbsp (20 g)</i> of <a href='/recipes/sugar-free-syrup'>sugar free syrup</a>, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1 tbsp, 21 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1 tbsp, 20 g</i>) instead.<br><br>
+- |
+  COMPARE(
+    "momoatssfs",
+    "momoatshoney",
+    "momoatsmaple";
+
+    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
+    "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Fiber",
+    "Added Sugar"
+  )
 ---
