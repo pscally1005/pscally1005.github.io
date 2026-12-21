@@ -100,7 +100,7 @@ Notes:
   COMPARE(
     "chocbreadsfs",
     "chocbreadhoney",
-    "chocbreademaple";
+    "chocbreadmaple";
 
     "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
     "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
