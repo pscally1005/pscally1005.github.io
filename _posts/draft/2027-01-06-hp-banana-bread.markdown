@@ -24,7 +24,7 @@ beans: no
 pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
-file: hpbananabread
+file: hpbananabreadsfs
 servingSize: 1 slice (40 g)
 section1: Wet Ingredients
 start2: Casein protein powder, vanilla
@@ -57,33 +57,40 @@ tags:
 - oat flour
 - cinnamon
 - ginger
-Description: I've finally done it. I've cracked the code. High-protein, sugar-free, gluten-free, delicious, healthy banana bread. WIth protein from the Greek yogurt and casein protein powder, flavor and sweetness from the banana, and structure from the oat flour, this simple banana bread recipe will having you ditching all those traditional ones with a cup of sugar and half a cup of vegetable oil. Each slice has over 10 g of protein per 100 calories, with very minimal fat, making room to spread some peanut butter on top if you like!
+Description: |
+  I've finally done it. I've cracked the code. <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, delicious, healthy banana bread.<br><br>
+  
+  With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a> and <a href='/misc/dairy#casein'>casein protein powder</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>banana</a>, and structure from the <a href='/misc/grains#oats'>oat flour</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
+  
+  Each slice has over 10 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a>, with very minimal <a href='/misc/fats'>fat</a>, making room to spread some <a href='/recipes/natural-peanut-butter'>peanut butter</a> on top if you like!
 Instructions:
-- Preheat your oven to 350F. Line a 9x5" bread pan with parchment paper. Lightly grease it with oil.
+- Preheat your oven to 350F. Line a <a href='https://amzn.to/3YUjIkN'>9x5" bread pan</a> with parchment paper. <a href='https://link.amazon/B00fjxkKE'>Lightly grease it with oil</a>.
 
-- Add your bananas to a lage bowl, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (yogurt, <a href='#sweetener'>liquid sweetener</a>, and vanilla), and whisk until fully combined.
+- Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='#sweetener'>liquid sweetener</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
 
-- Add the dry ingredients to a seperate bowl, and whisk until fully combined - casein protein powder, oat flour, baking soda, baking powder, cinnamon, salt, and ginger.
+- Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, baking soda, baking powder, cinnamon, salt, and ginger.
 
-- Add the dry ingredients into the wet, and fold with a silicone spatula until just fully combined.
+- Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/bowl.jpg' alt='' class='instruction-image'>
 
 - Transfer the batter to your prepared pan.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/raw.jpg' alt='' class='instruction-image'>
 
-- Bake at 350F for about 45 minutes, uncovered, or until the top is a golden brown, the edges are set, a toothpick comes out clean, and the internal temperature is around 205F.
+- Bake at 350F for about 45 minutes, uncovered, or until the top is a golden brown, the edges are set, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/baked.jpg' alt='' class='instruction-image'>
 
-- Transfer to a wire rack, and let it cool in the fridge for at least 2 hours before slicing.
+- Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a>, and let it cool in the fridge for at least 2 hours before slicing.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/cut.jpg' alt='' class='instruction-image'>
 Notes:
+- If the inside of the banana bread still seems underbaked while the outside is browned after 45 minutes, cover with aluminum foil and continue baking, checking every 5 minutes, until done.
+
 - |
   <div id='chocolate' class='table-of-contents-2'></div>
-  To make this recipe into a chocolate banana bread, do the following:
+  To make <a href='#recipe'>this recipe</a> into a chocolate banana bread, do the following:
   <ul>
-    <li>Use chocolate casein protein powder instead of vanilla casein protein powder.</li>
-    <li>Reduce the oat flour to <i>1/4 cup</i> (<i>22.5 g</i>).</li>
-    <li>Add <i>1/4 cup</i> (<i>20 g</i>) cocoa powder along with the dry ingredients.</li>
+    <li>Use <a href='https://amzn.to/44hZio8'>chocolate casein protein powder</a> instead of <a href='https://amzn.to/44hu28y'>vanilla</a>.</li>
+    <li>Reduce the <a href='/misc/grains#oats'>oat flour</a> to <i>1/4 cup</i> (<i>22.5 g</i>).</li>
+    <li>Add <i>1/4 cup</i> (<i>20 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> along with the dry ingredients.</li>
     <li>Omit the cinnamon and ginger.</li>
   </ul>
 

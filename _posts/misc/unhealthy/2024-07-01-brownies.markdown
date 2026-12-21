@@ -60,7 +60,7 @@ tags:
 - vanilla
 - vic
 Description: |
-  I can't think of a single person who doesn't like <a href='/brownies'>brownies</a>. As with my <a href='/recipes/chocolate-chip-cookies'>Classic Chocolate Chip Cookies</a>, here's a standard standard recipe, with <a href='/misc/dairy#butter'>butter</a>, <a href='/misc/hidden-sugar'>sugar</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
+  I can't think of a single person who doesn't like <a href='/brownies'>brownies</a>. As with my <a href='/recipes/chocolate-chip-cookies'>Classic Chocolate Chip Cookies</a>, here's a standard recipe, with <a href='/misc/dairy#butter'>butter</a>, <a href='/misc/hidden-sugar'>sugar</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
 
   I like to bake traditional desserts occasionally, and these are ones that you know everyone will love at a party. They're not healthy at all, unlike most things on this page, but that's okay; enjoy these in moderation.  Or check out any of my other healthy <a href='/brownies'>brownie recipes</a>!
 Instructions:

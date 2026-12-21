@@ -5222,14 +5222,14 @@ LINKS = {
     "/misc/dairy#casein": [
         "protein powder (unflavored casein)",
         "protein powder (casein)",
-        "protein powder (vanilla casein)",
-        "protein powder (chocolate casein)",
+        # "protein powder (vanilla casein)",
+        # "protein powder (chocolate casein)",
         "casein protein powder",
         "casein proteins",
         "casein protein",
         "casein",
-        "vanilla casein protein powder",
-        "chocolate casein protein powder",
+        # "vanilla casein protein powder",
+        # "chocolate casein protein powder",
         "unflavored casein"
     ],
     "/misc/dairy#cheddar": [
@@ -7484,6 +7484,18 @@ LINKS = {
         "chocolate whey protein powder",
         "chocolate protein powder",
         "chocolate whey"
+    ],
+    "https://amzn.to/44hu28y": [
+        "protein powder (vanilla casein)",
+        "vanilla casein protein powder",
+        # "vanilla protein powder",
+        "vanilla casein"
+    ],
+    "https://amzn.to/44hZio8": [
+        "protein powder (chocolate casein)",
+        "chocolate casein protein powder",
+        # "chocolate protein powder",
+        "chocolate casein"
     ],
     "https://amzn.to/4wEmIBw": [
         "fairlife",
@@ -9790,8 +9802,10 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate chip granola",
+    "into a chocolate banana bread",
     "ginger, coriander",
     "vegetable glycerine",
+    "spread some",
     "oreo mint ice cream",
     "thick sauce",
     "like marshmallows",
@@ -10227,7 +10241,7 @@ EXCLUDED_PHRASES = [
     "than 80% beef",
     "than 85% beef",
     "and 93% lean beef",
-    "peanut butter on top",
+    # "peanut butter on top",
     "chocolate brownies",
     "donut batter",
     "protein glaze",
