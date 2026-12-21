@@ -13,6 +13,10 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/high-protein-banana-bread": [
+        "high protein banana bread",
+        "high-protein banana bread",
+    ],
     "/recipes/peanut-sauce": [
         "peanut sauce",
         "thai peanut sauce",
@@ -12179,7 +12183,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2027-01-05")):
+            if not file.startswith(("2027-01-06")):
             # if not file.startswith(("protein_bars")):
                 continue
 
