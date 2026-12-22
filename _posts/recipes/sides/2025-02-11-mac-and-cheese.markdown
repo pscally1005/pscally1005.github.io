@@ -58,7 +58,7 @@ Description: This Mac & Cheese is made with just 2 ingredients -  the mac, and t
 Instructions:
 - Add <a href='/misc/grains#pasta'>pasta</a> and a pinch of salt to a <a href='https://amzn.to/46ccg8m'>medium pot</a>. Pour in just enough water to cover the <a href='/misc/grains#pasta'>pasta</a>, cover with a lid, and bring to a boil. Cook until al dente. Strain, reserving some of the pasta water, and set aside. Using as little water to boil the <a href='/misc/grains#pasta'>pasta</a> will concentrate the starch in the water, helping us emulsify the sauce
 
-- Combine together the <a href='/recipes/cheese-sauce'>Gooey Cheese Sauce</a> and the cooked <a href='/misc/grains#pasta'>pasta</a>, adding a splash of reserved pasta water if necessary.  Add back to the heat over medium low to melt the <a href='/misc/dairy#mozzarella'>cheese</a> and fully combine it with the <a href='/misc/grains#pasta'>pasta</a>
+- Combine the <a href='/recipes/cheese-sauce'>Gooey Cheese Sauce</a> and the cooked <a href='/misc/grains#pasta'>pasta</a>, adding a splash of reserved pasta water if necessary.  Add back to the heat over medium low to melt the <a href='/misc/dairy#mozzarella'>cheese</a> and fully combine it with the <a href='/misc/grains#pasta'>pasta</a>
 Notes:
 - Mix in some spices if desired, like paprika (1 tbsp, 9 g) or black pepper (1 tsp, 3 g)
 ---

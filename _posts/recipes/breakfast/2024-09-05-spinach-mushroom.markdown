@@ -71,7 +71,7 @@ Instructions:
 - Add <a href='/misc/veggies#mushrooms'>mushrooms</a> and <a href='/misc/veggies#spinach-fresh'>spinach</a> to your pan with all your spices - chili powder, paprika, garlic powder, onion powder, cumin, black pepper, and salt. Mix, cover, and cook over medium heat until the water has cooked out, about 10 minutes
 - <img src='/assets/Food/Breakfast/Spinach Mushroom/spinach-mushroom-veggies.jpg' alt='' class='instruction-image'>
 
-- Lower the burner to medium low, and take the pan off the heat. Add your <a href='/misc/meat#eggs'>eggs</a> and <a href='/misc/meat#egg-whites'>egg whites</a>, and combine together with a <a href='https://amzn.to/3Fw6MeC'>wooden spoon</a>
+- Lower the burner to medium low, and take the pan off the heat. Add your <a href='/misc/meat#eggs'>eggs</a> and <a href='/misc/meat#egg-whites'>egg whites</a>, and combine with a <a href='https://amzn.to/3Fw6MeC'>wooden spoon</a>
 
 - Return the pan to the heat, and cook over medium low with frequent stirring until just fully cooked. Remove from heat, and mix in <a href='/misc/fruit#lemon-juice'>lemon juice</a> and <a href='/misc/veggies#garlic'>minced garlic</a>
 - <img src='/assets/Food/Breakfast/Spinach Mushroom/spinach-mushroom-eggs.jpg' alt='' class='instruction-image'>

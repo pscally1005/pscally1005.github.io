@@ -84,7 +84,7 @@ Instructions:
 
 - As the <a href='/misc/dairy#skim-milk'>milk</a> boils and crust bakes, prepare your chocolate. Line a small <a href='https://amzn.to/3Ffts2R'>glass container</a> with parchment paper, and set aside. Combine <a href='/misc/chocolate-benefits'>cocoa powder</a>, melted <a href='/misc/nuts#coconut'>coconut oil</a>, and <a href='https://amzn.to/4mzsH5p'>allulose</a> with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>. Pour into the parchment lined pan, and freeze for at least 15 minutes to harden
 
-- Roughly chop your chocolate and your <a href='/misc/nuts'>nuts</a> (any 2 different kinds of <a href='/misc/nuts'>nuts</a> will do). Combine together with <a href='/misc/nuts#coconut'>coconut flakes</a> in a <a href='https://amzn.to/4zyFnzN'>medium bowl</a>
+- Roughly chop your chocolate and your <a href='/misc/nuts'>nuts</a> (any 2 different kinds of <a href='/misc/nuts'>nuts</a> will do). Combine with <a href='/misc/nuts#coconut'>coconut flakes</a> in a <a href='https://amzn.to/4zyFnzN'>medium bowl</a>
 - <img src='/assets/Food/Healthier Dessert/7 Layer/bowl.jpg' alt='' class='instruction-image'>
 
 - Add the chocolate, <a href='/misc/nuts'>nuts</a>, and <a href='/misc/nuts#coconut'>coconut</a> over the crust, and evenly pour the condensed milk over the top

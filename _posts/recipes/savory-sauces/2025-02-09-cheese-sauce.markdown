@@ -60,7 +60,7 @@ tags:
 - grilled cheese
 Description: This unnaturally gooey cheese sauce is spot on in texture and taste of the fake stuff without all the artificial additives. By the power of chemistry, we can create healthier Velveeta and American cheese at home with just 4 ingredients. This sauce is great in <a href='/recipes/two-ingredient-mac-and-cheese'>Two Ingredient Mac & Cheese</a> and <a href='/recipes/cheesy-rice-and-broccoli'>Cheesy Rice & Broccoli</a>, or just as a dip for <a href='/misc/veggies'>veggies</a>.
 Instructions:
-- In a cold, flat, wide pan, combine together <a href='/misc/fruit#lemon-juice'>lemon juice</a> and baking soda. Stir until it no longer bubbles. This solution is sodium citrate, and it will hold the sauce together without breaking
+- In a cold, flat, wide pan, combine <a href='/misc/fruit#lemon-juice'>lemon juice</a> and baking soda. Stir until it no longer bubbles. This solution is sodium citrate, and it will hold the sauce together without breaking
 
 - Add the <a href='/misc/dairy#skim-milk'>milk</a> and <a href='/misc/dairy#mozzarella'>cheese</a> to the pan, and melt over medium low heat until smooth and thickened. The sauce should leave ribbons when drizzled down
 - <img src='/assets/Food/Savory Sauces/Cheese Sauce/pan.jpg' alt='' class='instruction-image'>

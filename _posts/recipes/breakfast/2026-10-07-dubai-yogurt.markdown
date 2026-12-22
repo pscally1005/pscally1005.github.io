@@ -76,7 +76,7 @@ Instructions:
 - Evenly divide your <a href='/misc/dairy#yogurt'>yogurt</a> mixture into 4 containers, about <b>255 g</b> (~1 cup) in each.
 - <img src='/assets/Food/Breakfast/Dubai Yogurt/divide.jpg' alt='' class='instruction-image'>
 
-- Combine together melted <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>, and salt in a <a href='https://amzn.to/4zyFnzN'>small bowl</a>.
+- Combine melted <a href='/misc/nuts#coconut'>coconut oil</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, <a href='https://amzn.to/3Sg1Z7p'>sweetener</a>, and salt in a <a href='https://amzn.to/4zyFnzN'>small bowl</a>.
 - <img src='/assets/Food/Breakfast/Dubai Yogurt/chocolate.jpg' alt='' class='instruction-image'>
 
 - Drizzle your chocolate mixture over the 4 <a href='/yogurt'>yogurt bowls</a>, about <b>15 g</b> (~1 tbsp) in each. Top each bowl with your remaining mix-in mixture.

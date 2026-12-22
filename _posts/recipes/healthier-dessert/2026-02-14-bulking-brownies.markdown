@@ -74,7 +74,7 @@ Notes:
 - To make it <a href='/misc/nuts'>nut</a> free, replace the <a href='/misc/nuts#almonds'>almond butter</a> with <a href='/misc/seeds#sesame-seeds'>tahini</a> (1 cup, 256 g), and replace the <a href='/misc/nuts#almonds'>almond flour</a> with <a href='/misc/grains#oats'>oat flour</a> (1/2 cup, 45 g).
 
 - |
-  To make it vegan, replace the <a href='/misc/meat#eggs'>egg</a> with a <a href='/misc/seeds#flax-seeds'>flax egg</a>.  Combine together 1 tbsp (7.5 g) of <a href='/misc/seeds#flax-seeds'>ground flaxseed</a> with 3 tbsp (45 g) of water in a small bowl.  Let it rest for 5 minutes so it can gel to the texture of a raw <a href='/misc/meat#eggs'>egg</a> before adding into the batter.<br><br>
+  To make it vegan, replace the <a href='/misc/meat#eggs'>egg</a> with a <a href='/misc/seeds#flax-seeds'>flax egg</a>.  Combine 1 tbsp (7.5 g) of <a href='/misc/seeds#flax-seeds'>ground flaxseed</a> with 3 tbsp (45 g) of water in a small bowl.  Let it rest for 5 minutes so it can gel to the texture of a raw <a href='/misc/meat#eggs'>egg</a> before adding into the batter.<br><br>
 
   Additionally, use <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a>, <a href='/misc/natural-sweeteners#agave'>agave</a>, or <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> as your <a href='/misc/natural-sweeteners'>sweetener</a> (1/2 cup, 160 g) instead of <a href='/misc/natural-sweeteners#honey'>honey</a>.
 

@@ -68,7 +68,7 @@ Description: This <a href='/misc/fish#shrimp'>shrimp</a> oreganata utilizes a ho
 Instructions:
 - Preheat your oven to 450F, and grease a <a href='https://amzn.to/4aiCsjh'>9x13" pan</a> with a <a href='https://link.amazon/B00fjxkKE'>spray of oil</a>
 
-- In a large mixing bowl, combine together the breadcrumb ingredients - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#grated-cheese'>grated cheese</a>, <a href='/misc/veggies#garlic'>minced garlic</a>, <a href='/misc/seeds#flax-seeds'>ground flax</a>, parsley, oregano, basil, garlic powder, onion powder, black pepper, and salt. Set aside
+- In a large mixing bowl, combine the breadcrumb ingredients - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#grated-cheese'>grated cheese</a>, <a href='/misc/veggies#garlic'>minced garlic</a>, <a href='/misc/seeds#flax-seeds'>ground flax</a>, parsley, oregano, basil, garlic powder, onion powder, black pepper, and salt. Set aside
 - <img src='/assets/Food/Fish/Oreganata/oreganata-bc.jpg' alt='' class='instruction-image'>
 
 - Add the frozen <a href='/misc/fish#shrimp'>shrimp</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and let water run in the bowl for a few minutes until defrosted.  Peel off the shells and tails (if applicable), and pat dry

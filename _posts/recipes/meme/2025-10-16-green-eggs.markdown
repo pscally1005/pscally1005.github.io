@@ -62,7 +62,7 @@ Instructions:
 
 - Crack in your <a href='/misc/meat#eggs'>eggs</a>, and beat with a <a href='https://amzn.to/3Fw6MeC'>wooden spoon</a>. Lower the heat to medium low, and cook under frequent stirring until the <a href='/misc/meat#eggs'>eggs</a> are just barely cooked, about 5 minutes
 
-- Drain and rinse a can of <a href='/misc/beans#chickpeas'>chickpeas</a>. Add in the <a href='/misc/beans#chickpeas'>chickpeas</a>, as well as the <a href='/misc/meat#ham'>ham</a>. Combine together, and divide into 4 servings
+- Drain and rinse a can of <a href='/misc/beans#chickpeas'>chickpeas</a>. Add in the <a href='/misc/beans#chickpeas'>chickpeas</a>, as well as the <a href='/misc/meat#ham'>ham</a>. Combine, and divide into 4 servings
 - <img src='/assets/Food/Meme/Green Eggs and Ham/full-pan.jpg' alt='' class='instruction-image'>
 Notes:
 ---
