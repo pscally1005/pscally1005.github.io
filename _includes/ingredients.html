@@ -127,6 +127,7 @@
         <button id="half" class='half-button'>&frac12x</button> <!-- Half button -->
         <button id="reset" class='reset-button'>1x</button> <!-- Reset button -->
         <button id="double" class='double-button'>2x</button> <!-- Double button -->
+        <button id="ingredient-reset" class="ingredient-reset-button" type="button">Reset ingredients</button>
     </div>
 {% endif %}
 
@@ -205,8 +206,14 @@
                 {% assign totalCost = unitCost | times: mass %}
 
                 <!-- Ingredient display -->
-                <div class='ingredient-item' style="margin-bottom: 5px; display: inline-block;">
-                    <li>
+                {% if recipe == "true" %}
+                    <li class="ingredient-item ingredient-checklist-item" style="margin-bottom: 5px; display: inline-block;">
+                        <input class="ingredient-checkbox" type="checkbox" aria-label="Mark {{ food | escape }} as added" />
+                {% else %}
+                    <div class='ingredient-item' style="margin-bottom: 5px; display: inline-block;">
+                        <li>
+                {% endif %}
+
                         <!-- volume -->
                         {% if vol != "" %}
                             <span class='recipe-vol' data-base-vol="{{ vol }}">{{ vol }}</span>
@@ -238,7 +245,9 @@
                             <span class='recipe-costs' data-base-recipe-cost="{{ recipeCost }}" style="display:none"></span>
                         {% endif %}
                     </li>
-                </div>
+                {% if recipe != "true" %}
+                    </div>
+                {% endif %}
             {% endif %}
         {% endfor %}
     </ul>
@@ -256,6 +265,36 @@
     const resetButton = document.getElementById("reset");
     const doubleButton = document.getElementById("double");
     const ingredients = document.querySelectorAll(".ingredient-item");
+    const ingredientCheckboxes = document.querySelectorAll(".ingredient-checkbox");
+    const ingredientResetButton = document.getElementById("ingredient-reset");
+
+    function resetIngredientChecklist() {
+        ingredientCheckboxes.forEach(checkbox => {
+            checkbox.checked = false;
+            checkbox.closest("li").classList.remove("ingredient-checked");
+        });
+    }
+
+    ingredientCheckboxes.forEach(checkbox => {
+        const ingredientItem = checkbox.closest("li");
+        if (ingredientItem.dataset.checklistInitialized) return;
+        ingredientItem.dataset.checklistInitialized = "true";
+
+        checkbox.addEventListener("change", () => {
+            ingredientItem.classList.toggle("ingredient-checked", checkbox.checked);
+        });
+
+        ingredientItem.addEventListener("click", event => {
+            if (event.target.closest("a, input, button")) return;
+            checkbox.click();
+        });
+    });
+
+    if (ingredientResetButton) {
+        ingredientResetButton.addEventListener("click", resetIngredientChecklist);
+    }
+
+    window.addEventListener("pagehide", resetIngredientChecklist);
 
     // Parse a quantity string like "1", "1.5", "1/2", or "1 1/2" into a number
     function parseQuantity(qtyStr) {
@@ -1051,6 +1090,30 @@
     .ingredient-cost,
     .recipe-costs {
         flex: 0 0 auto; /* Keep volume and grams fixed */
+    }
+
+    .ingredient-checkbox {
+        flex: 0 0 auto;
+        margin: 0 7px 0 0;
+        cursor: pointer;
+    }
+
+    .ingredient-item.ingredient-checklist-item {
+        list-style: none;
+        cursor: pointer;
+    }
+
+    .ingredient-item.ingredient-checked .recipe-vol,
+    .ingredient-item.ingredient-checked .recipe-grams,
+    .ingredient-item.ingredient-checked .recipe-food,
+    .ingredient-item.ingredient-checked .ingredient-cost {
+        opacity: 0.6;
+        text-decoration: line-through;
+    }
+
+    .serving-controls .ingredient-reset-button {
+        width: auto;
+        padding: 0 8px;
     }
 
     .recipe-food {
