@@ -76,7 +76,7 @@ Instructions:
 - Transfer the batter to your prepared pan.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/raw.jpg' alt='' class='instruction-image'>
 
-- Bake at 350F for about 45 minutes, uncovered, or until the top is a golden brown, the edges are set, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
+- Bake at 350F for about 45 minutes, covered with foil, or until the top is a golden brown, the edges are set, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/baked.jpg' alt='' class='instruction-image'>
 
 - Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a>, and let it cool in the fridge for at least 2 hours before slicing.
