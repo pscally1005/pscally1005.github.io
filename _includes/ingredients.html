@@ -125,9 +125,8 @@
         <button id="increase">+</button>
         <span><b>Serving(s)</b></span> <!-- Added serving(s) display -->
         <button id="half" class='half-button'>&frac12x</button> <!-- Half button -->
-        <button id="reset" class='reset-button'>1x</button> <!-- Reset button -->
+        <button id="ingredient-reset" class="ingredient-reset-button" type="button">Reset</button>
         <button id="double" class='double-button'>2x</button> <!-- Double button -->
-        <button id="ingredient-reset" class="ingredient-reset-button" type="button">Reset ingredients</button>
     </div>
 {% endif %}
 
@@ -207,7 +206,7 @@
 
                 <!-- Ingredient display -->
                 {% if recipe == "true" %}
-                    <li class="ingredient-item ingredient-checklist-item" style="margin-bottom: 5px; display: inline-block;">
+                    <li class="ingredient-item ingredient-checklist-item" style="margin-bottom: 5px;">
                         <input class="ingredient-checkbox" type="checkbox" aria-label="Mark {{ food | escape }} as added" />
                 {% else %}
                     <div class='ingredient-item' style="margin-bottom: 5px; display: inline-block;">
@@ -262,7 +261,6 @@
     const decreaseButton = document.getElementById("decrease");
     const increaseButton = document.getElementById("increase");
     const halfButton = document.getElementById("half");
-    const resetButton = document.getElementById("reset");
     const doubleButton = document.getElementById("double");
     const ingredients = document.querySelectorAll(".ingredient-item");
     const ingredientCheckboxes = document.querySelectorAll(".ingredient-checkbox");
@@ -291,7 +289,11 @@
     });
 
     if (ingredientResetButton) {
-        ingredientResetButton.addEventListener("click", resetIngredientChecklist);
+        ingredientResetButton.addEventListener("click", () => {
+            resetIngredientChecklist();
+            servingCountInput.value = baseServings;
+            updateIngredients();
+        });
     }
 
     window.addEventListener("pagehide", resetIngredientChecklist);
@@ -999,12 +1001,6 @@
         updateIngredients(); // Update the ingredient amounts
     });
 
-    // Reset to original servings
-    resetButton.addEventListener("click", () => {
-        servingCountInput.value = baseServings; // Set input to the original servings
-        updateIngredients(); // Update the ingredient amounts
-    });
-
     // Double of original servings
     doubleButton.addEventListener("click", () => {
         servingCountInput.value = baseServings * 2; // Set input to double the original servings
@@ -1046,7 +1042,7 @@
         padding: 0; /* Remove padding */
     }
 
-    .serving-controls .reset-button, .half-button, .double-button {
+    .serving-controls .half-button, .double-button {
         padding: 0 5px; /* Add horizontal padding for better text fit */
     }
 
@@ -1099,8 +1095,11 @@
     }
 
     .ingredient-item.ingredient-checklist-item {
+        display: block;
         list-style: none;
         cursor: pointer;
+        width: fit-content;
+        max-width: 100%;
     }
 
     .ingredient-item.ingredient-checked .recipe-vol,

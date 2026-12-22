@@ -69,9 +69,9 @@ tags:
 - sugar free
 Description: I've finally done it. I've <a href='/copycat'>recreated</a> the famous <a href='https://amzn.to/4BhgLwm'>David Protein Bar</a>. It exactly matches <a href='https://amzn.to/4BhgLwm'>David's</a> 28 g of <a href='/misc/protein'>protein</a> per 150 <a href='/misc/calories'>calories</a>, all without EPG, vegetable glycerine, or any other ingredients you don't know how to pronounce. Just 7 simple ingredients is all it takes to make this <a href='/misc/celiac'>gluten-free</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/carbs'>low-carb</a>, <a href='/misc/fats'>low-fat</a>, <a href='/misc/high-protein'>high-protein</a>, and <a href='/misc/fiber'>high-fiber</a> bar that will hold up on the go! It's also just $0.99, compared to <a href='https://amzn.to/4BhgLwm'>David's</a> whopping $3.33 per bar!
 Instructions:
-- Combine together the dry ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - <a href='/misc/dairy#whey'>whey</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='https://link.amazon/B04N3ngTi'>oat fiber</a>, <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>, and salt.
+- Whisk together the dry ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - <a href='/misc/dairy#whey'>whey</a>, <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='https://link.amazon/B04N3ngTi'>oat fiber</a>, <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>, and salt.
 
-- Combine together the wet ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - water and <a href='https://amzn.to/43MkDqr'>vanilla extract</a>.
+- Whisk together the wet ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - water and <a href='https://amzn.to/43MkDqr'>vanilla extract</a>.
 
 - Add the wet ingredients into the dry. Wearing a <a href='https://amzn.to/414BfHP'>kitchen glove</a> to prevent sticking, knead until it comes together into a fully combined, slightly sticky dough. It may initially look like there's not nearly enough liquid, but keep mixing until a cohesive dough forms.
 - <img src='/assets/Food/Protein Powder/David/bowl.jpg' alt='' class='instruction-image'>
@@ -92,7 +92,7 @@ Notes:
     <li>Swap the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> for <a href='https://amzn.to/3HXUMDC'>chocolate</a>.</li>
     <li>Reduce the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> from <i>3/4 cup</i> (<i>72 g</i>) to <i>1/2 cup</i> (<i>48 g</i>).</li>
     <li>Add <i>5 tbsp</i> (<i>25 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> to the dry ingredients.</li>
-    <li>Swap the <a href='https://amzn.to/43MkDqr'>vanilla extract</a> for <a href='https://amzn.to/4khDgIM'>almond extract</a> (or keep it as <a href='https://amzn.to/43MkDqr'>vanilla</a>).</li>
+    <li>Swap the <a href='https://amzn.to/43MkDqr'>vanilla extract</a> for <a href='https://amzn.to/4khDgIM'>almond</a> (or keep it as <a href='https://amzn.to/43MkDqr'>vanilla</a>).</li>
   </ul>
 - INGREDIENTS(davidchocolate)
 - |
@@ -112,9 +112,9 @@ Notes:
     "Fiber",
     "Serving Cost"
   )
-- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/bowl.jpg' alt='' class='instruction-image'></a>
-- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/pan.jpg' alt='' class='instruction-image'></a>
-- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/cut.jpg' alt='' class='instruction-image'></a>
-- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/plate.jpg' alt='' class='instruction-image'></a>
+# - <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/bowl.jpg' alt='' class='instruction-image'></a>
+# - <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/pan.jpg' alt='' class='instruction-image'></a>
+# - <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/cut.jpg' alt='' class='instruction-image'></a>
+# - <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/plate.jpg' alt='' class='instruction-image'></a>
 - <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/cover.jpg' alt='' class='instruction-image'></a>
 ---
