@@ -23,7 +23,7 @@ protein_bar: yes
 beans: no
 pizza: no
 permalink: /recipes/copycat-david
-image: /assets/Food/Protein Powder/David/propped.jpg
+image: /assets/Food/Protein Powder/David/cover.jpg
 file: davidvanilla
 servingSize: 1 bar (66 g)
 section1: Dry Ingredients
@@ -73,24 +73,25 @@ Instructions:
 
 - Combine together the wet ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until fully combined - water and <a href='https://amzn.to/43MkDqr'>vanilla extract</a>.
 
-- Add the wet ingredients into the dry, and mix together with a spoon until you have a fully combined dough. It may initially look like there's not nearly enough liquid, but keep mixing and pressing with the back of a spoon until a cohesive dough forms.
+- Add the wet ingredients into the dry. Wearing a <a href='https://amzn.to/414BfHP'>kitchen glove</a> to prevent sticking, knead until it comes together into a fully combined, slightly sticky dough. It may initially look like there's not nearly enough liquid, but keep mixing until a cohesive dough forms.
 - <img src='/assets/Food/Protein Powder/David/bowl.jpg' alt='' class='instruction-image'>
 
-- Line a small plate with parchment paper. Wearing <a href='https://amzn.to/414BfHP'>kitchen gloves</a> to prevent sticking, shape your dough into a protein bar. Optionally top with flaky salt, pressing the salt into the bar.
-- <img src='/assets/Food/Protein Powder/David/parchment.jpg' alt='' class='instruction-image'>
+- Line a <a href='https://amzn.to/3YY2H9q'>9" square baking pan</a> with parchment paper. Evenly press the dough into the pan. Optionally top with flaky salt, pressing the salt into the dough.
+- <img src='/assets/Food/Protein Powder/David/pan.jpg' alt='' class='instruction-image'>
 
-- Chill it in the fridge for around 2 hours to firm slightly more before eating.
-- <img src='/assets/Food/Protein Powder/David/david.jpg' alt='' class='instruction-image'>
+- Chill it in the fridge for around 2 hours to firm slightly more before slicing into 8 bars.
+- <img src='/assets/Food/Protein Powder/David/cut.jpg' alt='' class='instruction-image'>
+
+- Add the bars to an airtight container or bag, separating each <a href='/protein-bar'>protein bar</a> with a piece of parchment paper. Store in the fridge for up to 1 week, or in the freezer indefinitely.
+- <img src='/assets/Food/Protein Powder/David/plate.jpg' alt='' class='instruction-image'>
 Notes:
-- <a href='#recipe'>This recipe</a> makes just 1 <a href='/protein-bar'>protein bar</a>. If you'd like to scale it up, make an 8x batch, and press the entire dough mixture into a parchment lined <a href='https://amzn.to/3YY2H9q'>9" square pan</a>. Chill in the fridge for 2 hours before cutting into 8 <a href='/protein-bar'>protein bars</a>.
-
 - |
   <div id='chocolate' class='table-of-contents-2'></div>
   You can turn this into a chocolate protein bar by doing the following:
   <ul>
-    <li>Swap the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> for <a href='https://amzn.to/3HXUMDC'>chocolate whey</a>.</li>
-    <li>Reduce the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> from <i>1 1/2 tbsp</i> (<i>9 g</i>) to <i>1 tbsp</i> (<i>6 g</i>).</li>
-    <li>Add <i>1/2 tbsp</i> (<i>3 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> to the dry ingredients.</li>
+    <li>Swap the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> for <a href='https://amzn.to/3HXUMDC'>chocolate</a>.</li>
+    <li>Reduce the <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a> from <i>3/4 cup</i> (<i>72 g</i>) to <i>1/2 cup</i> (<i>48 g</i>).</li>
+    <li>Add <i>5 tbsp</i> (<i>25 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> to the dry ingredients.</li>
     <li>Swap the <a href='https://amzn.to/43MkDqr'>vanilla extract</a> for <a href='https://amzn.to/4khDgIM'>almond extract</a> (or keep it as <a href='https://amzn.to/43MkDqr'>vanilla</a>).</li>
   </ul>
 - INGREDIENTS(davidchocolate)
@@ -111,5 +112,9 @@ Notes:
     "Fiber",
     "Serving Cost"
   )
-- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc.jpg' alt='' class='instruction-image'></a>
+- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/bowl.jpg' alt='' class='instruction-image'></a>
+- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/pan.jpg' alt='' class='instruction-image'></a>
+- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/cut.jpg' alt='' class='instruction-image'></a>
+- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/plate.jpg' alt='' class='instruction-image'></a>
+- <a href='#chocolate'><img src='/assets/Food/Protein Powder/David/choc/cover.jpg' alt='' class='instruction-image'></a>
 ---

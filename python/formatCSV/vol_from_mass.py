@@ -1070,6 +1070,8 @@ def vol_from_mass(food, mass, vol):
             v = "2 tbsp"
         elif mass == "22.5":
             v = "2 1/2 tbsp"
+        elif mass == "24":
+            v = "8 tsp"
         elif mass == "27":
             v = "3 tbsp"
         elif mass == "36":
