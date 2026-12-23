@@ -25,7 +25,7 @@ pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
 file: hpbananabreadsfs
-servingSize: 1 slice (40 g)
+servingSize: 1 slice (85 g)
 section1: Wet Ingredients
 start2: Casein protein powder, vanilla
 section2: Dry Ingredients
@@ -37,7 +37,7 @@ start5:
 section5:
 Prep: 15
 Rest: 120
-Cook: 45
+Cook: 60
 Source1: https://www.poormanprotein.com/recipes/no-nut-protein-banana-bread
 Source2: https://www.poormanprotein.com/recipes/banana-protein
 Source3: https://www.poormanprotein.com/recipes/double-chocolate-banana-bread
@@ -58,7 +58,7 @@ tags:
 - cinnamon
 - ginger
 Description: |
-  I've finally done it. I've cracked the code. <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, delicious, healthy banana bread.<br><br>
+  <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, delicious, healthy banana bread.<br><br>
   
   With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a> and <a href='/misc/dairy#casein'>casein protein powder</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>banana</a>, and structure from the <a href='/misc/grains#oats'>oat flour</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
   
@@ -76,10 +76,10 @@ Instructions:
 - Transfer the batter to your prepared pan.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/raw.jpg' alt='' class='instruction-image'>
 
-- Bake at 350F for about 45 minutes, covered with foil, or until the top is a golden brown, the edges are set, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
+- Bake uncovered at 350F for about 45 minutes, until the top is a golden brown. Cover with foil, and bake for an additional 15 minutes, or until <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/baked.jpg' alt='' class='instruction-image'>
 
-- Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a>, and let it cool in the fridge for at least 2 hours before slicing.
+- Transfer the pan to the fridge, and let it chill for at least 2 hours before slicing.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/cut.jpg' alt='' class='instruction-image'>
 Notes:
 - If the inside of the banana bread still seems underbaked while the outside is browned after 45 minutes, cover with aluminum foil and continue baking, checking every 5 minutes, until done.
