@@ -25,7 +25,7 @@ pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
 file: hpbananabreadsfs
-servingSize: 1 slice (85 g)
+servingSize: 1 slice (60 g)
 section1: Wet Ingredients
 start2: Casein protein powder, vanilla
 section2: Dry Ingredients
@@ -64,32 +64,30 @@ Description: |
   
   Each slice has over 10 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a>, with very minimal <a href='/misc/fats'>fat</a>, making room to spread some <a href='/recipes/natural-peanut-butter'>peanut butter</a> on top if you like!
 Instructions:
-- Preheat your oven to 350F. Line a <a href='https://amzn.to/3YUjIkN'>9x5" bread pan</a> with parchment paper. <a href='https://link.amazon/B00fjxkKE'>Lightly grease it with oil</a>.
+- Preheat your oven to 325F. Line a <a href='https://amzn.to/3YUjIkN'>9x5" bread pan</a> with parchment paper. <a href='https://link.amazon/B00fjxkKE'>Lightly grease it with oil</a>.
 
 - Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='#sweetener'>liquid sweetener</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
 
 - Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, baking soda, baking powder, cinnamon, salt, and ginger.
 
-- Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined.
+- Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined. You should have a thick batter.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/bowl.jpg' alt='' class='instruction-image'>
 
 - Transfer the batter to your prepared pan.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/raw.jpg' alt='' class='instruction-image'>
 
-- Bake uncovered at 350F for about 45 minutes, until the top is a golden brown. Cover with foil, and bake for an additional 15 minutes, or until <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>.
+- Bake uncovered at 325F for about 30 minutes, until the top is a light golden brown. Cover with foil, and bake for an additional 30 minutes, or until <a href='https://amzn.to/4kmobG2'>internal temperature</a> is around <a href='https://amzn.to/4kmobG2'>205F</a>, and a toothpick comes out clean.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/baked.jpg' alt='' class='instruction-image'>
 
-- Transfer the pan to the fridge, and let it chill for at least 2 hours before slicing.
+- Let it cool in the pan on the counter for about 15 minutes, before transferring to a <a href='https://amzn.to/4qQNmn2'>wire rack</a>. Let it chill in the fridge for about 2 hours before slicing.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/cut.jpg' alt='' class='instruction-image'>
 Notes:
-- If the inside of the banana bread still seems underbaked while the outside is browned after 45 minutes, cover with aluminum foil and continue baking, checking every 5 minutes, until done.
-
 - |
   <div id='chocolate' class='table-of-contents-2'></div>
   To make <a href='#recipe'>this recipe</a> into a chocolate banana bread, do the following:
   <ul>
     <li>Use <a href='https://amzn.to/44hZio8'>chocolate casein protein powder</a> instead of <a href='https://amzn.to/44hu28y'>vanilla</a>.</li>
-    <li>Reduce the <a href='/misc/grains#oats'>oat flour</a> to <i>1/4 cup</i> (<i>22.5 g</i>).</li>
+    <li>Reduce the <a href='/misc/grains#oats'>oat flour</a> from <i>1 cup</i> (<i>90 g</i>) to <i>3/4 cup</i> (<i>68 g</i>).</li>
     <li>Add <i>1/4 cup</i> (<i>20 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> along with the dry ingredients.</li>
     <li>Omit the cinnamon and ginger.</li>
   </ul>

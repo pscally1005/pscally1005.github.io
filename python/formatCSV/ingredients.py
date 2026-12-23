@@ -449,7 +449,8 @@ def ingredients(food):
         # f = "Brie, fat free"
         f = "Cream cheese, fat free"
     elif food == "Unflavored Casein Protein Powder by PROMIX" or food == "Nutricost Casein Unflavored Protein Powder":
-        f = "Casein protein powder, unflavored"
+        # f = "Casein protein powder, unflavored"
+        f = "Casein protein powder, vanilla"
     elif food == "Levels Vanilla Casein Protein Powder":
         f = "Casein protein powder, vanilla"
     elif food == "to-go-pea" or food == "to-go" or food == "to-go-whey":
