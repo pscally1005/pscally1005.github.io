@@ -124,6 +124,15 @@
   total: 35.55
   count: 9
   tier: D
+- id: misfits
+  name: Misfits
+  link: https://link.amazon/B07n8xfXb
+  image: misfits.jpg
+  file: misfits
+  desc: <a href='https://link.amazon/B07n8xfXb'>Misfits</a> is a plant-based protein bar brand that leans a bit more toward the candy bar side of things. With only 15 g of <a href='/misc/protein'>protein</a> per 190 <a href='/misc/calories'>calories</a>, they don't have the best <a href='/misc/high-protein'>protein-to-calorie ratio</a>.<br><br>At least they have 0 g of <a href='/misc/hidden-sugar'>added sugar</a> and a decent amount of <a href='/misc/fiber'>fiber</a>, at 4 g per bar. They're sweetened with <a href='/misc/fake-healthy-foods#sugar-substitutes'>maltitol</a>, get their <a href='/misc/fats'>fat</a> from <a href='/misc/fake-healthy-foods#seed-oil'>sunflower oil</a>, and get their <a href='/misc/protein'>protein</a> from <a href='/misc/veggies#pea'>pea</a> and <a href='/misc/beans#tofu'>soy</a>.<br><br>They have some pretty unique flavors, such as Caramel Popcorn, Coconut Crunch, and Banana Bread, but the one I had today was Cookie Butter. It has a soft, chewy interior with a chocolate coating and crunchy bits on the outside. I quite like the contrast in textures, and the bar isn't overly sweet. The caramelized cookie flavor and hint of cinnamon make for a nice change of pace from the usual chocolate and peanut butter flavors.<br><br>Taste and texture-wise, I think they're pretty good. However, between the mediocre <a href='/misc/high-protein'>protein-to-calorie ratio</a> and the fairly high price tag, I can't see myself buying these.
+  total: 29.99
+  count: 12
+  tier: C
 - id: no-cow
   name: No Cow
   link: https://amzn.to/4gYDpAg
