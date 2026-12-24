@@ -67,7 +67,7 @@ Instructions:
 - Preheat your oven to 325F. Line a <a href='https://amzn.to/3YUjIkN'>9x5" bread pan</a> with parchment paper. <a href='https://link.amazon/B00fjxkKE'>Lightly grease it with oil</a>.
 
 # - Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='#sweetener'>liquid sweetener</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
-- Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
+- Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a> and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
 
 - Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, baking soda, baking powder, cinnamon, salt, and ginger.
 
