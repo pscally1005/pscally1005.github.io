@@ -137,7 +137,7 @@ As for the <a href='/misc/costs'>cost</a> of a protein bar, I will be taking an 
   {% include nutrition.html file=f excl="true" %}
 {% endif %}
 
-<br>{% if bar.link %}<a href='{{ bar.link }}'>{% endif %}<img src='/assets/Misc/Other/Protein Bars/{{ bar.image }}' alt='' class='instruction-image'>{% if bar.link %}</a>{% endif %}<br>
+<br>{% if bar.link %}<a href='{{ bar.link }}'>{% endif %}<img src='{% if bar.image contains "/" %}{{ bar.image }}{% else %}/assets/Misc/Other/Protein Bars/{{ bar.image }}{% endif %}' alt='' class='instruction-image'>{% if bar.link %}</a>{% endif %}<br>
 
 {% endfor %}
 
