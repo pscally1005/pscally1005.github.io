@@ -7213,7 +7213,7 @@ LINKS = {
         "cacao nibs",
         "cacao nib"
     ],
-    "https://amzn.to/4A6i5Se": [
+    "https://link.amazon/B0gdGS8iJ": [
         "aloha bars",
         "aloha bar",
         "aloha protein bars",
@@ -7326,7 +7326,7 @@ LINKS = {
         "kirkland",
         "kirklands"
     ],
-    "https://amzn.to/4yyNWcm": [
+    "https://link.amazon/B0ff8LhB9": [
         "lenny and larrys bars",
         "lenny and larry bar",
         "lenny & larry's bars",
@@ -7337,7 +7337,7 @@ LINKS = {
         "lenny and larrys",
         "lenny and larry"
     ],
-    "https://amzn.to/4dFh6Pg": [
+    "https://link.amazon/B0a1qvOuL": [
         "met rx bars",
         "met rx bar",
         "met-rx bars",

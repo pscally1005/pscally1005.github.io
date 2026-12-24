@@ -24,8 +24,8 @@ beans: no
 pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
-file: hpbananabreadsfs
-servingSize: 1 slice (60 g)
+file: hpbananabread
+servingSize: 1 slice (73 g)
 section1: Wet Ingredients
 start2: Casein protein powder, vanilla
 section2: Dry Ingredients
@@ -47,9 +47,9 @@ whisk: https://s.samsungfood.com/ljkt1
 tags:
 - banana bread
 - overripe bananas
-- sugar free syrup
-- honey
-- maple syrup
+# - sugar free syrup
+# - honey
+# - maple syrup
 - vanilla casein
 - protein powder
 - plain nonfat greek yogurt
@@ -66,11 +66,12 @@ Description: |
 Instructions:
 - Preheat your oven to 325F. Line a <a href='https://amzn.to/3YUjIkN'>9x5" bread pan</a> with parchment paper. <a href='https://link.amazon/B00fjxkKE'>Lightly grease it with oil</a>.
 
-- Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='#sweetener'>liquid sweetener</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
+# - Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='#sweetener'>liquid sweetener</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
+- Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
 
 - Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/dairy#casein'>casein protein powder</a>, <a href='/misc/grains#oats'>oat flour</a>, baking soda, baking powder, cinnamon, salt, and ginger.
 
-- Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined. You should have a thick batter.
+- Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined. You should have a very thick batter.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/bowl.jpg' alt='' class='instruction-image'>
 
 - Transfer the batter to your prepared pan.
@@ -92,24 +93,24 @@ Notes:
     <li>Omit the cinnamon and ginger.</li>
   </ul>
 
-- |
-  <div id='sweetener' class='table-of-contents-2'></div>
-  I'm using <i>1/2 cup (160 g)</i> of <a href='/recipes/sugar-free-syrup'>sugar free syrup</a>, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1/2 cup, 168 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1/2 cup, 160 g</i>) instead.<br><br>
-- |
-  COMPARE(
-    "hpbananabreadsfs",
-    "hpbananabreadhoney",
-    "hpbananabreadmaple";
+# - |
+#   <div id='sweetener' class='table-of-contents-2'></div>
+#   I'm using <i>1/2 cup (160 g)</i> of <a href='/recipes/sugar-free-syrup'>sugar free syrup</a>, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>1/2 cup, 168 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>1/2 cup, 160 g</i>) instead.<br><br>
+# - |
+#   COMPARE(
+#     "hpbananabreadsfs",
+#     "hpbananabreadhoney",
+#     "hpbananabreadmaple";
 
-    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
-    "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
-    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
+#     "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
+#     "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
+#     "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
 
-    "Calories",
-    "Protein",
-    "Fat",
-    "Net Carbs",
-    "Fiber",
-    "Added Sugar"
-  )
+#     "Calories",
+#     "Protein",
+#     "Fat",
+#     "Net Carbs",
+#     "Fiber",
+#     "Added Sugar"
+#   )
 ---
