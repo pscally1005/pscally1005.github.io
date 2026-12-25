@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  High Protein Banana Bread
-date:   2026-12-21 00:00:00 -0500
+date:   2026-12-25 00:00:00 -0500
 categories:
 - Recipes
 - Protein Powder
@@ -25,8 +25,8 @@ pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
 file: hpbananabread
-servingSize: 1 slice (75 g)
-section1: Wet Ingredients
+servingSize: 1 slice (50 g)
+section1: Wet Ingredients 
 start2: Oat flour
 section2: Dry Ingredients
 start3:
@@ -48,6 +48,7 @@ tags:
 - banana bread
 - overripe bananas
 - vanilla casein
+- vanilla whey
 - protein powder
 - plain nonfat greek yogurt
 - greek yogurt
@@ -56,12 +57,13 @@ tags:
 - eggs
 - lemon juice
 - whey protein powder
+- casein protein powder
 - oat fiber
-- monk fruit
+- pure granulated monk fruit
 Description: |
   <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, <a href='/misc/nuts'>nut-free</a>, delicious, healthy banana bread.<br><br>
   
-  With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a>, <a href='/misc/meat#eggs'>eggs</a>, <a href='/misc/dairy#whey'>whey</a>, and <a href='/misc/dairy#casein'>casein protein powder</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>banana</a>, and structure from the <a href='/misc/grains#oats'>oat flour</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
+  With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a>, <a href='/misc/meat#eggs'>eggs</a>, <a href='/misc/dairy#whey'>whey</a>, and <a href='/misc/dairy#casein'>casein</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>bananas</a>, and structure from the <a href='/misc/grains#oats'>oats</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
   
   Each slice has over 10 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a>, with very minimal <a href='/misc/fats'>fat</a>, making room to spread some <a href='/recipes/natural-peanut-butter'>peanut butter</a> on top if you like!
 Instructions:
@@ -69,7 +71,7 @@ Instructions:
 
 - Add your <a href='/misc/fruit#banana'>bananas</a> to a <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and mash with the back of a fork until smooth. Add in the rest of the wet ingredients (<a href='/misc/dairy#yogurt'>yogurt</a>, <a href='/misc/meat#eggs'>eggs</a>, <a href='/misc/fruit#lemon-juice'>lemon juice</a>, and <a href='https://amzn.to/43MkDqr'>vanilla</a>), and whisk until fully combined.
 
-- Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#whey'>whey</a>, <a href='/misc/dairy#casein'>casein</a>, <a href='https://link.amazon/B04N3ngTi'>oat fiber</a>, cinnamon, <a href='https://amzn.to/4ceFnvP'>pure granulated monk fruit</a>, baking soda, baking powder, and salt.
+- Add the dry ingredients to a separate <a href='https://amzn.to/4zyFnzN'>large bowl</a>, and whisk until fully combined - <a href='/misc/grains#oats'>oat flour</a>, <a href='/misc/dairy#whey'>whey</a>, <a href='/misc/dairy#casein'>casein</a>, <a href='https://link.amazon/B04N3ngTi'>oat fiber</a>, cinnamon, <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>, baking soda, baking powder, and salt.
 
 - Add the dry ingredients into the wet, and fold with a <a href='https://amzn.to/40F2aK0'>silicone spatula</a> until just fully combined. You should have a thick batter.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/bowl.jpg' alt='' class='instruction-image'>
@@ -82,15 +84,18 @@ Instructions:
 
 - Let it cool in the pan on the counter for about 15 minutes before transferring to a <a href='https://amzn.to/4qQNmn2'>wire rack</a>. Let it chill in the fridge for about 2 hours before slicing.
 - <img src='/assets/Food/Protein Powder/HP Banana Bread/cut.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Protein Powder/HP Banana Bread/container.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Protein Powder/HP Banana Bread/pb.jpg' alt='' class='instruction-image'>
 Notes:
+- You can substitute for <i>1 tbsp</i> (<i>15 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> for <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>.
+
 - |
   <div id='chocolate' class='table-of-contents-2'></div>
   To make <a href='#recipe'>this recipe</a> into a chocolate banana bread, do the following:
   <ul>
-    <li>Use <a href='https://amzn.to/3HXUMDC'>chocolate whey protein powder</a> and <a href='https://amzn.to/44hZio8'>chocolate casein protein powder</a> instead of <a href='https://amzn.to/4llkGj5'>vanilla whey</a> and <a href='https://amzn.to/44hu28y'>vanilla casein</a>.</li>
+    <li>Use <a href='https://amzn.to/3HXUMDC'>chocolate whey</a> and <a href='https://amzn.to/44hZio8'>chocolate casein</a> instead of <a href='https://amzn.to/4llkGj5'>vanilla whey</a> and <a href='https://amzn.to/44hu28y'>vanilla casein</a>.</li>
     <li>Reduce the <a href='/misc/grains#oats'>oat flour</a> from <i>1 cup</i> (<i>90 g</i>) to <i>3/4 cup</i> (<i>68 g</i>).</li>
     <li>Add <i>1/4 cup</i> (<i>20 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a> along with the dry ingredients.</li>
     <li>Omit the cinnamon.</li>
   </ul>
-
 ---
