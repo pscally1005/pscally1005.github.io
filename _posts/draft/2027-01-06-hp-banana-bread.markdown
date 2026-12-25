@@ -59,9 +59,9 @@ tags:
 - oat fiber
 - monk fruit
 Description: |
-  <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, delicious, healthy banana bread.<br><br>
+  <a href='/misc/high-protein'>High-protein</a>, <a href='/misc/hidden-sugar'>sugar-free</a>, <a href='/misc/celiac'>gluten-free</a>, <a href='/misc/nuts'>nut-free</a>, delicious, healthy banana bread.<br><br>
   
-  With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a>, <a href='/misc/meat#eggs'>eggs</a>, <a href='/misc/dairy#whey'>whey</a> and <a href='/misc/dairy#casein'>casein protein powder</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>banana</a>, and structure from the <a href='/misc/grains#oats'>oat flour</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
+  With <a href='/misc/protein'>protein</a> from the <a href='/misc/dairy#yogurt'>Greek yogurt</a>, <a href='/misc/meat#eggs'>eggs</a>, <a href='/misc/dairy#whey'>whey</a>, and <a href='/misc/dairy#casein'>casein protein powder</a>, flavor and <a href='/misc/five-tastes#sweet'>sweetness</a> from the <a href='/misc/fruit#banana'>banana</a>, and structure from the <a href='/misc/grains#oats'>oat flour</a>, this simple banana bread recipe will have you ditching all those <a href='https://www.spendwithpennies.com/banana-chocolate-chip-muffins/#wprm-recipe-container-174068'>traditional ones</a> with <a href='/misc/hidden-sugar'>sugar</a>, <a href='/misc/fake-healthy-foods#seed-oil'>vegetable oil</a>, and <a href='/misc/grains#white-wheat'>white flour</a>.<br><br>
   
   Each slice has over 10 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a>, with very minimal <a href='/misc/fats'>fat</a>, making room to spread some <a href='/recipes/natural-peanut-butter'>peanut butter</a> on top if you like!
 Instructions:
