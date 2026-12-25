@@ -25,9 +25,9 @@ pizza: no
 permalink: /recipes/high-protein-banana-bread
 image: /assets/Food/Protein Powder/HP Banana Bread/cover.jpg
 file: hpbananabread
-servingSize: 1 slice (73 g)
+servingSize: 1 slice (71 g)
 section1: Wet Ingredients
-start2: Casein protein powder, vanilla
+start2: Oat flour
 section2: Dry Ingredients
 start3:
 section3:
