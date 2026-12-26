@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  Gluten Free Hot Pretzels
-date:   2026-12-02 00:00:00 -0500
+date:   2026-12-26 00:00:00 -0500
 categories:
 - Recipes
 - Bread
@@ -26,11 +26,11 @@ permalink: /recipes/gluten-free-hot-pretzels
 image: /assets/Food/Bread/GF Hot Pretzels/cover.jpg
 file: gfpretzels
 servingSize: 1 pretzel (77 g)
-section1:
-start2:
-section2:
-start3:
-section3:
+section1: Step 1
+start2: Gluten free flour blend
+section2: Step 2
+start3: Flaky salt
+section3: Step 3
 start4:
 section4:
 start5:
@@ -66,31 +66,38 @@ Description: |
 
   For another gluten free pretzel recipe, check out my <a href='/recipes/gluten-free-pretzels'>Gluten Free Savory Pretzels</a>, which use <a href='/misc/nuts#almonds'>almond flour</a>, <a href='/misc/dairy#mozzarella'>mozzarella cheese</a>, and garlic powder for a cheesy and savory pretzel. Or for a standard hot pretzel, see my <a href='/recipes/pretzel'>Whole Wheat Hot Pretzels</a> recipe!
 Instructions:
-- |
-  Add water to a large glass, and microwave for about 60 seconds, until warm (~110F). Add your egg to a small bowl, and beat with a fork, until smooth.<br><br>
+- Add 1 1/4 cup water to a large glass, and microwave for about 60 seconds, until warm (~110F). Add your egg to a small bowl, and beat with a fork, until smooth.
 
+- |
   Combine the <a href='https://link.amazon/B02kdkQzE'>flour</a>, <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>, yeast, salt, <a href='https://link.amazon/B0ipykmPW'>xanthan gum</a>, and baking powder in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>.<br><br>
   
   Add the warm water, beaten <a href='/misc/meat#eggs'>egg</a>, and <a href='/misc/olive-oil'>oil</a>. Knead for about 2 minutes, until smooth and fully combined. Cover and let rise at room temperature until almost doubled in size, about 90 minutes.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/bowl.jpg' alt='' class='instruction-image'>
 
-- Preheat your oven to 425F. Line 2 <a href='https://amzn.to/45sRAsB'>cookie sheets</a> with parchment paper.
+- Preheat your oven to 425F. Line 3 <a href='https://amzn.to/45sRAsB'>cookie sheets</a> with parchment paper.
 
 - Add 4 quarts (16 cups, 3,840 g) of water to a large pot with 1/4 cup (72 g) baking soda and 2 tbsp (24 g) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>. Bring to a gentle boil over medium-high heat.
 
-- Meanwhile, evenly divide the dough into 12 portions, about <b>85 g</b> each. Roll into a long rope, about 20" long, and shape into a pretzel. Freeze the pans for about 30 minutes to harden them slightly, preventing them from falling apart when boiling.
+- Meanwhile, divide the dough into 12 equal portions, about <b>85 g</b> each. Roll into a long rope, about 20" long, and shape into a pretzel, placing each one on your lined cookie sheets. Freeze the pans for about 30 minutes to harden them slightly, preventing them from falling apart when boiling.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/shape.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Bread/GF Hot Pretzels/pre-boil1.jpg' alt='' class='instruction-image'>
+# - <img src='/assets/Food/Bread/GF Hot Pretzels/pre-boil2.jpg' alt='' class='instruction-image'>
 
-- One at a time, add a pretzel to the boiling water. Boil for just 5 seconds; any longer and they may fall apart. Remove with a <a href='https://amzn.to/49ZXQcQ'>spider</a>, and place onto your <a href='https://amzn.to/45sRAsB'>cookie sheet</a>. Sprinkle with coarse salt. Repeat for the remaining pretzels.
+- |
+  Working one at a time, and keeping the remaining pretzels in the freezer so they stay firm, add a pretzel to the boiling water. Boil for just 5 seconds; any longer and they may fall apart.<br><br>
+
+  Remove with a <a href='https://amzn.to/49ZXQcQ'>spider</a> or a slotted spoon, and place back onto your <a href='https://amzn.to/45sRAsB'>cookie sheet</a>. Sprinkle immediately with flaky salt while it is still wet, so the salt sticks. Repeat for the remaining pretzels.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/boil.jpg' alt='' class='instruction-image'>
-- <img src='/assets/Food/Bread/GF Hot Pretzels/raw.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Bread/GF Hot Pretzels/salted.jpg' alt='' class='instruction-image'>
 
-- Bake at 425F for about 18 minutes, or until golden brown, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is <a href='https://amzn.to/4kmobG2'>205F</a>.
-- <img src='/assets/Food/Bread/GF Hot Pretzels/bake.jpg' alt='' class='instruction-image'>
+- Bake at 425F for about 18-20 minutes, rotating and swapping the pans halfway through for even browning, or until golden brown, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is <a href='https://amzn.to/4kmobG2'>205F</a>.
+- <img src='/assets/Food/Bread/GF Hot Pretzels/baked.jpg' alt='' class='instruction-image'>
 
 - Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a> to cool for 10 minutes before serving.
 Notes:
-- For a cinnamon sugar pretzel instead of a standard salted pretzel, mix together 2 tbsp (24 g) <a href='https://amzn.to/4ceFnvP'>granulated sweetner</a> with 1 tsp (3 g) cinnamon. Omit sprinkling the raw pretzels with salt. Lightly spray the baked pretzels with water, and coat them in the cinnamon sugar.
+- For a cinnamon sugar pretzel instead of a standard salted pretzel, mix together 2 tbsp (24 g) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a> with 1 tsp (3 g) cinnamon. Omit sprinkling the raw pretzels with salt. Lightly spray the baked pretzels with water, and coat them in the cinnamon sugar.
+
+- These are best eaten the same day. To reheat, air fry at 400F for about 3 minutes, or bake in a 400F oven for about 5 minutes, until warm and crisp again.
 
 - Either <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a> or <a href='https://amzn.to/4mzsH5p'>allulose</a> will work as your sweetener in the pretzels, boiling water, and cinnamon sugar. You can also use <a href='/misc/hidden-sugar'>white or brown sugar</a> if you prefer and don't mind the extra <a href='/misc/hidden-sugar'>sugar</a> and <a href='/misc/calories'>calories</a>.
 
@@ -109,5 +116,4 @@ Notes:
 #     "Fiber",
 #     "Sugar Alcohol"
 #   )
-- <img src='/assets/Food/Bread/GF Hot Pretzels/cinnamon.jpg' alt='' class='instruction-image'>
 ---
