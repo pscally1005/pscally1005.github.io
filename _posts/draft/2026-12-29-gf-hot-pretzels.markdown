@@ -66,14 +66,13 @@ Description: |
 
   For another gluten free pretzel recipe, check out my <a href='/recipes/gluten-free-pretzels'>Gluten Free Savory Pretzels</a>, which use <a href='/misc/nuts#almonds'>almond flour</a>, <a href='/misc/dairy#mozzarella'>mozzarella cheese</a>, and garlic powder for a cheesy and savory pretzel. Or for a standard hot pretzel, see my <a href='/recipes/pretzel'>Whole Wheat Hot Pretzels</a> recipe!
 Instructions:
-- Combine the <a href='https://link.amazon/B02kdkQzE'>flour</a>, <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>, yeast, salt, <a href='https://link.amazon/B0ipykmPW'>xanthan gum</a>, and baking powder in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>. Add the water, <a href='/misc/meat#eggs'>egg</a>, and <a href='/misc/olive-oil'>oil</a>, and mix until a dough forms.
+- |
+  Add water to a large glass, and microwave for about 60 seconds, until warm (~110F). Add your egg to a small bowl, and beat with a fork, until smooth.<br><br>
+
+  Combine the <a href='https://link.amazon/B02kdkQzE'>flour</a>, <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>, yeast, salt, <a href='https://link.amazon/B0ipykmPW'>xanthan gum</a>, and baking powder in a <a href='https://amzn.to/4zyFnzN'>large bowl</a>.<br><br>
+  
+  Add the warm water, beaten <a href='/misc/meat#eggs'>egg</a>, and <a href='/misc/olive-oil'>oil</a>. Knead for about 2 minutes, until smooth and fully combined. Cover and let rise at room temperature until doubled in size, about 1 hour.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/bowl.jpg' alt='' class='instruction-image'>
-
-- Knead the dough until smooth, about 10 minutes. Transfer it to a <a href='https://link.amazon/B00fjxkKE'>lightly greased</a> bowl.
-- <img src='/assets/Food/Bread/GF Hot Pretzels/knead.jpg' alt='' class='instruction-image'>
-
-- Cover and let rise at room temperature until almost doubled, about 60 minutes.
-- <img src='/assets/Food/Bread/GF Hot Pretzels/rest.jpg' alt='' class='instruction-image'>
 
 - Preheat your oven to 425F. Line 2 <a href='https://amzn.to/45sRAsB'>cookie sheets</a> with parchment paper.
 
@@ -95,20 +94,20 @@ Notes:
 
 - Either <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a> or <a href='https://amzn.to/4mzsH5p'>allulose</a> will work as your sweetener in the pretzels, boiling water, and cinnamon sugar. You can also use <a href='/misc/hidden-sugar'>white or brown sugar</a> if you prefer and don't mind the extra <a href='/misc/hidden-sugar'>sugar</a> and <a href='/misc/calories'>calories</a>.
 
-- |
-  COMPARE(
-    "gfpretzels",
-    "gfpretzelssweet";
+# - |
+#   COMPARE(
+#     "gfpretzels",
+#     "gfpretzelssweet";
 
-    "<a href='#recipe'>Salted</a>",
-    "<a href='#notes'>Cinnamon<br>Sugar</a>";
+#     "<a href='#recipe'>Salted</a>",
+#     "<a href='#notes'>Cinnamon<br>Sugar</a>";
 
-    "Calories",
-    "Protein",
-    "Fat",
-    "Net Carbs",
-    "Fiber",
-    "Sugar Alcohol"
-  )
+#     "Calories",
+#     "Protein",
+#     "Fat",
+#     "Net Carbs",
+#     "Fiber",
+#     "Sugar Alcohol"
+#   )
 - <img src='/assets/Food/Bread/GF Hot Pretzels/cinnamon.jpg' alt='' class='instruction-image'>
 ---
