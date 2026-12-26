@@ -43,7 +43,7 @@ Source2:
 Source3:
 Source4:
 Source5:
-whisk: https://s.samsungfood.com/NO0Go
+whisk: https://s.samsungfood.com/YcICA
 tags:
 - gluten free savory pretzels
 - gluten free pretzels
