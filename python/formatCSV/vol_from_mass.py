@@ -541,9 +541,11 @@ def vol_from_mass(food, mass, vol):
 
     # Frosting
     elif food == "Protein Frosting, Vanilla" or food == "Protein Frosting, Chocolate":
-        if mass == "29" or mass == "30" or mass == "31":
+        if mass == "15" or mass == "17":
+            v = "1 tbsp"
+        elif mass == "29" or mass == "30" or mass == "31" or mass == "35":
             v = "2 tbsp"
-        elif mass == "351" or mass == "371":
+        elif mass == "351" or mass == "416":
             v = "1 batch"
 
     # Shredded chicken

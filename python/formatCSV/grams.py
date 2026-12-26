@@ -510,15 +510,19 @@ def grams(food, mass, vol):
 
     # Frosting
     elif food == "Protein Frosting, Vanilla":
-        if vol == "1 tbsp":
-            m = "29"
-        elif vol == "12 tbsp":
+        if vol == "1 tbsp": 
+            m = "15"
+        elif vol == "2 tbsp":
+            m = "30"
+        elif vol == "24 tbsp" or "1 batch":
             m = "351"
     elif food == "Protein Frosting, Chocolate":
         if vol == "1 tbsp":
-            m = "31"
-        elif vol == "12 tbsp":
-            m = "371"
+            m = "17"
+        elif vol == "2 tbsp":
+            m = "35"
+        elif vol == "24 tbsp" or "1 batch":
+            m = "416"
 
     # Shredded chicken
     elif food == "Simple Shredded Chicken":
