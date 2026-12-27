@@ -30,7 +30,7 @@ section1: Step 1
 start2: Gluten free flour blend
 section2: Step 2
 start3: Flaky salt
-section3: Step 3
+section3: Step 6
 start4:
 section4:
 start5:
