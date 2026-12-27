@@ -93,13 +93,15 @@ Instructions:
 - Bake at 425F for about 18-20 minutes, rotating and swapping the pans halfway through for even browning, or until golden brown, and the <a href='https://amzn.to/4kmobG2'>internal temperature</a> is <a href='https://amzn.to/4kmobG2'>205F</a>.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/baked.jpg' alt='' class='instruction-image'>
 
-- Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a> to cool for 10 minutes before serving.
+- Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a> to cool for 10 minutes before serving. Store leftovers in an airtight container in the fridge for up to 1 week, or freeze for longer storage.
 Notes:
 - For a cinnamon sugar pretzel instead of a standard salted pretzel, mix together <i>2 tbsp</i> (<i>24 g</i>) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a> with <i>1 tsp</i> (<i>3 g</i>) cinnamon. Omit sprinkling the raw pretzels with salt. Lightly spray the baked pretzels with water, and coat them in the cinnamon sugar.
 
-- These are best eaten the same day. To reheat, air fry at 400F for about 3 minutes, or bake in a 400F oven for about 5 minutes, until warm and crisp again.
+- |
+  To reheat from the fridge, air fry at 400F for about 3 minutes, or bake in a 400F oven for about 5 minutes, until warm and crisp again.<br><br>
+  From frozen, air fry at 400F for about 5 minutes, or bake in a 400F oven for about 10 minutes.
 
-- Either <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a> or <a href='https://amzn.to/4mzsH5p'>allulose</a> will work as your sweetener in the pretzels, boiling water, and cinnamon sugar. You can also use <a href='/misc/hidden-sugar'>white or brown sugar</a> if you prefer and don't mind the extra <a href='/misc/hidden-sugar'>sugar</a> and <a href='/misc/calories'>calories</a>.
+- Either <a href='https://amzn.to/4ceFnvP'>granulated monk fruit</a> or <a href='https://amzn.to/4mzsH5p'>allulose</a> will work as your sweetener in the pretzels, boiling water, and cinnamon sugar.
 
 # - |
 #   COMPARE(
