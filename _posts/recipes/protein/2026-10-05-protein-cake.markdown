@@ -90,7 +90,7 @@ Instructions:
 - Store leftover slices in the fridge or freezer.
 - <img src='/assets/Food/Protein Powder/Protein Cake/cover2.jpg' alt='' class='instruction-image'>
 Notes:
-- To make this cake <a href='/misc/nuts'>nut</a> free, replace the <a href='/misc/dairy#almond-milk'>almond milk</a> with <a href='/misc/dairy#skim-milk'>skim milk</a> (1/2 cup, 120 g), and replace the <a href='/misc/nuts#almonds'>almond flour</a> with <a href='/misc/grains#oats'>oat flour</a> (1 cup, 90 g).
+- To make this cake <a href='/misc/nuts'>nut</a> free, replace the <a href='/misc/dairy#almond-milk'>almond milk</a> with <a href='/misc/dairy#skim-milk'>skim milk</a> (<i>1/2 cup, 120 g</i>), and replace the <a href='/misc/nuts#almonds'>almond flour</a> with <a href='/misc/grains#oats'>oat flour</a> (<i>1 cup, 90 g</i>).
 
-- <a href='https://amzn.to/4ceFnvP'>Granulated monk fruit</a> (1/2 cup, 100 g) can be used in place of <a href='https://amzn.to/4mzsH5p'>allulose</a>.
+- <a href='https://amzn.to/4ceFnvP'>Granulated monk fruit</a> (<i>1/2 cup, 100 g</i>) can be used in place of <a href='https://amzn.to/4mzsH5p'>allulose</a>.
 ---
