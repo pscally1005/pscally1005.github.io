@@ -3,10 +3,8 @@
       <span>
 
         {% if page.categories[0] != "Misc." or page.categories[1] == "Unhealthy Recipes" %}
-          {% unless page.title == "Food/Nutrition Meme Dump" or page.title == "Meme Dump Round 2" %}
             <a rel="" target="" href="#recipe" class='button'>Recipe</a>
             <a rel="" target="" href="#nutrition-facts" class='button'>Nutrition</a>
-          {% endunless %}
         {% endif %}
 
         <a rel="" target="" href="#disqus_thread" class='button'>Comment</a>

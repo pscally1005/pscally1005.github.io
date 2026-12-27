@@ -95,15 +95,6 @@ layout: none
       {%- assign high_protein = "false" -%}
     {% endif %}
 
-    {% if post.title == "Food/Nutrition Meme Dump" or post.title == "Meme Dump Round 2" %}
-      {%- assign gluten_free = "false" -%}
-      {%- assign vegetarian = "false" -%}
-      {%- assign dairy_free = "false" -%}
-      {%- assign vegan = "false" -%}
-      {%- assign nut_free = "false" -%}
-      {%- assign sugar_free = "false" -%}
-      {%- assign high_protein = "false" -%}
-    {% endif %}
 
     {
       "title"    : "{{ post.title | escape }}",
