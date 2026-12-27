@@ -76,7 +76,7 @@ Instructions:
 
 - Preheat your oven to 425F. Line 3 <a href='https://amzn.to/45sRAsB'>cookie sheets</a> with parchment paper.
 
-- Add 4 quarts (16 cups, 3,840 g) of water to a large pot with 1/4 cup (72 g) baking soda and 2 tbsp (24 g) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>. Bring to a gentle boil over medium-high heat.
+- Add <i>4 quarts</i> (<i>16 cups, 3,840 g</i>) of water to a large pot with <i>1/4 cup</i> (<i>72 g</i>) baking soda and <i>2 tbsp</i> (<i>24 g</i>) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a>. Bring to a gentle boil over medium-high heat.
 
 - Meanwhile, divide the dough into 12 equal portions, about <b>85 g</b> each. Roll into a long rope, about 20" long, and shape into a pretzel, placing each one on your lined cookie sheets. Freeze the pans for about 30 minutes to harden them slightly, preventing them from falling apart when boiling.
 - <img src='/assets/Food/Bread/GF Hot Pretzels/shape.jpg' alt='' class='instruction-image'>
@@ -95,7 +95,7 @@ Instructions:
 
 - Transfer to a <a href='https://amzn.to/4qQNmn2'>wire rack</a> to cool for 10 minutes before serving.
 Notes:
-- For a cinnamon sugar pretzel instead of a standard salted pretzel, mix together 2 tbsp (24 g) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a> with 1 tsp (3 g) cinnamon. Omit sprinkling the raw pretzels with salt. Lightly spray the baked pretzels with water, and coat them in the cinnamon sugar.
+- For a cinnamon sugar pretzel instead of a standard salted pretzel, mix together <i>2 tbsp</i> (<i>24 g</i>) <a href='https://amzn.to/4ceFnvP'>granulated sweetener</a> with <i>1 tsp</i> (<i>3 g</i>) cinnamon. Omit sprinkling the raw pretzels with salt. Lightly spray the baked pretzels with water, and coat them in the cinnamon sugar.
 
 - These are best eaten the same day. To reheat, air fry at 400F for about 3 minutes, or bake in a 400F oven for about 5 minutes, until warm and crisp again.
 
