@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  Gluten Free Hot Pretzels
-date:   2026-12-26 00:00:00 -0500
+date:   2026-12-29 00:00:00 -0500
 categories:
 - Recipes
 - Bread
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
