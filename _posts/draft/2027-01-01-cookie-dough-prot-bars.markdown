@@ -92,7 +92,9 @@ Instructions:
 Notes:
 - |
   <div id='proteins' class='table-of-contents-2'></div>
-  I'm using <a href='https://amzn.to/4llkGj5'>vanilla</a> <a href='/misc/dairy#whey'>whey</a> here, but <a href='https://amzn.to/3HXUMDC'>chocolate</a> or <a href='https://amzn.to/4kBoGeY'>unflavored</a> will also work. You may need some additional sweetener (<a href='/recipes/sugar-free-syrup'>sugar free syrup</a>) and flavor (<a href='https://amzn.to/43MkDqr'>vanilla extract</a>) if you use <a href='https://amzn.to/4kBoGeY'>unflavored</a> though.
+  To turn <a href='#recipe'>this recipe</a> into a double chocolate cookie dough, replace the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> with <a href='https://amzn.to/3HXUMDC'>chocolate</a>, and add <i>1/4 cup</i> (<i>20 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a>.
+
+- You can also use <a href='/misc/dairy#whey'>unflavored whey protein powder</a>. You'll want to add additional sweetener, such as <i>2 tsp</i> (<i>5.6 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>2 tsp</i> (<i>10 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>.
 
 - |
   <div id='sweeteners' class='table-of-contents-2'></div>
