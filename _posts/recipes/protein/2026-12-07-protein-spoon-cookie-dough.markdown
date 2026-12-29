@@ -79,6 +79,10 @@ Notes:
 
 - Any kind of <a href='/misc/dairy#almond-milk'>milk</a> will work here, such as <a href='/misc/dairy#almond-milk'>almond milk</a>, <a href='/misc/dairy#skim-milk'>skim milk</a>, <a href='/misc/dairy#whole-milk'>whole milk</a>, etc.
 
+- To turn <a href='#recipe'>this recipe</a> into a double chocolate cookie dough, replace the <a href='https://amzn.to/4llkGj5'>vanilla whey</a> with <a href='https://amzn.to/3HXUMDC'>chocolate</a>, add <i>1 tbsp</i> (<i>5 g</i>) <a href='/misc/chocolate-benefits'>cocoa powder</a>, and increase the <a href='/misc/dairy#almond-milk'>milk</a> to <i>1/4 cup</i> (<i>60 g</i>).
+
+- You can also use <a href='/misc/dairy#whey'>unflavored whey protein powder</a>. You'll want to add some sweetener, such as <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>.
+
 - Alternatively, you can use <a href='https://amzn.to/4kGEfC5'>sugar free chocolate chips</a> or regular chocolate chips (1 tbsp, 15 g) instead of <a href='https://link.amazon/B0dAdVfzm'>cacao nibs</a>.
 - |
   COMPARE(
