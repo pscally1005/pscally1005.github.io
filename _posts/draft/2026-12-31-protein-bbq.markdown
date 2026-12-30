@@ -59,6 +59,8 @@ Instructions:
 - Combine all the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until smooth. Cover with a lid, and store in the fridge.
 - <img src='/assets/Food/Savory Sauces/Protein BBQ/bowl.jpg' alt='' class='instruction-image'>
 Notes:
+- You can also use <a href='https://amzn.to/4kBoGeY'>unflavored whey protein powder</a>. You'll want to add some sweetener, such as <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>.
+
 - Below is a nutritional comparison of <a href='#recipe'>this recipe</a> against <a href='https://link.amazon/B0j3xmm7s'>Sweet Baby Ray's original</a> and <a href='https://link.amazon/B00Lc8ay9'>sugar-free</a> BBQ sauces, per <b>2 tbsp</b>.
 - |
   COMPARE(
