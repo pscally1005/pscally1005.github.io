@@ -892,6 +892,10 @@ def ingredients(food):
         f = "Chicken thighs, bone in, skin on"
     elif food == "Chicken, raw, meat only, boneless, skinless, breast, broiler or fryers":
         f = "Boneless skinless chicken breast"
+    elif food == "Chicken, roasted, cooked, meat only, breast, broilers or fryers":
+        f = "Chicken breast, cooked"
+    elif food == "Turkey, roasted, cooked, meat only, breast, whole":
+        f = "Turkey breast, cooked"
     elif food == "Chicken, raw, meat only, thigh, dark meat, broilers or fryers" or food == "Boneless skinless chicken thigh filets by PERDUE":
         f = "Boneless skinless chicken thighs"
     elif food == "whole-chicken-raw":

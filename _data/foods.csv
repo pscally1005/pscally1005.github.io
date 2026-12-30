@@ -563,6 +563,8 @@ Pea butter,pea-butter-100g,0.43,32.00,0.01344,6.9,26,TRUE,TRUE,TRUE,TRUE,TRUE,TR
 Chicken,chicken-cooked,3.56,454.00,0.00784,8.5,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
 Whole chicken,whole-chicken-raw,0.99,454.00,0.00218,7.3,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
 Boneless skinless chicken breast,chicken-breast,2.67,454.00,0.00588,8.5,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
+"Chicken breast, cooked",chickenbreastcooked,2.99,340.50,0.00878,8.5,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
+"Turkey breast, cooked",turkeybreastcooked,14.99,760.00,0.01972,8.5,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
 Boneless skinless chicken thighs,chicken-thighs,3.48,454.00,0.00767,7.3,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
 Chicken thighs (either boneless skinless or bone-in skin-on),chicken-thighs,5.24,828.00,0.00633,7.3,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,
 "Chicken thighs, bone in, skin on",thighs-with-skin,1.49,454.00,0.00328,7.3,0,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,0.0,0.0,0.0,0.0,0,0,

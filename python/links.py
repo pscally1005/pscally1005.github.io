@@ -6007,7 +6007,10 @@ LINKS = {
         "turkey",
         "93% lean meat",
         "93% meat",
-        "93% lean turkey"
+        "93% lean turkey",
+        "turkey breast",
+        "cooked turkey",
+        "boneless turkey breast"
     ],
     "/misc/meat#ham": [
         "ham steak",
