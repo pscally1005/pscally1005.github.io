@@ -52,6 +52,7 @@ Protein:
   href: /misc/protein
 Protein Density:
   href: /misc/high-protein
+  label: Protein Density<br>(g/100 kcal)
 Alcohol:
   href: /misc/alcohol
 Gluten:

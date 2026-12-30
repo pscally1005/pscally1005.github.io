@@ -70,7 +70,7 @@ sections:
     indent: true
     decimals: 2
   - key: Protein Density
-    display: Protein Density<br>(g/100 kcal)
+    display: Protein Density
     decimals: 2
   - key: Histidine
     indent: true
