@@ -19,7 +19,7 @@ brownie: no
 cookie: no
 copycat: no
 vic: yes
-protein_bar: no
+protein_bar: yes
 beans: no
 pizza: no
 permalink: /recipes/high-protein-fudge
@@ -60,39 +60,39 @@ tags:
 - sugar free
 - gluten-free
 - gluten free
-Description: So the other day I took my No-Bake Cookie Dough Protein Bars, and made made both vanilla and chocolate batches. I layered one on top of the other, and threw it in the freezer. Thus, this High Protein Fudge was born! Each piece has over 8 g of protein in under 60 calories, with no added sugar, minimal fat, and just a few ingredients!
+Description: The other day, I made both vanilla and chocolate batches of my <a href='/recipes/cookie-dough-protein-bars'>No-Bake Cookie Dough Protein Bars</a>. I decided to layer one on top of the other and throw it in the freezer. Thus, this high-protein fudge was born! Each piece contains over 8 g of <a href='/misc/protein'>protein</a> in fewer than 60 <a href='/misc/calories'>calories</a>, with no <a href='/misc/hidden-sugar'>added sugar</a>, minimal <a href='/misc/fats'>fat</a>, and just a few ingredients!
 Instructions:
-- Combine together the chocolate layer ingredients in a small bowl with a silicone spatula - powdered peanut butter, chocolate whey, cocoa powder, salt, vanilla extract, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
+- Combine the chocolate layer ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> using a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>:<b></b> <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='https://amzn.to/3HXUMDC'>chocolate whey</a>, <a href='/misc/chocolate-benefits'>cocoa powder</a>, salt, <a href='https://amzn.to/43MkDqr'>vanilla extract</a>, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
 
-- Combine together the peanut butter layer ingredients in a small bowl with a silicone spatula - powdered peanut butter, vanilla whey, salt, vanilla extract, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
+- Combine the peanut butter layer ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> using a <a href='https://amzn.to/40F2aK0'>silicone spatula</a>:<b></b> <a href='https://link.amazon/B00O6lMNe'>powdered peanut butter</a>, <a href='https://amzn.to/4llkGj5'>vanilla whey</a>, salt, <a href='https://amzn.to/43MkDqr'>vanilla extract</a>, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
 
-- Line a <a href='https://amzn.to/3Ffts2R'>small glass meal prep container</a> (mine are <a href='https://amzn.to/3Ffts2R'>6.2" x 4.5"</a>). Add the chocolate layer to the base, and the peanut butter layer on top.
+- Line a <a href='https://amzn.to/3Ffts2R'>small glass meal prep container</a> (mine measures <a href='https://amzn.to/3Ffts2R'>6.2" x 4.5"</a>). Spread the chocolate layer evenly across the bottom, then add the peanut butter layer on top.
 
-- Cover and freeze for 4 hours to harden before slicing. Store in the freezer, and eat directly from the freezer. You may need to let it sit on the counter for about 5 minutes before eating if it's too hard for you directly out of the freezer.
+- Cover and freeze for about 4 hours, or until just firm enough to slice. Store in an airtight container in the freezer, and eat directly from the freezer. If the fudge is too hard, let it sit at room temperature for approximately 5 minutes before eating.
 Notes:
 - |
-  The chocolate and peanut butter layers are nearly identical. The former uses chocolate whey, and the latter uses chocolate whey. Cocoa powder is also added into the chocolate layer.<br><br>
+  The chocolate and peanut butter layers are nearly identical. The former uses <a href='https://amzn.to/3HXUMDC'>chocolate whey</a>, while the latter uses <a href='https://amzn.to/4llkGj5'>vanilla whey</a>. <a href='/misc/chocolate-benefits'>Cocoa powder</a> is also added to the chocolate layer.<br><br>
 
-  Because of the additional cocoa in the chocolate layer, the 2 layers will have very different textures. The chocolate layer will be more of a sticky dough, while the peanut butter layer will be more of a batter.
+  Because of the additional <a href='/misc/chocolate-benefits'>cocoa powder</a>, the two layers have noticeably different consistencies. The chocolate layer will be more of a sticky dough, while the peanut butter layer will be more like a batter.
 
-- You can also use <a href='/misc/dairy#whey'>unflavored whey protein powder</a> in place of the chocolate whey or vanilla whey. You'll want to add additional sweetener, such as <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> per layer.
+- You can also use <a href='https://amzn.to/4kBoGeY'>unflavored whey protein powder</a> in place of the <a href='https://amzn.to/3HXUMDC'>chocolate</a> or <a href='https://amzn.to/4llkGj5'>vanilla</a> whey. Since <a href='https://amzn.to/4kBoGeY'>unflavored whey</a> contains no added sweetener, you'll want to add approximately <i>1 tsp (2.8 g)</i> of <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp (5 g)</i> of <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> per layer, in addition to the <a href='#sweetener'>liquid sweetener</a> already called for.
 
 - |
   <div id='milk' class='table-of-contents-2'></div>
-  I'm using <i>1 tbsp (15 g)</i> almond milk</a> in each the chocolate and peanut butter layers, but you can also use skim milk, whole milk, oat milk, or any other milk of choice instead.
+  I'm using <i>1 tbsp (15 g)</i> <a href='/misc/dairy#almond-milk'>almond milk</a> in both the chocolate and peanut butter layers, but you can also use <a href='/misc/dairy#skim-milk'>skim milk</a>, <a href='/misc/dairy#whole-milk'>whole milk</a>, <a href='/misc/grains#oats'>oat milk</a>, or any other milk of your choice.
 
 - |
   <div id='sweetener' class='table-of-contents-2'></div>
-  I'm using <i>2 tbsp (40 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each the chocolate and peanut butter layers, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>2 tbsp, 42 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>2 tbsp, 40 g</i>) instead.<br><br>
+  I'm using <i>2 tbsp (40 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each layer, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>2 tbsp, 42 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>2 tbsp, 40 g</i>) instead.<br><br>
 
-  The honey and maple syrup (because of the higher sugar and lower water content) may have a better texture, as sugar lowers the freezing point. However, I prefer sugar free syrup, because it gives a slight caramel taste to this fudge.<br><br>
+  <a href='/misc/natural-sweeteners#honey'>Honey</a> and <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> may produce a softer texture because their sugar content lowers the freezing point of the fudge, making it easier to eat directly from the freezer. However, I prefer <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> because it gives the fudge a slight caramel flavor.<br><br>
 
-  Note that because of the added sugar in the honey variant, it is no longer high-protein. But since maple syrup is slightly lower in calories than honey, the maple syrup version still qualifies as high-protein, as it still (barely) has at least 10.0 g of protein per 100 calories.
+  Note that the <a href='/misc/natural-sweeteners#honey'>honey</a> variation no longer qualifies as <a href='/misc/high-protein'>high-protein</a> because its <a href='/misc/high-protein'>protein density</a> falls below <b>10.0 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a></b>. The <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> variation still qualifies, although it only barely meets the 10.0 g threshold.
 - |
   COMPARE(
     "hpfudgesfs",
     "hpfudgehoney",
-    "hpdugemaple";
+    "hpfudgemaple";
 
     "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
     "<a href='/misc/natural-sweeteners#honey'>Honey</a>",

@@ -100,6 +100,10 @@ LINKS = {
         "no bake chocolate chip cookie dough high-protein bars",
         "no-bake chocolate chip cookie dough high-protein bar",
         "no-bake chocolate chip cookie dough high-protein bars",
+        "no bake cookie dough protein bars",
+        "no bake cookie dough protein bar",
+        "no-bake cookie dough protein bars",
+        "no-bake cookie dough protein bar"
     ],
     "/recipes/protein-bbq-sauce": [
         "protein bbq sauce",
@@ -5368,7 +5372,9 @@ LINKS = {
         "swiss"
     ],
     "/misc/dairy#whey": [
-        "protein powder (unflavored whey)",
+        # "protein powder (unflavored whey)",
+        # "unflavored whey",
+        # "unflavored whey protein powder",
         "protein powder (whey)",
         # "protein powder (vanilla whey)",
         # "protein powder (chocolate whey)",
@@ -5380,8 +5386,7 @@ LINKS = {
         "whey protein",
         "whey",
         "protein powders",
-        "protein powder",
-        "unflavored whey"
+        "protein powder"
     ],
 
     #  FISH
@@ -7014,7 +7019,6 @@ LINKS = {
         "high-protein foods",
         "high protein",
         "high-protein",
-        "protein ratio",
         "high in protein",
         "high protein to calorie ratio",
         "high protein to calorie",
@@ -7025,7 +7029,9 @@ LINKS = {
         "protein density",
         "protein to calorie ratios",
         "protein-to-calorie ratios",
-        "protein-to-calorie ratio"
+        "protein-to-calorie ratio",
+        "protein density",
+        "protein densities"
     ],
     "/misc/protein-source": [
         # "protein sources",
@@ -7501,6 +7507,10 @@ LINKS = {
         "chocolate whey protein powder",
         "chocolate protein powder",
         "chocolate whey"
+    ],
+    "https://amzn.to/4kBoGeY": [
+        "unflavored whey",
+        "unflavored whey protein powder"
     ],
     "https://amzn.to/44hu28y": [
         "protein powder (vanilla casein)",
@@ -9820,7 +9830,11 @@ EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate chip granola",
     "sugar lowers",
-    "peanut butter layers",
+    "milk of choice",
+    "chocolate and peanut butter layers",
+    "higher sugar and lower water",
+    "chocolate layer",
+    "peanut butter layer",
     "into a chocolate banana bread",
     "ginger, coriander",
     "vegetable glycerine",
