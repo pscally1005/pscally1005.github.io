@@ -1,0 +1,109 @@
+---
+layout: post
+title:  High-Protein Peanut Butter Chocolate Fudge
+date:   2026-12-30 00:00:00 -0500
+categories:
+- Recipes
+- Protein Powder
+- Draft
+showPercentage: no
+hummus: no
+oatmeal: no
+yogurt: no
+nut_butter: no
+pesto: no
+soup_stew: no
+salad: no
+dressing: no
+brownie: no
+cookie: no
+copycat: no
+vic: yes
+protein_bar: no
+beans: no
+pizza: no
+permalink: /recipes/high-protein-fudge
+image: /assets/Food/Protein Powder/Fudge/cover.jpg
+file: hpfudgesfs
+servingSize: 1 piece (28 g)
+section1: Chocolate Layer
+start2: Powdered Peanut Butter
+section2: Peanut Butter Layer
+start3:
+section3:
+start4:
+section4:
+start5:
+section5:
+Prep: 10
+Rest: 240
+Cook:
+Source1: https://www.poormanprotein.com/recipes/cookie-dough-protein-bars
+Source2:
+Source3:
+Source4:
+Source5:
+whisk: https://s.samsungfood.com/woEXt
+tags:
+- fudge
+- peanut butter
+- powdered peanut butter
+- chocolate whey
+- vanilla whey
+- protein powder
+- vic
+- mom
+- freezer
+- high-protein
+- high protein
+- sugar-free
+- sugar free
+- gluten-free
+- gluten free
+Description: So the other day I took my No-Bake Cookie Dough Protein Bars, and made made both vanilla and chocolate batches. I layered one on top of the other, and threw it in the freezer. Thus, this High Protein Fudge was born! Each piece has over 8 g of protein in under 60 calories, with no added sugar, minimal fat, and just a few ingredients!
+Instructions:
+- Combine together the chocolate layer ingredients in a small bowl with a silicone spatula - powdered peanut butter, chocolate whey, cocoa powder, salt, vanilla extract, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
+
+- Combine together the peanut butter layer ingredients in a small bowl with a silicone spatula - powdered peanut butter, vanilla whey, salt, vanilla extract, <a href='#milk'>milk</a>, and <a href='#sweetener'>liquid sweetener</a>.
+
+- Line a <a href='https://amzn.to/3Ffts2R'>small glass meal prep container</a> (mine are <a href='https://amzn.to/3Ffts2R'>6.2" x 4.5"</a>). Add the chocolate layer to the base, and the peanut butter layer on top.
+
+- Cover and freeze for 4 hours to harden before slicing. Store in the freezer, and eat directly from the freezer. You may need to let it sit on the counter for about 5 minutes before eating if it's too hard for you directly out of the freezer.
+Notes:
+- |
+  The chocolate and peanut butter layers are nearly identical. The former uses chocolate whey, and the latter uses chocolate whey. Cocoa powder is also added into the chocolate layer.<br><br>
+
+  Because of the additional cocoa in the chocolate layer, the 2 layers will have very different textures. The chocolate layer will be more of a sticky dough, while the peanut butter layer will be more of a batter.
+
+- You can also use <a href='/misc/dairy#whey'>unflavored whey protein powder</a> in place of the chocolate whey or vanilla whey. You'll want to add additional sweetener, such as <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a> per layer.
+
+- |
+  <div id='milk' class='table-of-contents-2'></div>
+  I'm using <i>1 tbsp (15 g)</i> almond milk</a> in each the chocolate and peanut butter layers, but you can also use skim milk, whole milk, oat milk, or any other milk of choice instead.
+
+- |
+  <div id='sweetener' class='table-of-contents-2'></div>
+  I'm using <i>2 tbsp (40 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each the chocolate and peanut butter layers, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>2 tbsp, 42 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>2 tbsp, 40 g</i>) instead.<br><br>
+
+  The honey and maple syrup (because of the higher sugar and lower water content) may have a better texture, as sugar lowers the freezing point. However, I prefer sugar free syrup, because it gives a slight caramel taste to this fudge.<br><br>
+
+  Note that because of the added sugar in the honey variant, it is no longer high-protein. But since maple syrup is slightly lower in calories than honey, the maple syrup version still qualifies as high-protein, as it still (barely) has at least 10.0 g of protein per 100 calories.
+- |
+  COMPARE(
+    "hpfudgesfs",
+    "hpfudgehoney",
+    "hpdugemaple";
+
+    "<a href='/recipes/sugar-free-syrup'>Sugar<br>Free<br>Syrup</a>",
+    "<a href='/misc/natural-sweeteners#honey'>Honey</a>",
+    "<a href='/misc/natural-sweeteners#maple-syrup'>Maple<br>Syrup</a>";
+
+    "Calories",
+    "Protein",
+    "Fat",
+    "Net Carbs",
+    "Fiber",
+    "Added Sugar",
+    "Protein Density"
+  )
+---

@@ -72,6 +72,9 @@ sections:
   - key: Protein Ratio
     display: Protein Ratio<br>(Protein/Calories)
     decimals: 3
+  - key: Protein Density
+    display: Protein Density<br>(g/100 kcal)
+    decimals: 3
   - key: Histidine
     indent: true
     decimals: 3

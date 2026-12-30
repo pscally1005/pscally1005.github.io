@@ -561,7 +561,7 @@
         {% assign line = prot %}
     {% endif %}
 
-    {% if nutrient == "Protein Ratio" %}
+    {% if nutrient == "Protein Ratio" or nutrient == "Protein Density" %}
         {% assign line = protRatio | append: '' %}
     {% endif %}
 
@@ -730,7 +730,7 @@
     {% endcomment %}
 
     <!-- Exceptions -->
-    {% if nutrient == "Protein Ratio" %}
+    {% if nutrient == "Protein Ratio" or nutrient == "Protein Density" %}
         {% assign output = protRatio %}
     {% elsif infinity_flag and fetch == "per100cal" %}
         {% assign output = "∞" %}

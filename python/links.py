@@ -13,6 +13,23 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/misc/healthier-storebought-swaps": [
+        "healthier store-bought swaps",
+        "healthier store bought swaps",
+        "healthier storebought swaps",
+    ],
+    "/recipes/high-protein-fudge": [
+        "high protein fudge",
+        "high-protein fudge",
+        "high protein chocolate fudge",
+        "high-protein chocolate fudge",
+        "high protein peanut butter fudge",
+        "high-protein peanut butter fudge",
+        "high protein peanut butter chocolate fudge",
+        "high-protein peanut butter chocolate fudge",
+        "high protein chocolate peanut butter fudge",
+        "high-protein chocolate peanut butter fudge"
+    ],
     "/recipes/high-protein-banana-bread": [
         "high protein banana bread",
         "high-protein banana bread",
@@ -9802,6 +9819,8 @@ LINKS = {
 EXCLUDED_PHRASES = [
     "certainly be baking",
     "chocolate chip granola",
+    "sugar lowers",
+    "peanut butter layers",
     "into a chocolate banana bread",
     "ginger, coriander",
     "vegetable glycerine",
@@ -12197,7 +12216,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2027-01-06")):
+            if not file.startswith(("2027-01-07")):
             # if not file.startswith(("protein_bars")):
                 continue
 

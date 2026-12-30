@@ -141,7 +141,7 @@
                         nutrient == "Valine"
                     %}
                         {% assign rnd = "2" %}
-                    {% elsif nutrient == "Protein Ratio" %}
+                    {% elsif nutrient == "Protein Ratio" or food == "Protein Density" %}
                         {% assign rnd = "3" %}
                     {% else %}
                         {% assign rnd = "0" %}

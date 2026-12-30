@@ -112,7 +112,7 @@
 
                     {% assign row = site.data[facts] | where: "Nutrient", nutrient_entry.key | first %}
 
-                    {% if row or nutrient_entry.key == "Added Sugar" or nutrient_entry.key == "Sugar Alcohols" or nutrient_entry.key == "Allulose" or nutrient_entry.key == "Gluten" or nutrient_entry.key == "Lactose" or nutrient_entry.key == "Soluble Fiber" or nutrient_entry.key == "Insoluble Fiber" or nutrient_entry.key == "Caffeine" or nutrient_entry.key == "Protein Ratio" or nutrient_entry.key == "Glycemic Index" or nutrient_entry.key == "Glycemic Load" or nutrient_entry.key == "Nutrition Score" %}
+                    {% if row or nutrient_entry.key == "Added Sugar" or nutrient_entry.key == "Sugar Alcohols" or nutrient_entry.key == "Allulose" or nutrient_entry.key == "Gluten" or nutrient_entry.key == "Lactose" or nutrient_entry.key == "Soluble Fiber" or nutrient_entry.key == "Insoluble Fiber" or nutrient_entry.key == "Caffeine" or nutrient_entry.key == "Protein Ratio" or nutrient_entry.key == "Protein Density" or nutrient_entry.key == "Glycemic Index" or nutrient_entry.key == "Glycemic Load" or nutrient_entry.key == "Nutrition Score" %}
 
                         {% assign display_name = nutrient_entry.display | default: nutrient_entry.key %}
                         {% assign nutrient_link_name = display_name | split: "<br>" | first %}
@@ -174,7 +174,7 @@
                                 tableContent += '<td>g</td>';
                                 {% include fullNutritionDvCell.html dv=caffeineDvNum nutrient="Caffeine" %}
 
-                            {% elsif nutrient_entry.key == "Protein Ratio" %}
+                            {% elsif nutrient_entry.key == "Protein Ratio" or nutrient_entry.key == "Protein Density" %}
                                 tableContent += '<td>' + Number({{ protRatioNum }}).toFixed({{ nutrient_entry.decimals }}) + '</td>';
                                 tableContent += '<td></td>';
                                 tableContent += '<td></td>';
