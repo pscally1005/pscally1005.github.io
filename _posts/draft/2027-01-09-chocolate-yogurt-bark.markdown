@@ -23,7 +23,7 @@ protein_bar: yes
 beans: no
 pizza: no
 permalink: /recipes/chocolate-yogurt-bark
-image:
+image: /assets/Food/Protein Powder/Chocolate Yogurt Bark/cover.jpg
 file: hpbark
 servingSize: 1 square (28 g)
 section1:
@@ -36,7 +36,7 @@ section4:
 start5:
 section5:
 Prep: 10
-Rest: 120
+Rest: 60
 Cook:
 Source1: https://www.poormanprotein.com/recipes/protein-frosting
 Source2: https://www.poormanprotein.com/recipes/yogurt-bark
@@ -67,8 +67,11 @@ Instructions:
 - Spread the batter in a thin, even layer on a parchment lined <a href='https://amzn.to/45sRAsB'>cookie sheet</a>. Optionally top with <a href='/misc/nuts'>nuts</a>, <a href='/misc/fruit'>fruit</a>, or <a href='/misc/chocolate-benefits'>chocolate</a>.
 - <img src='/assets/Food/Protein Powder/Chocolate Yogurt Bark/pan.jpg' alt='' class='instruction-image'>
 
-- Freeze at least 2 hours, then cut into 8 squares. Store in an airtight bag in the freezer and eat directly from the freezer.
+- Freeze for 1 hour before cutting into 8 squares.
 - <img src='/assets/Food/Protein Powder/Chocolate Yogurt Bark/cut.jpg' alt='' class='instruction-image'>
+
+- Store in an airtight container, separating each square with a piece of parchment paper. Eat directly out of the freezer.
+- <img src='/assets/Food/Protein Powder/Chocolate Yogurt Bark/container.jpg' alt='' class='instruction-image'>
 Notes:
 - I'm using <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>, but you can also use <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a>.
 
