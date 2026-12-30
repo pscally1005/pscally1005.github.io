@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  Sweet Potato Pizza
-date:   2026-12-10 00:00:00 -0500
+date:   2026-12-30 00:00:00 -0500
 categories:
 - Recipes
 - Sides
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
@@ -18,7 +17,7 @@ dressing: no
 brownie: no
 cookie: no
 copycat: no
-vic: yes
+vic: no
 protein_bar: no
 beans: no
 pizza: yes
