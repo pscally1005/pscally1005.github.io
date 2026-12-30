@@ -80,6 +80,7 @@
                         {% assign rnd = "0" %}
                     {% elsif
                         nutrient == "Protein" or
+                        nutrient == "Protein Density" or
                         nutrient == "Gluten" or
                         nutrient == "Fat" or
                         nutrient == "Total Fat" or
@@ -141,8 +142,6 @@
                         nutrient == "Valine"
                     %}
                         {% assign rnd = "2" %}
-                    {% elsif nutrient == "Protein Ratio" or food == "Protein Density" %}
-                        {% assign rnd = "3" %}
                     {% else %}
                         {% assign rnd = "0" %}
                     {% endif %}

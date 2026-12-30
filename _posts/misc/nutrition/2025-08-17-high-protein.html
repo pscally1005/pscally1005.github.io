@@ -91,19 +91,19 @@ What do I consider to be "high <a href='/misc/protein'>protein</a>"?  The criter
 
 This might sound like a complicated calculation, but it's really quite simple.  Just take the <a href='/misc/calories'>calorie</a> number, and divide it by 10.  If that number is less than the grams of <a href='/misc/protein'>protein</a>, then the food is high in <a href='/misc/protein'>protein</a>.<br><br>
 
-For example, let's look at the old reliable <a href='/misc/meat#chicken-breast'>chicken breast</a>.  A 4 oz (113 g) serving contains 136 <a href='/misc/calories'>calories</a> with 25 g of <a href='/misc/protein'>protein</a>.  This is an extremely high <a href='/misc/protein'>protein</a> food, 25 is nearly double 13.6.  That's a <a href='/misc/protein'>protein</a> to <a href='/misc/calories'>calorie</a> ratio of 0.18.<br><br>
+For example, let's look at the old reliable <a href='/misc/meat#chicken-breast'>chicken breast</a>.  A 4 oz (113 g) serving contains 136 <a href='/misc/calories'>calories</a> with 25 g of <a href='/misc/protein'>protein</a>.  This is an extremely high <a href='/misc/protein'>protein</a> food, 25 is nearly double 13.6.  That is a <a href='/misc/high-protein'>protein density</a> of 18.4 g per 100 <a href='/misc/calories'>calories</a>.<br><br>
 
-In comparison, let's look at <a href='/misc/grains#brown-rice'>brown rice</a>.  1/4 cup (45 g) of raw <a href='/misc/grains#brown-rice'>brown rice</a>  has 165 <a href='/misc/calories'>calories</a> with 3.4 g of <a href='/misc/protein'>protein</a>.  This is quite a low <a href='/misc/protein'>protein</a> food, as 3.4 is significantly less than 16.5.  The <a href='/misc/protein'>protein</a> to <a href='/misc/calories'>calorie</a> ratio here is a mere 0.021.<br><br>
+In comparison, let's look at <a href='/misc/grains#brown-rice'>brown rice</a>.  1/4 cup (45 g) of raw <a href='/misc/grains#brown-rice'>brown rice</a>  has 165 <a href='/misc/calories'>calories</a> with 3.4 g of <a href='/misc/protein'>protein</a>.  This is quite a low <a href='/misc/protein'>protein</a> food, as 3.4 is significantly less than 16.5.  The <a href='/misc/high-protein'>protein density</a> here is a mere 2.1 g per 100 <a href='/misc/calories'>calories</a>.<br><br>
 
-Below are examples of foods that are both high <a href='/misc/protein'>protein</a> and not high <a href='/misc/protein'>protein</a>, with their <a href='/misc/protein'>protein</a> to <a href='/misc/calories'>calorie</a> ratio provided.  If a food is to be considered high <a href='/misc/protein'>protein</a>, it's <a href='/misc/protein'>protein</a> to <a href='/misc/calories'>calorie</a> ratio must be at least <b>0.1</b>.  For context, the highest possible <a href='/misc/protein'>protein</a> to <a href='/misc/calories'>calorie</a> ratio is <b>0.25</b>, since 1 g of <a href='/misc/protein'>protein</a> is equivalent to 4 <a href='/misc/calories'>calories</a>.<br><br>
+Below are examples of foods that are both high <a href='/misc/protein'>protein</a> and not high <a href='/misc/protein'>protein</a>, with their <a href='/misc/high-protein'>protein density</a> provided in grams per 100 <a href='/misc/calories'>calories</a>.  If a food is to be considered high <a href='/misc/protein'>protein</a>, its <a href='/misc/high-protein'>protein density</a> must be at least <b>10.0 g</b>.  For context, the highest possible <a href='/misc/high-protein'>protein density</a> is <b>25.0 g</b> per 100 <a href='/misc/calories'>calories</a>, since 1 g of <a href='/misc/protein'>protein</a> is equivalent to 4 <a href='/misc/calories'>calories</a>.<br><br>
 
 {% assign folder = 'servingSizes' %}
 {% assign servingSize = '100' %}
-{% assign nutrient = 'Protein Ratio' %}
+{% assign nutrient = 'Protein Density' %}
 {% assign fetch = 'per100g' %}
-{% assign rnd = '2' %}
+{% assign rnd = '1' %}
 
-<u><font size='+2'>Foods High in Protein (≥0.10)</font></u><br>
+<u><font size='+2'>Foods High in Protein (≥10.0 g per 100 calories)</font></u><br>
 <ul>
     <li><a href='https://www.nutritionvalue.org/public_ingredient_61568.html'>Aquafaba</a>: {% include getNutrient.html folder=folder facts='aquafaba-facts' servingSize=servingSize nutrient=nutrient fetch=fetch rnd=rnd %}</li>
     <li><a href='https://www.nutritionvalue.org/Asparagus%2C_raw_nutritional_value.html?size=100+g'>Asparagus</a>: {% include getNutrient.html folder=folder facts='asparagus-facts' servingSize=servingSize nutrient=nutrient fetch=fetch rnd=rnd %}</li>
@@ -139,9 +139,9 @@ Below are examples of foods that are both high <a href='/misc/protein'>protein</
     <li><a href='https://www.nutritionvalue.org/public_ingredient_51894.html'>Whey protein powder</a>: {% include getNutrient.html folder=folder facts='whey-facts' servingSize=servingSize nutrient=nutrient fetch=fetch rnd=rnd %}</li>
 </ul><br>
 
-{% assign rnd = '3' %}
+{% assign rnd = '1' %}
 
-<u><font size='+2'>Foods Low in Protein (<0.10)</font></u><br>
+<u><font size='+2'>Foods Low in Protein (<10.0 g per 100 calories)</font></u><br>
 <ul>
     <li><a href='https://www.nutritionvalue.org/Pork%2C_unprepared%2C_bacon%2C_cured_nutritional_value.html?size=100+g'>Bacon</a>: {% include getNutrient.html folder=folder facts='bacon-facts' servingSize=servingSize nutrient=nutrient fetch=fetch rnd=rnd %}</li>
     <li><a href='https://www.nutritionvalue.org/Beans%2C_raw%2C_mature_seeds%2C_black_nutritional_value.html?size=100+g'>Beans (black)</a>: {% include getNutrient.html folder=folder facts='black-bean-drained-facts' servingSize=servingSize nutrient=nutrient fetch=fetch rnd=rnd %}</li>
@@ -219,7 +219,7 @@ However, <a href='/misc/meat#egg-whites'>egg whites</a> are also know as pure <a
 {% assign nutrients =
     "Calories,"
     | append: "Protein,"
-    | append: "Protein Ratio,"
+    | append: "Protein Density,"
     | append: "Fat,"
     | append: "Vitamin B12,"
     | append: "Choline"
@@ -250,7 +250,7 @@ Notice how I said a moderate amount of <a href='/misc/protein'>protein</a> thoug
 {% assign nutrients =
     "Calories,"
     | append: "Protein,"
-    | append: "Protein Ratio,"
+    | append: "Protein Density,"
     | append: "Fat,"
     | append: "Net Carbs,"
     | append: "Fiber,"
@@ -279,7 +279,7 @@ Last but not least, I want to look at the <a href='/misc/carbs'>carbs</a>.  Thes
 {% assign nutrients =
     "Calories,"
     | append: "Protein,"
-    | append: "Protein Ratio,"
+    | append: "Protein Density,"
     | append: "Fat,"
     | append: "Net Carbs,"
     | append: "Fiber,"

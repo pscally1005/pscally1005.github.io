@@ -71,7 +71,7 @@ The majority of the <a href='/misc/calories'>calories</a> come from <a href='/mi
 
 If you're prioritizing a <a href='/misc/high-protein'>high-protein</a> diet, use <a href='/misc/beans'>beans</a> to replace <a href='/misc/grains#white-rice'>rice</a>, <a href='/misc/grains#white-wheat'>bread</a>, and <a href='/misc/grains#pasta-white'>pasta</a>; not <a href='/misc/meat#chicken-breast'>chicken</a>, <a href='/misc/fish#salmon'>fish</a>, <a href='/misc/beans#tofu'>tofu</a>, or other <a href='/misc/protein'>protein-rich</a> foods.  <a href='/misc/beans'>Beans</a> are one of the best upgrades you can make to the <a href='/misc/carbs'>carbohydrate</a> portion of your meal.<br><br>
 
-In comparison, here are some common foods with their <a href='/misc/nutrient-alphabet'>macro-nutrients</a> per 100 <a href='/misc/calories'>calories</a>.  Their respective <a href='/misc/high-protein'>protein ratios</a> are also given, which is defined as the grams of <a href='/misc/protein'>protein</a> divided by the number of <a href='/misc/calories'>calories</a>.  For a food to be considered "<a href='/misc/high-protein'>high protein</a>", it should have a <a href='/misc/high-protein'>protein ratio</a> of 0.1 or higher.<br><br>
+In comparison, here are some common foods with their <a href='/misc/nutrient-alphabet'>macro-nutrients</a> per 100 <a href='/misc/calories'>calories</a>.  Their respective <a href='/misc/high-protein'>protein densities</a> are also given, defined as grams of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a>.  For a food to be considered "<a href='/misc/high-protein'>high protein</a>", it should have a <a href='/misc/high-protein'>protein density</a> of 10.0 g or higher.<br><br>
 
 {% assign files =
     "bac-beans-100cal,"
@@ -103,7 +103,7 @@ In comparison, here are some common foods with their <a href='/misc/nutrient-alp
     | append: "Fat,"
     | append: "Net Carbs,"
     | append: "Fiber,"
-    | append: "Protein Ratio"
+    | append: "Protein Density"
     | split: ","
 %}
 {% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="true" %}

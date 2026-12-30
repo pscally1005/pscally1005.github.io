@@ -69,9 +69,6 @@ sections:
   - key: Gluten
     indent: true
     decimals: 2
-  - key: Protein Ratio
-    display: Protein Ratio<br>(Protein/Calories)
-    decimals: 3
   - key: Protein Density
     display: Protein Density<br>(g/100 kcal)
     decimals: 3

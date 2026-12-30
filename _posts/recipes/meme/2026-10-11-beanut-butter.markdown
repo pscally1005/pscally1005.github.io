@@ -111,7 +111,7 @@ Notes:
     "Fat",
     "Net Carbs",
     "Fiber",
-    "Protein Ratio"
+    "Protein Density"
   )
 - <img src='/assets/Food/Meme/Beanut Butter/cover2.jpg' alt='' class='instruction-image'>
 ---
