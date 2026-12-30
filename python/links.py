@@ -13,6 +13,15 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/recipes/chocolate-yogurt-bark": [
+        "high protein chocolate yogurt bark",
+        "high-protein chocolate yogurt bark",
+        "chocolate yogurt bark",
+        "high protein yogurt bark",
+        "high-protein yogurt bark",
+        "protein chocolate yogurt bark",
+        "protein yogurt bark"
+    ],
     "/misc/healthier-storebought-swaps": [
         "healthier store-bought swaps",
         "healthier store bought swaps",
