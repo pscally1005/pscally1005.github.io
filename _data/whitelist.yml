@@ -71,7 +71,7 @@ sections:
     decimals: 2
   - key: Protein Density
     display: Protein Density<br>(g/100 kcal)
-    decimals: 3
+    decimals: 2
   - key: Histidine
     indent: true
     decimals: 3
@@ -139,19 +139,19 @@ sections:
   nutrients:
   - key: Fat
     display: Total Fat
-    decimals: 3
+    decimals: 2
   - key: Saturated fatty acids
     display: Saturated Fat
     indent: true
-    decimals: 3
+    decimals: 2
   - key: Monounsaturated fatty acids
     display: Monounsaturated Fat
     indent: true
-    decimals: 3
+    decimals: 2
   - key: Polyunsaturated fatty acids
     display: Polyunsaturated Fat
     indent: true
-    decimals: 3
+    decimals: 2
   - key: Docosahexaenoic n-3 acid (DHA)
     display: DHA
     indent: true

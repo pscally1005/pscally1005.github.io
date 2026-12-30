@@ -115,9 +115,13 @@
                     {% if row or nutrient_entry.key == "Added Sugar" or nutrient_entry.key == "Sugar Alcohols" or nutrient_entry.key == "Allulose" or nutrient_entry.key == "Gluten" or nutrient_entry.key == "Lactose" or nutrient_entry.key == "Soluble Fiber" or nutrient_entry.key == "Insoluble Fiber" or nutrient_entry.key == "Caffeine" or nutrient_entry.key == "Protein Density" or nutrient_entry.key == "Glycemic Index" or nutrient_entry.key == "Glycemic Load" or nutrient_entry.key == "Nutrition Score" %}
 
                         {% assign display_name = nutrient_entry.display | default: nutrient_entry.key %}
-                        {% assign nutrient_link_name = display_name | split: "<br>" | first %}
+                        {% assign display_parts = display_name | split: "<br>" %}
+                        {% assign nutrient_link_name = display_parts | first %}
                         {% capture nutrient_link_html %}{% include nutrientLinks.html nutrient=nutrient_link_name %}{% endcapture %}
                         {% assign nutrient_link_html = nutrient_link_html | strip %}
+                        {% if display_parts.size > 1 %}
+                          {% assign nutrient_link_html = nutrient_link_html | append: "<br>" | append: display_parts[1] %}
+                        {% endif %}
 
                         {% assign indent_level = 1 %}
                         {% if display_name == "Added Sugar" or display_name == "Soluble Fiber" or display_name == "Insoluble Fiber" %}
