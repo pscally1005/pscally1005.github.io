@@ -68,7 +68,7 @@ Instructions:
 
 - Line a <a href='https://amzn.to/3Ffts2R'>small glass meal prep container</a> (mine measures <a href='https://amzn.to/3Ffts2R'>6.2" x 4.5"</a>). Spread the chocolate layer evenly across the bottom, then add the peanut butter layer on top.
 
-- Cover and freeze for about 4 hours, or until just firm enough to slice. Store in an airtight container in the freezer, and eat directly from the freezer. If the fudge is too hard, let it sit at room temperature for approximately 5 minutes before eating.
+- Cover and freeze for about 4 hours, or until just firm enough to slice. Store in an airtight container in the freezer, and eat directly from the freezer.
 Notes:
 - |
   The chocolate and peanut butter layers are nearly identical. The former uses <a href='https://amzn.to/3HXUMDC'>chocolate whey</a>, while the latter uses <a href='https://amzn.to/4llkGj5'>vanilla whey</a>. <a href='/misc/chocolate-benefits'>Cocoa powder</a> is also added to the chocolate layer.<br><br>
@@ -83,9 +83,7 @@ Notes:
 
 - |
   <div id='sweetener' class='table-of-contents-2'></div>
-  I'm using <i>2 tbsp (40 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each layer, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>2 tbsp, 42 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>2 tbsp, 40 g</i>) instead.<br><br>
-
-  <a href='/misc/natural-sweeteners#honey'>Honey</a> and <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> may produce a softer texture because their sugar content lowers the freezing point of the fudge, making it easier to eat directly from the freezer. However, I prefer <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> because it gives the fudge a slight caramel flavor.<br><br>
+  I'm using <i>2 tbsp (40 g)</i> <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> in each layer, but you can also use <a href='/misc/natural-sweeteners#honey'>honey</a> (<i>2 tbsp, 42 g</i>) or <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> (<i>2 tbsp, 40 g</i>) instead. I prefer <a href='/recipes/sugar-free-syrup'>sugar free syrup</a> because it gives the fudge a slight caramel flavor.<br><br>
 
   Note that the <a href='/misc/natural-sweeteners#honey'>honey</a> variation no longer qualifies as <a href='/misc/high-protein'>high-protein</a> because its <a href='/misc/high-protein'>protein density</a> falls below <b>10.0 g of <a href='/misc/protein'>protein</a> per 100 <a href='/misc/calories'>calories</a></b>. The <a href='/misc/natural-sweeteners#maple-syrup'>maple syrup</a> variation still qualifies, although it only barely meets the 10.0 g threshold.
 - |
