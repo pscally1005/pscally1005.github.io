@@ -13,6 +13,9 @@ DATA_DIR = r"C:\Users\mets1\Documents\website\_data"
 LINKS = {
 
     # RECIPES
+    "/misc/healthier-storebought-swaps": [
+        "healthier store-bought swaps"
+    ],
     "/recipes/chocolate-yogurt-bark": [
         "high protein chocolate yogurt bark",
         "high-protein chocolate yogurt bark",
@@ -237,7 +240,15 @@ LINKS = {
         "biscoff tiramisu",
         "japanese yogurt tiramisu",
         "viral biscoff yogurt tiramisu",
-        "viral biscoff tiramisu"
+        "viral biscoff tiramisu",
+        "biscoff yogurt Tiramisù",
+        "yogurt Tiramisù",
+        "biscoff Tiramisù",
+        "3 ingredient Tiramisù",
+        "three ingredient Tiramisù",
+        "japanese yogurt Tiramisù",
+        "viral biscoff yogurt Tiramisù",
+        "biral biscoff Tiramisù"
     ],
     "/recipes/banana-coconut-cookies": [
         "banana coconut rum cookies",
@@ -4654,14 +4665,17 @@ LINKS = {
         "pickled red onions",
         "pickled red onion",
         "pickled onions",
-        "pickled onion"
+        "pickled onion",
+        "pickles",
+        "pickle"
     ],
     "/recipes/bolognese": [
         "dutch oven bolognese sauce",
         "homemade bolognese sauce",
         "homemade bolognese",
         "bolognese sauce",
-        "bolognese"
+        "bolognese",
+        "meat sauce"
     ],
     "/recipes/hard-boiled-egg": [
         "hard boiled eggs: stovetop or air fryer",
@@ -5759,7 +5773,9 @@ LINKS = {
         "old fashioned oats",
         "old fashioned oat",
         "rolled oats",
-        "quick oats"
+        "quick oats",
+        "plaim oatmeal",
+        "plain oats"
     ],
     "/misc/grains#popcorn": [
         "popcorn"
@@ -6778,6 +6794,8 @@ LINKS = {
     "/misc/hidden-sugar": [
         "table sugar",
         "sugar crystals",
+        "sugar sweetened",
+        "sugar-sweetened",
         "sugar crystal",
         "white granulated sugar",
         '"refined" sugars',
@@ -6823,6 +6841,8 @@ LINKS = {
         "sf",
         "sugar-free",
         "sugars",
+        "lower-sugar",
+        "hiding sugar",
         "sugar",
         "white sugar",
         "white sugars",
@@ -7131,7 +7151,11 @@ LINKS = {
         "white tortillas",
         "white tortilla",
         "white flour tortillas",
-        "white flour tortilla"
+        "white flour tortilla",
+        "regular flour tortillas",
+        "regular flour tortilla",
+        "regular tortillas",
+        "regular tortilla"
     ],
     "https://link.amazon/B0iPJaWWw": [
         "whole wheat bread"
@@ -7195,7 +7219,10 @@ LINKS = {
         "sweet baby ray's bbq sauce",
         "sweet baby ray's barbeque sauce",
         "sweet baby ray's barbeque sauce",
-        "sweet baby's rays"
+        "sweet babys ray's",
+        "original bbq sauce",
+        "original barbeque sauce",
+        "original barbecue sauce"
     ],
     "https://link.amazon/B09p8wToA": [
         "chips ahoy cookies",
@@ -9250,7 +9277,9 @@ LINKS = {
     ],
     "/recipes/breakfast": [
         "breakfasts",
-        "breakfast"
+        "breakfast",
+        "breakfast bowls",
+        "breakfast bowl"
     ],
     "/recipes/drinks": [
         "drinks",
@@ -9320,6 +9349,10 @@ LINKS = {
     ],
     "/recipes/protein-powder": [
         # "protein powder",
+        "high protein recipes",
+        "high-protein recipes",
+        "high protein recipe",
+        "high-protein recipe",
         "protein powder desserts",
         "protein powder dessert",
         "protein based desserts",
@@ -9446,6 +9479,13 @@ LINKS = {
         "snack food",
         "highly palatable snack foods",
         "highly palatable snack food"
+    ],
+    "/misc/fake-healthy-foods#oatmeal": [
+        "flavored oatmeal",
+        "flavored oatmeal packets",
+        "flavored oatmeal packet",
+        "flavored packets",
+        "flavored packet"
     ],
     "/misc/fake-healthy-foods#rice-cakes": [
         "flavored rice cakes",
@@ -9897,9 +9937,28 @@ LINKS = {
 }
 
 EXCLUDED_PHRASES = [
+    "some breads",
+    "stir fries",
+    "stir fry",
+    "any sauce",
+    "zero sugar",
+    "sauce or seasoning",
+    "peanut flavor",
     "certainly be baking",
+    "sweetened applesauce",
+    "pancake syrup",
+    "may think",
+    "mainly drink",
+    "vanilla and plain",
+    "love bbq sauce",
+    "breakfast sandwiches",
+    "breakfast sandwich",
+    "medium white tortilla",
+    "because the bread",
     "chocolate chip granola",
+    "buying bread",
     "sugar lowers",
+    '"wheat"',
     "milk of choice",
     "chocolate and peanut butter layers",
     "higher sugar and lower water",
@@ -11398,7 +11457,7 @@ EXCLUDED_PHRASES = [
     "chicken alfredo",
     "pulled pork",
     "chicken parm",
-    "tuna salad",
+    # "tuna salad",
     "tuna fish",
     # "tomato sauce",
     "protein synthesis",
@@ -12300,7 +12359,7 @@ def main():
                 continue
 
             # optional filename filter (keep or remove)
-            if not file.startswith(("2027-01-07")):
+            if not file.startswith(("2027-01-10")):
             # if not file.startswith(("protein_bars")):
                 continue
 
