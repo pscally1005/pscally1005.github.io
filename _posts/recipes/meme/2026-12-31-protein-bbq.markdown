@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  'High Protein...BBQ Sauce?'
-date:   2026-12-07 00:00:00 -0500
+date:   2026-12-31 00:00:00 -0500
 categories:
 - Recipes
-- Savory Sauces
-- Draft
+- Meme Recipes
 showPercentage: no
 hummus: no
 oatmeal: no
@@ -18,12 +17,12 @@ dressing: yes
 brownie: no
 cookie: no
 copycat: no
-vic: no
+vic: yes
 protein_bar: no
 beans: no
 pizza: no
 permalink: /recipes/protein-bbq-sauce
-image: /assets/Food/Savory Sauces/Protein BBQ/cover.jpg
+image: /assets/Food/Meme/Protein BBQ/cover.jpg
 file: proteinbbq
 servingSize: 2 tbsp (30 g)
 section1:
@@ -57,7 +56,7 @@ tags:
 Description: You know this <a href='/misc/protein'>protein</a> trend is getting out of hand when we're shoving it into BBQ sauce. Or is it?  The <a href='https://amzn.to/4llkGj5'>vanilla whey</a> adds the sweetness normally found in <a href='/misc/fake-healthy-foods#condiments'>barbecue sauce</a> without any <a href='/misc/hidden-sugar'>added sugar</a>. <a href='/misc/veggies#tomato'>Tomato paste</a> and <a href='/misc/apple-cider-vinegar'>apple cider vinegar</a> form the base, while chili powder, paprika, cumin, garlic powder, and onion powder bring the flavor!
 Instructions:
 - Combine all the ingredients in a <a href='https://amzn.to/4zyFnzN'>small bowl</a> until smooth. Cover with a lid, and store in the fridge.
-- <img src='/assets/Food/Savory Sauces/Protein BBQ/bowl.jpg' alt='' class='instruction-image'>
+- <img src='/assets/Food/Meme/Protein BBQ/bowl.jpg' alt='' class='instruction-image'>
 Notes:
 - You can also use <a href='https://amzn.to/4kBoGeY'>unflavored whey protein powder</a>. You'll want to add some sweetener, such as <i>1 tsp</i> (<i>2.8 g</i>) <a href='https://amzn.to/3Sg1Z7p'>pure granulated monk fruit</a> or <i>1 tsp</i> (<i>5 g</i>) <a href='https://amzn.to/3SqwsMO'>liquid monk fruit</a>.
 
