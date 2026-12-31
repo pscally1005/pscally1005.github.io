@@ -487,8 +487,6 @@ def ingredients(food):
         f = "Honey sweetened condensed milk"
     elif food == "Eggs, egg whole, Large, Grade A" or food == "Large egg" or food == "Large Egg":
         f = "Egg"
-    elif food == "100% liquid egg whites by KROGER":
-        f = "Liquid egg whites"
     elif food == "Beverages, Protein powder whey based" or food == "Unflavored 100% whey protein isolate protein powder, unflavored by ISOPURE" or food == "Unflavored 100% whey protein isolate protein powder" or food == "Nutricost Whey Unflavored Protein Powder":
         f = "Whey protein powder, unflavored"
     elif food == "Levels Vanilla Whey Protein Powder":
@@ -507,7 +505,7 @@ def ingredients(food):
         f = "Unsweetened vanilla almond milk"
     elif food == "Cheese, feta":
         f = "Feta cheese"
-    elif food == "Egg, fresh, raw, white" or food == "Eggs, egg white, Large, Grade A" or food == "Egg, white only, raw":
+    elif food == "Egg, fresh, raw, white" or food == "Eggs, egg white, Large, Grade A" or food == "Egg, white only, raw" or food == "Egg, raw, white only" or food == "100% liquid egg whites by KROGER":
         f = "Egg whites"
     elif food == "Eggs, egg yolk, Large, Grade A" or food == "Egg, fresh, raw, yolk":
         f = "Egg yolk"

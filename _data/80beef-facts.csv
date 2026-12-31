@@ -1,0 +1,105 @@
+Nutrient,Amount,Unit,DV
+Calories,287,,
+"Vitamin A, RAE",5,mcg,1 %
+"Carotene, alpha",0,mcg,
+"Carotene, beta",0,mcg,
+"Cryptoxanthin, beta",0,mcg,
+"Lutein + zeaxanthin",0,mcg,
+"Lycopene",0,mcg,
+"Retinol",5,mcg,
+"Thiamin [Vitamin B1]",0.049,mg,4 %
+"Riboflavin [Vitamin B2]",0.171,mg,13 %
+"Niacin [Vitamin B3]",4.777,mg,30 %
+"Pantothenic acid [Vitamin B5]",0.563,mg,11 %
+"Vitamin B6",0.365,mg,21 %
+"Vitamin B12 [Cobalamin]",2.42,mcg,101 %
+"Vitamin B12, added",0,mcg,
+"Folate, DFE [Vitamin B9]",8,mcg,2 %
+"Folate, food",8,mcg,
+"Folic acid",0,mcg,
+"Vitamin C [Ascorbic acid]",0,mg,0 %
+"Vitamin D",0.1,mcg,0 %
+"Vitamin D3",0.1,mcg,
+"Vitamin E (alpha-tocopherol)",0.19,mg,1 %
+"Vitamin E, added",0,mg,
+"Tocopherol, alpha",0.19,mg,
+"Vitamin K",2,mcg,2 %
+"Vitamin K1 [Phylloquinone]",2,mcg,
+"Betaine",9.3,mg,
+"Choline",63.7,mg,12 %
+"Calcium",20,mg,2 %
+"Copper",0.07,mg,8 %
+"Iron",2.19,mg,12 %
+"Magnesium",19,mg,5 %
+"Manganese",0.011,mg,0 %
+"Phosphorus",179,mg,14 %
+"Potassium",305,mg,6 %
+"Selenium",16.95,mcg,31 %
+"Sodium",75,mg,3 %
+"Zinc",4.72,mg,43 %
+"Protein",19.4,g,39 %
+"Histidine",0.631,g,55 %
+"Isoleucine",0.858,g,55 %
+"Leucine",1.513,g,44 %
+"Lysine",1.608,g,52 %
+"Methionine",0.499,g,
+"Phenylalanine",0.757,g,
+"Threonine",0.751,g,46 %
+"Tryptophan",0.098,g,24 %
+"Valine",0.954,g,49 %
+"Phenylalanine + Tyrosine",1.354,g,50 %
+"Methionine + Cysteine",0.699,g,45 %
+"Arginine",1.263,g,
+"Cystine",0.2,g,
+"Glutamic acid",2.91,g,
+"Glycine",1.318,g,
+"Proline",0.989,g,
+"Tyrosine",0.597,g,
+"Alanine",1.216,g,
+"Aspartic acid",1.748,g,
+"Hydroxyproline",0.307,g,
+"Lysine to arginine ratio",1.27,,
+"Carbohydrate",0,g,0 %
+"Fiber",0,g,0 %
+"Sugars",0,g,
+"Net carbs",0,g,
+"Fat",22.6,g,29 %
+"Saturated fatty acids",8.567,g,43 %
+"Butanoic acid [Butyric acid]",0,g,
+"Hexanoic acid [Caproic acid]",0,g,
+"Octanoic acid [Caprylic acid]",0,g,
+"Decanoic acid [Capric acid]",0,g,
+"Dodecanoic acid [Lauric acid]",0.016,g,
+"Tetradecanoic acid [Myristic acid]",0.669,g,
+"Pentadecanoic acid [Pentadecylic acid]",0.107,g,
+"Hexadecanoic acid [Palmitic acid]",4.835,g,
+"Heptadecanoic acid [Margaric acid]",0.253,g,
+"Octadecanoic acid [Stearic acid]",2.669,g,
+"Eicosanoic acid [Arachidic acid]",0.018,g,
+"Monounsaturated fatty acids",9.998,g,
+"Tetradecenoic acid [mostly myristoleic acid]",0.183,g,
+"Hexadecenoic acid [mostly palmitoleic acid]",0.818,g,
+"Heptadecenoic acid",0.185,g,
+"Octadecenoic acid [mostly oleic acid]",8.669,g,
+"Trans-octadecenoic acid",1.333,g,
+"Eicosenoic acid [mostly gondoic acid]",0.075,g,
+"Docosenoic acid",0,g,
+"Polyunsaturated fatty acids",0.589,g,
+"Octadecadienoic acid [mostly linoleic acid]",0.475,g,
+"Octadecatrienoic acid [mostly α-linolenic acid]",0.073,g,
+"α-linolenic acid n-3 (ALA)",0.058,g,
+"γ-linolenic acid n-6 (GLA)",0.017,g,
+"Octadecatetraenoic acid [Stearidonic acid (SDA)]",0,g,
+"Eicosatetraenoic acid [mostly arachidonic acid]",0.04,g,
+"Eicosapentaenoic n-3 acid (EPA)",0,g,
+"Docosapentaenoic n-3 acid (DPA)",0,g,
+"Docosahexaenoic n-3 acid (DHA)",0,g,
+"Fatty acids, total trans",1.333,g,
+"Fatty acids, total trans-monoenoic",1.333,g,
+"Cholesterol",80,mg,27 %
+"Alcohol, ethyl",0,g,
+"Ash",0.95,g,
+"Caffeine",0,mg,
+"Serine",0.777,g,
+"Theobromine",0,mg,
+"Water",69.91,g,

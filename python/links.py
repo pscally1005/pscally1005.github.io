@@ -563,8 +563,8 @@ LINKS = {
         "low carb wrap",
         "low-carb wraps",
         "low-carb wrap",
-        "low carb tortillas",
-        "low carb tortilla",
+        # "low carb tortillas",
+        # "low carb tortilla",
         "low-carb tortillas",
         "low-carb tortilla",
         # "high fiber wraps",
@@ -1537,6 +1537,7 @@ LINKS = {
         "tabbouleh salad"
     ],
     "/recipes/limeade": [
+        # "lemonade",
         "homemade sugar free limeade",
         "homemade limeade",
         "sugar free limeade",
@@ -1544,7 +1545,6 @@ LINKS = {
         "homemade sugar free lemonade",
         "homemade lemonade",
         "sugar free lemonade",
-        "lemonade"
     ],
     "/recipes/fresh-mint-oat-bars": [
         "fresh mint oat bars",
@@ -4078,7 +4078,7 @@ LINKS = {
     ],
     "/recipes/ww-bread": [
         "my classic bread recipe",
-        "whole wheat bread",
+        # "whole wheat bread",
         "100% whole wheat bread",
         "homemade whole wheat bread"
     ],
@@ -7111,6 +7111,68 @@ LINKS = {
     ],
 
     # AMAZON
+    "https://link.amazon/B0d4Mk0yr": [
+        "tuna in water",
+        "tuna packed in water",
+        "water packed",
+        "water-packed",
+        "water packed tuna",
+        "water-packed tuna"
+    ],
+    "https://link.amazon/B05wflk4p": [
+        "tuna in oil",
+        "tuna packed in oil",
+        "oil packed",
+        "oil-packed",
+        "oil packed tuna",
+        "oil-packed tuna"
+    ],
+    "https://link.amazon/B07d3lHYB": [
+        "white tortillas",
+        "white tortilla",
+        "white flour tortillas",
+        "white flour tortilla"
+    ],
+    "https://link.amazon/B0iPJaWWw": [
+        "whole wheat bread"
+    ],
+    "https://link.amazon/B0ichGkbt": [
+        "white bread"
+    ],
+    "https://link.amazon/B0fbXXvXw": [
+        "diet soda"
+    ],
+    "https://link.amazon/B0gAktnvn": [
+        "soda"
+    ],
+    "https://link.amazon/B09Nd4KdD": [
+        "sparkling water"
+    ],
+    "https://link.amazon/B0hMMEBhD": [
+        "orange juice",
+        "juice"
+    ],
+    "https://link.amazon/B08rqRhyG": [
+        "lemonade",
+        "standard lemonade",
+        "storebought lemonade",
+        "lemonade sweetened with sugar"
+    ],
+    "https://link.amazon/B0eCD2JGX": [
+        "iced tea"
+    ],
+    "https://link.amazon/B0ipYnKG7": [
+        "gatorade"
+    ],
+    "https://link.amazon/B04nnf0Tf": [
+        "ketchup"
+    ],
+    "https://link.amazon/B01fsgmmR": [
+        "sugar free ketchup",
+        "sugar-free ketchup",
+        "ketchup, sugar free",
+        "ketchup, sugar-free"
+    ],
     "https://link.amazon/B00Lc8ay9": [
         "sweet baby ray's bbq sauce, sugar free",
         "sweet baby ray's barbeque sauce, sugar free",
@@ -7878,11 +7940,6 @@ LINKS = {
         "vegan protein powder",
         "vegan protein isolate"
     ],
-    "https://amzn.to/4a5ULZB": [
-        "standard lemonade",
-        "storebought lemonade",
-        "lemonade sweetened with sugar"
-    ],
     "https://amzn.to/4enTf6c": [
         "standard limeade",
         "storebought limeade",
@@ -7941,6 +7998,8 @@ LINKS = {
         "standard duncan hines brownies"
     ],
     "https://link.amazon/B030CixA0": [
+        "low carb tortillas",
+        "low carb tortilla",
         # "zero net carb tortillas",
         # "zero net carb tortilla",
         "carb balance tortillas",
@@ -9527,19 +9586,19 @@ LINKS = {
         "coffee addict"
     ],
     "/misc/fake-healthy-foods#iced-tea": [
+        "iced teas",
+        # "iced tea"
         "sweetened teas",
         "sweetened tea",
-        "iced teas",
-        "iced tea"
     ],
     "/misc/fake-healthy-foods#diet-soda": [
         "diet drinks",
         "diet drink",
-        "diet sodas",
-        "diet soda",
-        "diet coke",
-        "sodas",
-        "soda"
+        # "diet sodas",
+        # "diet soda",
+        # "soda",
+        "sodas"
+        "diet coke"
     ],
     "/misc/fake-healthy-foods#muffins": [
         "mini muffins",
@@ -9704,7 +9763,7 @@ LINKS = {
         # "breads",
         # "bagels",
         "white breads",
-        "white bread",
+        # "white bread",
         "storebought bread",
     ],
     "/misc/fake-healthy-foods#peanut-butter": [
@@ -9750,10 +9809,9 @@ LINKS = {
         "french fry"
     ],
     "/misc/fake-healthy-foods#juice": [
+        # "juice",
         "fruit juices",
-        "fruit juice",
-        # "lemonade",
-        "juice"
+        "fruit juice"
     ],
     "/misc/fake-healthy-foods#oats": [
         "flavored instant oatmeal",
@@ -11177,7 +11235,7 @@ EXCLUDED_PHRASES = [
     "store-bought bread",
     "storebought bread",
     "store bought bread",
-    "whole wheat breads",
+    # "whole wheat breads",
     "loaves of bread",
     # "loaf of bread",
     "bread products",

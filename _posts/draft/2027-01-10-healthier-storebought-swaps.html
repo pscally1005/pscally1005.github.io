@@ -4,11 +4,11 @@ title:  Healthier Storebought Swaps
 date:   2026-12-30 00:00:00 -0500
 categories:
 - Misc.
-- Other
+- Nutrition
 - Draft
-showPercentage: yes
+showPercentage: no
 permalink: /misc/healthier-storebought-swaps
-image: /assets/Misc/Other/Healthier Storebought Swaps/cover.png
+image: /assets/Misc/Nutrition/Swaps/cover.png
 tags:
 - healthier swaps
 - greek yogurt
@@ -20,206 +20,634 @@ tags:
 - bbq sauce
 - unsweetened applesauce
 - powdered peanut butter
+- maple syrup
+- sugar free syrup
 - egg whites
 - ground turkey
 - ground beef
+- 80% lean
+- 85% lean
+- 93% lean
+- whole wheat bread
+- white bread
+- tuna
+- canned tuna
+- oatmeal
+- plain oatmeal
+- frozen vegetables
+- tortillas
+- low carb tortillas
+- carb balance
+- frozen veggies
 ---
-<!-- ============================================================
-MUSE EDITING NOTES (delete this block after review)
-Paul's original text is preserved below. Everything Muse added
-or changed is wrapped in MUSE ADDED / MUSE EDITED comment markers.
-Small typo fixes Muse made to Paul's text:
-- "example" -> "examples" (Introduction)
-- "COTTAGE CHEESD" -> "Cottage Cheese" (section header)
-- "premier and richer" -> "creamier and richer" (yogurt section)
-- "it's nutrition facts" -> "its nutrition facts" (BBQ section)
-- "sweetener applesauce" -> "sweetened applesauce", "unsweeten" -> "unsweetened"
-- "1:1 ratios" -> "1:1 ratio"
-- "high high sugar" -> "high sugar" (Conclusion)
-- Recipe name list formatted as a bulleted list (names unchanged, no links added)
-- Front matter, table of contents anchors, and section formatting added to match the article template
-- Cover image path is a placeholder; the image file does not exist yet
-- Date set to 2027-01-07 (next open day after current drafts); change as needed
-============================================================ -->
 <div id='intro' class='table-of-contents'></div><br>
 <u><font size='+2'>Introduction</font></u><br>
-When making healthier eating decisions, most of the time the answer is homemade. After all, not only does it generally taste better, but the homemade option is often better for you than the storebought option.<br><br>
+When making healthier eating decisions, most of the time the answer is homemade. After all, not only does it generally taste better, but the homemade option is often better for you than the storebought option, as well as being cheaper.<br><br>
 
-But that isn't always an option. For some, the thought of trying to make some things from scratch isn't worth the time or effort.<br><br>
+However, eating healthier doesn't mean you need to spend hours in the kitchen making everything from scratch. Sometimes, the easiest way to improve your diet is simply to choose a different product at the grocery store.<br><br>
 
-So what are some examples of healthier substitutions you can make in the store for little effort and similar cost?<br><br>
+Many everyday foods have healthier alternatives sitting right next to them on the shelf, often for the same price. Here are some simple swaps that can improve the nutrition of your diet without adding extra time, effort, or expense.<br><br>
 
 <div id='contents' class='table-of-contents'></div><hr>
 <u><font size='+2'>Table of Contents</font></u><br>
 <ol>
     <li><a href='#intro'>Introduction</a></li>
     <li><a href='#yogurt'>Plain Greek Yogurt and Cottage Cheese</a></li>
-    <li><a href='#bbq'>Sugar Free Barbeque Sauce</a></li>
-    <!-- MUSE ADDED: new sections listed in contents -->
-    <li><a href='#sauces'>Other Sauces and Condiments</a></li>
-    <!-- /MUSE ADDED -->
+    <li><a href='#oatmeal'>Plain Oatmeal</a></li>
+    <li><a href='#whole-wheat-bread'>Whole Wheat Bread</a></li>
+    <li><a href='#tortillas'>Low Carb Tortillas</a></li>
     <li><a href='#applesauce'>Unsweetened Applesauce</a></li>
-    <!-- MUSE ADDED: new sections listed in contents -->
     <li><a href='#powdered-peanut-butter'>Powdered Peanut Butter</a></li>
-    <li><a href='#soda'>Soda</a></li>
     <li><a href='#syrup'>Sugar Free Syrup</a></li>
+    <li><a href='#soda'>Soda</a></li>
+    <li><a href='#bbq'>Sugar Free Barbeque Sauce</a></li>
+    <li><a href='#sauces'>Other Sauces and Condiments</a></li>
     <li><a href='#egg-whites'>Egg Whites</a></li>
     <li><a href='#lean-meat'>Lean Ground Meat</a></li>
-    <!-- /MUSE ADDED -->
+    <li><a href='#tuna'>Tuna in Water vs. Oil</a></li>
+    <li><a href='#frozen-vegetables'>Frozen Vegetables</a></li>
     <li><a href='#conclusion'>Conclusion</a></li>
-    <li><a href='#sources'>Sources</a></li>
 </ol><br>
 
 <div id='yogurt' class='table-of-contents'></div><hr>
 <u><font size='+2'>Plain Greek Yogurt and Cottage Cheese</font></u><br>
 Many people make the mistake of thinking that vanilla and plain are the same thing. This is not the case.<br><br>
 
-Let's look at nonfat Greek yogurt. Plain nonfat Greek yogurt has 100 calories, 17 g protein, and 0 g added sugar in a 3/4 cup (170 g) serving. Compare that to vanilla nonfat Greek yogurt, with 120 calories, 15 g protein, and 12 g added sugar. The vanilla yogurt has more sugar and calories, with less protein.<br><br>
+Let's look at nonfat Greek yogurt. Plain nonfat Greek yogurt has 133 calories, 23 g protein, and 0 g added sugar per <b>1 cup</b> (226 g) serving. Compare that to vanilla nonfat Greek yogurt, with 176 calories, 20 g protein, and 17 g added sugar. The vanilla yogurt has more sugar and calories, with less protein.<br><br>
 
-Always go for plain over a sugar sweetened yogurt or cottage cheese. The latter seems like a healthy option, but has more added sugar than a chocolate chip cookie. If you need a flavored yogurt, look for a sugar free vanilla (or other flavor) Greek yogurt, ideally sweetener with stevia or monk fruit.<br><br>
+{% assign files =
+    "yog-nf-plain,"
+    | append: "yog-nf-vanilla"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://amzn.to/3TKWY7N'>Plain</a>,"
+    | append: "<a href='https://amzn.to/3W6yBC5'>Vanilla</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
 
-Whole milk vs fat free yogurt doesn't really make that much of a difference. Just depends if you need or want the extra calories from fat, or if you prefer the creamier and richer taste of full fat dairy over non fat.<br><br>
+Always go for plain over a sugar-sweetened yogurt or cottage cheese. The latter seems like a healthy option, but has more added sugar than 3 <a href='https://link.amazon/B09p8wToA'>Chips Ahoy Cookies</a>. If you need a flavored yogurt, look for a <a href='https://amzn.to/43NZ2On'>sugar free vanilla</a> (or other flavor) Greek yogurt, ideally sweetened with stevia or monk fruit.<br><br>
 
-I have tons of sweet and healthy Greek yogurt and cottage cheese recipes. From breakfast bowls, to healthy desserts, to high protein recipes, check out the following:<br><br>
+Full fat vs fat free yogurt doesn't really make that much of a difference. Just depends if you need or want the extra calories from fat, or if you prefer the creamier and richer taste of full fat dairy over nonfat.<br><br>
 
-<!-- MUSE ADDED START: sweet Greek yogurt / cottage cheese recipe list filling Paul's TODO -->
+{% assign files =
+    "yog-nf-plain,"
+    | append: "yog-lf-plain,"
+    | append: "yog-ff-plain"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://amzn.to/3TKWY7N'>Non<br>Fat</a>,"
+    | append: "<a href='https://amzn.to/3VtPt5D'>Low<br>Fat</a>,"
+    | append: "<a href='https://amzn.to/4yvDcfL'>Full<br>Fat</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+I have <b>tons</b> of sweet and healthy Greek yogurt and cottage cheese recipes. From breakfast bowls, to healthy desserts, to high protein recipes, check out the following:<br><br>
+
 <ul>
-    <li><a href='/recipes/yogurt-apple'>Apple Pie Yogurt Bowl</a></li>
-    <li><a href='/recipes/yogurt-choc'>Chocolate Almond Yogurt Bowl</a></li>
-    <li><a href='/recipes/yogurt-pbj'>Peanut Butter and Jelly Yogurt Bowl</a></li>
-    <li><a href='/recipes/yogurt-banana'>Peanut Butter Banana Yogurt Bowl</a></li>
-    <li><a href='/recipes/omega-3-yogurt-bowl'>Omega-3 Yogurt Bowl</a></li>
+    <li>1,000 Calorie Bulking Breakfast</li>
     <li><a href='/recipes/acai-bowl'>Acai Yogurt Bowl</a></li>
-    <li><a href='/recipes/yogurt-baked-oats'>Yogurt High Protein Baked Oats</a></li>
-    <li><a href='/recipes/yogurt-bark'>Blueberry Yogurt Bark</a></li>
-    <li><a href='/recipes/fro-yo'>Sugar Free Frozen Yogurt</a></li>
-    <li><a href='/recipes/biscoff-tiramisu'>Biscoff Yogurt Tiramisù</a></li>
-    <li><a href='/recipes/cheesecake'>Sugar Free Peanut Butter Cheesecake</a></li>
-    <li><a href='/recipes/cottage-cheese-ice-cream'>Cottage Cheese Ice Cream</a></li>
-    <li><a href='/recipes/carrot-cake'>Layered Protein Carrot Cake</a></li>
-    <li><a href='/recipes/protein-cheesecake-brownies'>High Protein Brownie Cheesecake Bars</a></li>
+    <li><a href='/recipes/yogurt-apple'>Apple Pie Yogurt Bowl</a></li>
+    <li>Banana Nice Cream</li>
+    <li>Banana Nut Bread Protein Overnight Oats</li>
+    <li>Berry Delicious Protein Overnight Oats</li>
+    <li>Biscoff Yogurt Tiramisù</li>
+    <li>Blueberry Yogurt Bark</li>
+    <li>Brain Boosting Yogurt</li>
+    <li>Butternut Squash Yogurt</li>
+    <li><a href='/recipes/yogurt-choc'>Chocolate Almond Yogurt Bowl</a></li>
+    <li>Chocolate Covered Truffles</li>
+    <li>Chocolate Protein Donuts</li>
+    <li>Chocolate Protein Pudding</li>
+    <li>Chocolate Yogurt Kerfuffles</li>
+    <li>Cottage Cheese Ice Cream</li>
+    <li>Cottage Cheese Peanut Butter</li>
+    <li>Crustless Sweet Potato Pie</li>
+    <li>Date Sweetened Frosting</li>
+    <li>Deconstructed Carrot Cake</li>
+    <li>Discard Whey Protein Bars</li>
+    <li>Double Chocolate Banana Bread</li>
+    <li>Double Chocolate Protein Bars</li>
+    <li>Double Chocolate Protein Cake</li>
+    <li>Dubai Chocolate Yogurt Bowl</li>
+    <li>Fatty Yogurt</li>
+    <li>Flourless Keto Brownies (2 g Net Carbs)</li>
+    <li>Fluffy Protein Cinnamon Rolls</li>
+    <li>Frosted Pumpkin Cake</li>
+    <li>Healthier Cut Out Cookies</li>
+    <li>High Protein Banana Bread</li>
+    <li>High Protein Brownie Cheesecake Bars</li>
+    <li>High Protein Chocolate Yogurt Bark</li>
+    <li>High Protein Red Velvet Cheesecake</li>
+    <li>High Protein Sugar Free Cannoli Dip</li>
+    <li>Lactose Free, Sugar Free, Vanilla Greek Yogurt</li>
+    <li>Layered Protein Carrot Cake</li>
+    <li>No Bake Cheesecake Bars</li>
+    <li>No Bake Homemade Tiramisù</li>
+    <li>No Nut Protein Banana Bread</li>
+    <li>No-vernight No-ats</li>
+    <li><a href='/recipes/omega-3-yogurt-bowl'>Omega-3 Yogurt Bowl</a></li>
+    <li>PB&J Protein PopTart</li>
+    <li>Peanut Butter & Jelly Muffins</li>
+    <li>Peanut Butter and Jelly Yogurt Bowl</li>
+    <li>Peanut Butter Banana Yogurt Bowl</li>
+    <li>Peanut Butter Punch Protein Overnight Oats</li>
+    <li>Perfect Protein Packed Pumpkin Pie</li>
+    <li>Protein Apple Bread</li>
+    <li>Protein Brownie Bars</li>
+    <li>Protein Cookie Dough Bowl</li>
+    <li>Protein Frosting Recipe</li>
+    <li>Protein Nutella Copycat</li>
+    <li>Protein Oatmeal Cream Pies</li>
+    <li>Pumpkin Pie Protein Overnight Oats</li>
+    <li>Reese's Protein Overnight Oats</li>
+    <li>Strawberry Chia Protein Oatmeal</li>
+    <li>Stovetop Apple Oatmeal</li>
+    <li>Sugar Free Frozen Yogurt</li>
+    <li>Sugar Free Peanut Butter Cheesecake</li>
+    <li>Sweet Potato Toast</li>
+    <li>Sweet Potato Yogurt with Sliced Strawberries</li>
+    <li>The 1/4 Pound Cake</li>
+    <li>The Easiest (Healthy) Cheesecake</li>
+    <li>Vanilla Full Fat Greek Yogurt</li>
+    <li><a href='/recipes/biscoff-cheesecake'>Viral Biscoff Yogurt Cheesecake</a></li>
+    <li>Yogurt - For Those Who Hate It</li>
+    <li>Yogurt High Protein Baked Oats</li>
 </ul><br>
-<!-- MUSE ADDED END -->
 
 But yogurt goes beyond sweet uses. Next time you have a recipe calling for butter, cream, mayo, sour cream, cream cheese or ricotta cheese, use some Greek yogurt (or cottage cheese). Full fat will probably be a much better swap than nonfat, but you may not notice too much of a difference.<br><br>
 
 Plus you'll be swapping out a ton of excess fat calories for a leaner and higher protein option. For some savory recipes with Greek yogurt or cottage cheese, check out the following recipes:<br><br>
 
-<!-- MUSE EDITED: Paul's recipe name list formatted as bullets and linked to each recipe's permalink; names unchanged -->
 <ul>
     <li><a href='/recipes/cheesy-bean-dip'>Cheesy Bean Dip</a></li>
+    <li><a href='/recipes/cornbread'>Cheesy Protein Cornbread</a></li>
     <li><a href='/recipes/chicken-alfredo'>Chicken Alfredo</a></li>
     <li><a href='/recipes/creamy-pesto'>Creamy Pesto Dip</a></li>
+    <li><a href='/recipes/cottage-cheese-flatbread'>Cottage Cheese Flatbread</a></li>
+    <li><a href='/recipes/cottage-cheese-rolls'>Cottage Cheese Oat Rolls</a></li>
+    <li><a href='/recipes/cottage-cheese-queso'>Protein Cottage Cheese Queso Dip</a></li>
+    <li><a href='/recipes/crepes'>Whole Wheat Breakfast Crepes</a></li>
+    <li><a href='/recipes/pizza-dough'>Easy Pizza Dough</a></li>
+    <li><a href='/recipes/greek-yogurt-gnocchi'>Greek Yogurt Whole Wheat Gnocchi</a></li>
     <li><a href='/recipes/greek-yogurt-caesar-dressing'>Greek Yogurt Caesar Dressing</a></li>
     <li><a href='/recipes/hollandaise'>Greek Yogurt Hollandaise Sauce</a></li>
     <li><a href='/recipes/eggplant-parm'>Hassle Free Eggplant Parm</a></li>
     <li><a href='/recipes/buffalo-chicken-dip'>High Protein Buffalo Chicken Dip</a></li>
+    <li><a href='/recipes/cottage-cheese-pizza-bowls'>High Protein Cottage Cheese Pizza Bowls</a></li>
+    <li><a href='/recipes/high-protein-flatbread'>High Protein Flatbread Wrap</a></li>
     <li><a href='/recipes/tzatziki'>Homemade Tzatziki Sauce</a></li>
+    <li>Holy Yogamole</li>
     <li><a href='/recipes/eggplant-rollatini'>Leaner Eggplant Rollatini</a></li>
     <li><a href='/recipes/spinach-artichoke-dip'>Lightened Up Spinach Artichoke Dip</a></li>
     <li><a href='/recipes/mayo'>Lighter Mayo Substitute</a></li>
     <li><a href='/recipes/french-onion-dip'>Low Fat French Onion Dip</a></li>
+    <li><a href='/recipes/chickpea-sandwich'>Mashed Chickpea Sandwich</a></li>
     <li><a href='/recipes/butter-chicken'>No Butter Chicken</a></li>
     <li><a href='/recipes/broccoli-cheddar-soup'>No Cream Broccoli Cheddar Soup</a></li>
-    <li><a href='/recipes/no-honey-mustard'>No-Honey Mustard Dressing</a></li>
+    <li><a href='/recipes/no-honey-mustard'>No-Honey Mustard Dressing</li>
     <li><a href='/recipes/tuna-salad'>No-Mayo Tuna Salad</a></li>
-    <li><a href='/recipes/cottage-cheese-queso'>Protein Cottage Cheese Queso Dip</a></li>
-    <li><a href='/recipes/mac-and-cheese'>Protein Mac &amp; Cheese</a></li>
+    <li>Protein Slop with Sweet Potatoes</li>
+    <li><a href='/recipes/pumpkin-whipped-feta'>Pumpkin Whipped Feta</a></li>
+    <li>Savory High Protein Baked Oats</li>
     <li><a href='/recipes/vegetarian-protein-lasagna'>Vegetarian Protein Lasagna</a></li>
     <li><a href='/recipes/whipped-feta-spread'>Whipped Feta Spread</a></li>
     <li><a href='/recipes/white-chicken-chili'>White Chicken Chili with Greek Yogurt</a></li>
-</ul><br>
-<!-- /MUSE EDITED -->
+</ul>
 
-<div id='bbq' class='table-of-contents'></div><hr>
-<u><font size='+2'>Sugar Free Barbeque Sauce</font></u><br>
-I love barbecue sauce as much as the next guy, but I don't love its nutrition facts. Let's take Sweet Baby Rays for example, since they're probably the main BBQ sauce brand.<br><br>
+<div id='oatmeal' class='table-of-contents'></div><hr>
+<u><font size='+2'>Plain Oatmeal</font></u><br>
+Oatmeal is a great breakfast option, but flavored packets can come with a surprising amount of added sugar. <b>One packet</b> (43 g) can contain 12 g of added sugar. Compare that to plain oatmeal, which is just oats with no added sugar in a <b>1/2 cup</b> (40 g) serving.<br><br>
 
-1 serving of their original BBQ sauce is 2 tbsp (32 g) with 70 calories and 16 g of added sugar. In comparison, their sugar-free barbeque sauce has just 15 calories for the same serving, with no added sugar.<br><br>
+The good news is that you don't need to give up flavored oatmeal. Just buy plain oats and add your own toppings. You can use fruit, cinnamon, powdered peanut butter, maple syrup, or sugar free syrup to make it taste however you want.<br><br>
 
-It also tastes exactly the same, and is practically the same price. Why not have a fifth of the calories and none of the added sugar?<br><br>
+{% assign files =
+    "plain-oatmeal,"
+    | append: "flavored-oatmeal"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0gXKk66b'>Plain</a>,"
+    | append: "<a href='https://link.amazon/B0daoen64'>Flavored</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs,"
+    | append: "Fiber,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
 
-<!-- MUSE ADDED START: new section -->
-<div id='sauces' class='table-of-contents'></div><hr>
-<u><font size='+2'>Other Sauces and Condiments</font></u><br>
-Barbeque sauce is not the only condiment hiding sugar. Ketchup has about 4 g of added sugar and 15-20 calories in a single tablespoon, and most people use a lot more than a tablespoon. Sugar free ketchup cuts that to about 5 calories with no added sugar, and tastes nearly identical.<br><br>
+Plain oats also give you more flexibility. You can make them sweet or savory, adjust the serving size, and control exactly what goes into your breakfast. There's no reason to pay extra for a packet of oats with added sugar when you can make something just as good yourself.<br><br>
 
-The same goes for sweet chili sauce, honey mustard, and most bottled salad dressings, which can run 100+ calories for 2 tbsp. Look for the sugar free or light versions, or switch to condiments that are naturally low calorie: mustard, hot sauce, salsa, pickles, and vinegar based dressings are all close to zero calories and need no special "diet" version.<br><br>
+<div id='whole-wheat-bread' class='table-of-contents'></div><hr>
+<u><font size='+2'>Whole Wheat Bread</font></u><br>
+White bread is made with refined flour, which has had the bran and germ removed from the wheat kernel. This removes much of the fiber and some of the nutrients. 100% whole wheat bread, on the other hand, uses the entire wheat kernel, keeping more of its natural fiber and nutrients.<br><br>
 
-The general rule is to check the label of any sauce you use daily. If sugar is one of the first ingredients, there is almost certainly a sugar free version sitting right next to it on the shelf for about the same price.<br><br>
-<!-- MUSE ADDED END -->
+The calories are usually pretty similar, so don't expect whole wheat bread to be some kind of low calorie alternative. <b>Per large slice</b> (43 g), whole wheat bread has just 6 fewer calories than white bread. The real benefit is getting more fiber and nutrients for roughly the same number of calories. Fiber helps with digestion, keeps you feeling full, and is something most people could use more of in their diet.<br><br>
+
+{% assign files =
+    "whole-wheat-bread,"
+    | append: "white-bread"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0ichGkbt'>Whole<br>Wheat</a>,"
+    | append: "<a href='https://link.amazon/B0iPJaWWw'>White<br>Bread</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs,"
+    | append: "Fiber"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+One thing to watch out for is the packaging. Just because bread says "wheat" or "multigrain" does not mean it is whole wheat. Check the ingredients and make sure whole wheat flour is the first ingredient. Some breads are made mostly with refined white flour and only contain a small amount of whole wheat flour.<br><br>
+
+If you're buying bread regularly, whole wheat is generally the better choice. You get more fiber and nutrients without needing to change what you're eating or spend much more money.<br><br>
+
+<div id='tortillas' class='table-of-contents'></div><hr>
+<u><font size='+2'>Low Carb Tortillas</font></u><br>
+Regular flour tortillas can add a surprising amount of calories and carbs to a meal. They taste very similar to regular tortillas, while only costing slightly more, but they can cut the calories nearly in half. Per <b>medium tortilla</b> (43 g), low carb tortillas have just 60 calories and 2 g of net carbs, compared to 138 calories and 20 g of net carbs in a <b>medium white tortilla</b> (45 g).<br><br>
+
+{% assign files =
+    "carb-balance,"
+    | append: "white-tortilla"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B030CixA0'>Low<br>Carb<br>Tortilla</a>,"
+    | append: "<a href='https://link.amazon/B07d3lHYB'>White<br>Tortilla</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs,"
+    | append: "Fiber"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+The best part is that you can use them exactly the same way. Whether you're making tacos, burritos, quesadillas, or wraps, swapping the tortilla is an easy way to cut calories and carbs while adding more fiber.
+<br><br>
 
 <div id='applesauce' class='table-of-contents'></div><hr>
 <u><font size='+2'>Unsweetened Applesauce</font></u><br>
-If you're buying sweetened applesauce, you're doing it wrong. What you may think is a healthy snack has 110 calories and 15 g of added sugar in a 1/2 cup (128 g).<br><br>
+If you're buying sweetened applesauce, you're doing it wrong. What you may think is a healthy snack has 96 calories and 12 g of added sugar in a <b>1/2 cup</b> (128 g) serving.<br><br>
 
-In comparison, unsweetened applesauce has no added sweeteners. No artificial sweeteners, stevia, nothing. This leads to a 1/2 cup serving of 60 calories with no added sugar, or about half the calories. Apples are already sweet enough, there's no need to add any more.<br><br>
+In comparison, unsweetened applesauce has no added sweeteners. No artificial sweeteners, stevia, nothing. This leads to a <b>1/2 cup</b> (122 g) serving of 51 calories with no added sugar, or about half the calories. Apples are already sweet enough, there's no need to add any more.<br><br>
 
-Plus unsweetened applesauce serves a double purpose: being a fat replacement. You can replace butter or oil for applesauce in a 1:1 ratio in nearly all baked goods to slash the calories and fat. It will change the texture a bit, but that's something you need to experiment with based on the given recipe.<br><br>
+{% assign files =
+    "applesauce,"
+    | append: "unswapplesauce"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B02LuSJTv'>Sweetened</a>,"
+    | append: "<a href='https://link.amazon/B0iAHK9Z7'>Unsweetened</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
 
-<!-- MUSE ADDED START: expansion of applesauce section -->
-The same trick works with other fruit and vegetable purees. Canned pumpkin puree (not pumpkin pie filling, which is pre-sweetened) has only about 40 calories in a 1/2 cup, and mashed banana works too if you want the banana flavor. All of them add moisture to baked goods for a fraction of the calories of butter or oil.<br><br>
-<!-- MUSE ADDED END -->
+Plus unsweetened applesauce serves a double purpose: being a fat replacement. You can replace butter or oil for applesauce in a 1:1 ratio in nearly all baked goods to slash the calories and fat. It will change the texture a bit, but that's something you need to experiment with based on the given recipe. Take a look at the below comparison: unsweetened applesauce (122 g) vs butter (114 g) per <b>1/2 cup</b>.<br><br>
 
-<!-- MUSE ADDED START: new section -->
+{% assign files =
+    "unswapplesauce,"
+    | append: "butter"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0iAHK9Z7'>Applesauce</a>,"
+    | append: "<a href='https://link.amazon/B05NBGMXq'>Butter</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Fat,"
+    | append: "Net Carbs"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+The same trick works with other fruit and vegetable purees. Pumpkin puree, sweet potato puree, and mashed bananas. All of them add moisture to baked goods for a fraction of the calories of butter or oil.<br><br>
+
+{% assign files =
+    "unswapplesauce,"
+    | append: "pumpkin-puree,"
+    | append: "sweetpotatopuree,"
+    | append: "mashedbananas"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0iAHK9Z7'>Unsweetened<br>Applesauce</a>,"
+    | append: "<a href='https://link.amazon/B0j90W2Ah'>Pumpkin<br>Puree</a>,"
+    | append: "<a href='https://link.amazon/B0gHsE2Ix'>Sweet Potato<br>Puree</a>,"
+    | append: "<a href='https://link.amazon/B0gsZk6yK'>Mashed<br>Bananas</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Fat,"
+    | append: "Net Carbs"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
 <div id='powdered-peanut-butter' class='table-of-contents'></div><hr>
 <u><font size='+2'>Powdered Peanut Butter</font></u><br>
-Regular peanut butter is delicious, but it is one of the most calorie dense foods in the store. 2 tbsp has about 190 calories, 16 g of fat, and 7 g of protein. That is before any added sugar or oils in the cheaper brands.<br><br>
+Regular peanut butter is delicious, but it is one of the most calorie dense foods in the store. <b>2 tbsp</b> (32 g) has 188 calories, 16 g of fat, and 7 g of protein. That is before any added sugar or oils in the cheaper brands, like Skippy or Jif.<br><br>
 
-Powdered peanut butter is peanuts with most of the fat pressed out. 2 tbsp of the powder has about 50-60 calories, 1.5 g of fat, and 6 g of protein, so you keep almost all of the protein and peanut flavor for under a third of the calories. Mixed with a little water it makes a spread, and it is even better stirred into oatmeal, Greek yogurt, smoothies, and sauces where you would never notice the difference.<br><br>
+Powdered peanut butter is peanuts with most of the fat pressed out. <b>2 tbsp</b> (12 g) of the powder has 52 calories, 1.5 g of fat, and 7 g of protein. This means you keep almost all of the protein and peanut flavor for under a third of the calories. Mixed with a little water or almond milk, it makes a spread, and it is even better stirred into oatmeal, Greek yogurt, smoothies, and sauces where you would never notice the difference.<br><br>
+
+{% assign files =
+    "pb,"
+    | append: "pb2water"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0i4LCdZ5'>Peanut<br>Butter</a>,"
+    | append: "<a href='https://link.amazon/B00O6lMNe'>Powdered<br>Peanut<br>Butter</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
 
 It does cost more per ounce than a big jar of regular peanut butter, but since a serving has a third of the calories, it tends to last a lot longer. If you still want the real thing, at least look for a natural peanut butter with no added sugar or hydrogenated oils.<br><br>
-<!-- MUSE ADDED END -->
 
-<!-- MUSE ADDED START: new section -->
-<div id='soda' class='table-of-contents'></div><hr>
-<u><font size='+2'>Soda</font></u><br>
-A 12 oz can of regular soda has about 140 calories and 39 g of sugar, with no protein, fiber, or anything else to show for it. If you drink one a day, that is nearly 1,000 calories a week from a beverage.<br><br>
-
-Diet soda and sparkling water have 0 calories and 0 g of sugar, cost the same, and require zero effort. If you mainly drink soda for the fizz and flavor, sparkling water covers it. If you want the exact same taste, the zero sugar version of your usual soda is right next to it in the aisle.<br><br>
-
-The same applies to sweet tea, lemonade, sports drinks, and most bottled juices. Juice especially fools people, since it sounds healthy, but a cup of orange juice has about as much sugar as a can of soda with almost none of the fiber of an actual orange.<br><br>
-<!-- MUSE ADDED END -->
-
-<!-- MUSE ADDED START: new section -->
 <div id='syrup' class='table-of-contents'></div><hr>
 <u><font size='+2'>Sugar Free Syrup</font></u><br>
-Maple syrup is basically liquid sugar. 1/4 cup, which is a pretty normal pour over pancakes or waffles, has about 210 calories and 53 g of sugar. That can be more sugar than the pancakes themselves.<br><br>
+Maple syrup is basically liquid sugar. <b>1/4 cup</b> (80 g), which is a pretty normal pour over pancakes or waffles, has 208 calories and 48 g of sugar. That can be more sugar than the pancakes themselves.<br><br>
 
-Sugar free syrup has about 15-30 calories for the same 1/4 cup, with no added sugar. It will not fool anyone in a taste test against real maple syrup, but on pancakes, waffles, or oatmeal it is more than close enough for a savings of nearly 200 calories.<br><br>
-<!-- MUSE ADDED END -->
+Sugar free syrup has about 40 calories for the same <b>1/4 cup</b> (80 g), with no added sugar. It will not fool anyone in a taste test against real maple syrup, but it tastes surprisingly similar to traditional pancake syrup, without the added sugar. On pancakes, waffles, or oatmeal, sugar free syrup is a great alternative to regular syrup, and it is more than close enough for a savings of nearly 150 calories.<br><br>
 
-<!-- MUSE ADDED START: new section -->
+{% assign files =
+    "maple,"
+    | append: "sfs"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0dOCuIN7'>Maple<br>Syrup</a>,"
+    | append: "<a href='https://link.amazon/B0iDokDlN'>Sugar<br>Free<br>Syrup</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+
+<div id='soda' class='table-of-contents'></div><hr>
+<u><font size='+2'>Soda</font></u><br>
+A <b>12 oz</b> can of regular soda has 138 calories and 39 g of sugar, with no protein, fiber, or anything else to show for it. If you drink one a day, that is nearly 1,000 calories a week from a beverage.<br><br>
+
+Diet soda and sparkling water both have 0 calories and 0 g of sugar, cost about the same, and require zero effort. If you mainly drink soda for the fizz and flavor, sparkling water covers it. If you want the exact same taste, the zero sugar version of your usual soda is right next to it in the aisle.<br><br>
+
+{% assign files =
+    "soda,"
+    | append: "dietsoda,"
+    | append: "sparkling"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0gAktnvn'>Soda</a>,"
+    | append: "<a href='https://link.amazon/B0fbXXvXw'>Diet Soda</a>,"
+    | append: "<a href='https://link.amazon/B09Nd4KdD'>Sparkling Water</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+The same applies to lemonade, juice, iced tea, sports drinks, and more. Juice especially fools people, since it sounds healthy, but orange juice has about as much sugar as a <b>12 oz</b> can of soda, with none of the fiber of an actual orange.<br><br>
+
+{% assign files =
+    "juice,"
+    | append: "lemonade,"
+    | append: "icedtea,"
+    | append: "gatorade"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0hMMEBhD'>Juice</a>,"
+    | append: "<a href='https://link.amazon/B08rqRhyG'>Lemonade</a>,"
+    | append: "<a href='https://link.amazon/B0eCD2JGX'>Iced Tea</a>,"
+    | append: "<a href='https://link.amazon/B0ipYnKG7'>Gatorade</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+<div id='bbq' class='table-of-contents'></div><hr>
+<u><font size='+2'>Sugar Free Barbeque Sauce</font></u><br>
+I love barbecue sauce as much as the next guy, but I don't love its nutrition facts. Let's take Sweet Baby Ray's for example, since they're probably the main BBQ sauce brand.<br><br>
+
+1 serving of their original BBQ sauce is <b>2 tbsp</b> (36 g) with 70 calories and 16 g of added sugar. In comparison, their sugar-free barbeque sauce has just 15 calories for the same <b>2 tbsp</b> (32 g) serving, with no added sugar.<br><br>
+
+{% assign files =
+    "sweet-baby-rays,"
+    | append: "sweet-baby-rays-sf"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0j3xmm7s'>Original</a>,"
+    | append: "<a href='https://link.amazon/B00Lc8ay9'>Sugar<br>Free</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+It also tastes extremely similar, and is practically the same price. Why not have a fifth of the calories and none of the added sugar?<br><br>
+
+<div id='sauces' class='table-of-contents'></div><hr>
+<u><font size='+2'>Other Sauces and Condiments</font></u><br>
+<a href='#bbq'>Barbeque sauce</a> is not the only condiment hiding sugar. Ketchup has about 3 g of added sugar and 19 calories in just <b>1 tbsp</b> (17 g), and most people use a lot more than a tablespoon. Sugar free ketchup cuts that to 10 calories per <b>1 tbsp</b> (16 g) with no added sugar, and tastes nearly identical.<br><br>
+
+{% assign files =
+    "ketchup,"
+    | append: "ketchupsf"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B04nnf0Tf'>Original</a>,"
+    | append: "<a href='https://link.amazon/B01fsgmmR'>Sugar<br>Free</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Added Sugar"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+The same goes for sweet chili sauce, honey mustard, and most bottled salad dressings, which can run 100+ calories for <b>2 tbsp</b>. Look for the sugar free or light versions, or switch to condiments that are naturally low calorie: mustard, hot sauce, salsa, pickles, and some vinegar-based dressings are all relatively low in calories and need no special "diet" version.<br><br>
+
+The general rule is to check the label of any sauce you use daily. If sugar is one of the first ingredients, it's worth checking whether a lower-sugar or sugar-free alternative is available.<br><br>
+
 <div id='egg-whites' class='table-of-contents'></div><hr>
 <u><font size='+2'>Egg Whites</font></u><br>
-A whole egg has about 72 calories and 6 g of protein, with almost all of the calories coming from the yolk. An egg white has about 17 calories and 3.5 g of protein, meaning it is nearly pure protein.<br><br>
+A whole egg has about 74 calories and 6 g of protein and 5 g of fat, with almost all of the calories coming from the yolk. An egg white on the other hand has just 17 calories, with 4 g of protein and 0 g of fat, meaning that most of their calories come from protein.<br><br>
 
-You do not need to give up yolks entirely, since they have plenty of nutrients. But buying a carton of liquid egg whites lets you bulk up omelets, scrambles, and breakfast sandwiches with extra protein for very few calories. One whole egg plus a few egg whites tastes basically the same as three whole eggs, with about half the calories and more protein.<br><br>
-<!-- MUSE ADDED END -->
+You do not need to give up yolks entirely, nor should you. Egg yolks contain significant amounts of vitamin B12 and choline. But buying a carton of liquid egg whites lets you bulk up omelets, scrambled eggs, and breakfast sandwiches with extra protein for very few calories. <b>One whole egg</b> (50 g) plus <b>1/2 cup</b> (120 g) egg whites tastes fairly similar to <b>3 whole eggs</b> (150 g), with roughly half the calories and similar protein.<br><br>
 
-<!-- MUSE ADDED START: new section -->
+{% assign files =
+    "eggs,"
+    | append: "whites"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0huISR0i'>3 Eggs</a>,"
+    | append: "<a href='https://link.amazon/B0j5mKoUp'>1 Egg<br>+<br>1/2 Cup Egg Whites</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
 <div id='lean-meat' class='table-of-contents'></div><hr>
 <u><font size='+2'>Lean Ground Meat</font></u><br>
-Ground meat is sold at several fat percentages, and the difference is bigger than most people realize. 4 oz of 80/20 ground beef has about 290 calories, 23 g of fat, and 19 g of protein. The same 4 oz of 99% lean ground turkey has about 120 calories, 1.5 g of fat, and 26 g of protein. More protein for well under half the calories, in the exact same recipes.<br><br>
+Ground meat is sold at several fat percentages, and the difference is bigger than most people realize. <b>4 oz</b> (113 g) of raw 80% lean ground beef has 287 calories, 23 g of fat, and 19 g of protein. That's more fat than protein in your "protein" source.<br><br>
 
-Lean meat does dry out more easily, so it helps to not overcook it and to use it in dishes with some sauce or seasoning, like tacos, chili, meat sauce, and stir fries. In those recipes, most people cannot tell the difference. Even just moving from 80/20 to 90/10 or 93/7 ground beef is a meaningful step if turkey is not your thing.<br><br>
+The same <b>4 oz</b> (113 g) of raw 93% lean ground beef has about 172 calories, 8 g of fat, and 24 g of protein. That's more protein for about 40% fewer calories, in the exact same recipes.<br><br>
 
-The same idea applies to other cuts. Chicken breast instead of thighs with skin, pork loin instead of sausage, and canned tuna in water instead of oil all keep the protein while dropping a lot of fat calories.<br><br>
-<!-- MUSE ADDED END -->
+{% assign files =
+    "80beef,"
+    | append: "93beef"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0fXnTBZ6'>80%</a>,"
+    | append: "<a href='https://link.amazon/B04B4aafB'>93%</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+Lean meat does dry out more easily, so it helps to not overcook it and to use it in dishes with some sauce or seasoning, like tacos, chili, meat sauce, and stir fries. In those recipes, most people cannot tell the difference.<br><br>
+
+The same idea applies to other cuts. 93% lean turkey instead of 85%, skinless chicken instead of skin on, and pork loin instead of sausage or bacon all keep the protein while dropping a lot of unnecessary fat calories.<br><br>
+
+<div id='tuna' class='table-of-contents'></div><hr>
+<u><font size='+2'>Tuna in Water vs. Oil</font></u><br>
+Canned tuna is already a great source of lean protein, but the type you buy can make a difference. Tuna packed in oil has additional fat and calories from the oil, while tuna packed in water keeps the calories lower without sacrificing much protein.<br><br>
+
+The difference is especially noticeable when you're trying to get more protein without adding unnecessary calories. Both options provide plenty of protein, but water-packed tuna gives you more protein for the calories. Per <b>4 oz</b> (113 g) of drained tuna, tuna packed in water has over 50 fewer calories than tuna packed in oil.<br><br>
+
+{% assign files =
+    "tuna-water,"
+    | append: "tuna-oil"
+    | split: ","
+%}
+{% assign titles =
+    "<a href='https://link.amazon/B0d4Mk0yr'>In<br>Water</a>,"
+    | append: "<a href='https://link.amazon/B05wflk4p'>In<br>Oil</a>"
+    | split: ","
+%}
+{% assign nutrients =
+    "Calories,"
+    | append: "Protein,"
+    | append: "Fat,"
+    | append: "Net Carbs"
+    | split: ","
+%}
+{% include compareFoodsTable.html files=files titles=titles nutrients=nutrients scroll="false" %}
+<br>
+
+If you're making tuna salad, sandwiches, or adding tuna to a meal, water-packed is usually the better option. You can always add your own ingredients and control how much fat you're getting instead of having it come from the oil in the can.<br><br>
+
+<div id='frozen-vegetables' class='table-of-contents'></div><hr>
+<u><font size='+2'>Frozen Vegetables</font></u><br>
+Fresh vegetables are great, but frozen vegetables are often just as nutritious, considerably cheaper, and much more convenient. Frozen vegetables are typically picked and frozen shortly after harvesting, which helps preserve their nutrients. In some cases, the nutritional value of frozen vegetables is even <i>better</i> than fresh vegetables.<br><br>
+
+The biggest advantage is convenience. Frozen vegetables are already washed and often chopped, so you can take exactly what you need out of the bag and put the rest back in the freezer. They also last much longer than fresh vegetables, which means less food waste and fewer trips to the grocery store.<br><br>
+
+Broccoli, spinach, peas, carrots, green beans, and mixed vegetables are all easy to find frozen. You can microwave them, steam them, roast them, or throw them straight into soups, stir fries, and other meals. The one downside is that generally don't eat frozen vegetables raw, as the texture would be different.<br><br>
+
+There is no reason to avoid frozen vegetables just because they're not fresh. If anything, keeping a few bags in your freezer makes it much easier to get vegetables into your meals without spending extra time or money.<br><br>
 
 <div id='conclusion' class='table-of-contents'></div><hr>
 <u><font size='+2'>Conclusion</font></u><br>
-The TL:DR Is you should generally swap highly processed, high sugar, high fat, high calories, etc foods for ones that have more whole foods, with more protein and fiber, and no added sugar.<br><br>
+The TL;DR is that eating healthier doesn't have to mean cooking everything from scratch, spending more money, or giving up the foods you enjoy.<br><br>
 
-<!-- MUSE ADDED START: expansion of conclusion -->
-None of these swaps require cooking, special stores, or spending more money. They are the same products, in the same aisle, usually for about the same price. The only difference is reading the label and grabbing the plain, unsweetened, sugar free, or leaner version instead of the default one.<br><br>
+Small changes can make a surprisingly big difference. Choose plain Greek yogurt instead of sweetened yogurt, plain oatmeal instead of flavored packets, whole wheat bread instead of white bread, low carb tortillas instead of regular ones, or unsweetened applesauce instead of sweetened.<br><br>
 
-Start with the swaps for the foods you eat most often. One daily soda, sauce, or yogurt swapped out adds up to far more over a year than a perfect diet you only follow for a week.<br><br>
-<!-- MUSE ADDED END -->
+Most of these alternatives are sitting right next to the original products on the grocery store shelf, often for a similar price. You don't need a complicated meal plan or an entirely new diet. Just start by making better choices with the foods you already buy.<br><br>
 
-<div id='sources' class='table-of-contents'></div><hr>
-<u><font size='+2'>Sources</font></u><br>
-<ol>
-    <li><a href='https://www.flaticon.com/'>FlatIcon</a></li>
-    <li><a href='https://www.nutritionvalue.org/'>Nutrition Value</a></li>
-</ol>
+Start with the swaps that make the most sense for your diet. Even one small change that you stick with consistently is better than trying to overhaul everything at once.

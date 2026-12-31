@@ -1,0 +1,68 @@
+Nutrient,Amount,Unit,DV
+Calories,109,,
+"Vitamin A, RAE",0,mcg,0 %
+"Carotene, alpha",0,mcg,
+"Carotene, beta",1,mcg,
+"Cryptoxanthin, beta",0,mcg,
+"Lutein + zeaxanthin",37,mcg,
+"Lycopene",0,mcg,
+"Retinol",0,mcg,
+"Thiamin [Vitamin B1]",0.168,mg,14 %
+"Riboflavin [Vitamin B2]",0.071,mg,5 %
+"Niacin [Vitamin B3]",1.905,mg,12 %
+"Vitamin B6",0.093,mg,5 %
+"Vitamin B12 [Cobalamin]",0,mcg,0 %
+"Vitamin B12, added",0,mcg,
+"Folate, DFE [Vitamin B9]",18,mcg,4 %
+"Folate, food",18,mcg,
+"Folic acid",0,mcg,
+"Vitamin C [Ascorbic acid]",0,mg,0 %
+"Vitamin D",0,mcg,0 %
+"Vitamin E (alpha-tocopherol)",0.23,mg,2 %
+"Vitamin E, added",0,mg,
+"Tocopherol, alpha",0.23,mg,
+"Vitamin K",3.4,mcg,3 %
+"Vitamin K1 [Phylloquinone]",3.4,mcg,
+"Choline",11.7,mg,2 %
+"Calcium",70,mg,5 %
+"Copper",0.1,mg,11 %
+"Iron",1.1,mg,6 %
+"Magnesium",33,mg,8 %
+"Phosphorus",91,mg,7 %
+"Potassium",108,mg,2 %
+"Selenium",11.09,mcg,20 %
+"Sodium",185,mg,8 %
+"Zinc",0.76,mg,7 %
+"Protein",5.29,g,11 %
+"Carbohydrate",18.53,g,7 %
+"Fiber",2.58,g,9 %
+"Sugars",1.9,g,
+"Net carbs",15.95,g,
+"Fat",1.526,g,2 %
+"Saturated fatty acids",0.315,g,2 %
+"Butanoic acid [Butyric acid]",0,g,
+"Hexanoic acid [Caproic acid]",0,g,
+"Octanoic acid [Caprylic acid]",0.001,g,
+"Decanoic acid [Capric acid]",0.003,g,
+"Dodecanoic acid [Lauric acid]",0.006,g,
+"Tetradecanoic acid [Myristic acid]",0.003,g,
+"Hexadecanoic acid [Palmitic acid]",0.189,g,
+"Octadecanoic acid [Stearic acid]",0.101,g,
+"Monounsaturated fatty acids",0.265,g,
+"Hexadecenoic acid [mostly palmitoleic acid]",0.006,g,
+"Octadecenoic acid [mostly oleic acid]",0.258,g,
+"Eicosenoic acid [mostly gondoic acid]",0.007,g,
+"Docosenoic acid",0,g,
+"Polyunsaturated fatty acids",0.692,g,
+"Octadecadienoic acid [mostly linoleic acid]",0.628,g,
+"Octadecatrienoic acid [mostly α-linolenic acid]",0.061,g,
+"Octadecatetraenoic acid [Stearidonic acid (SDA)]",0,g,
+"Eicosatetraenoic acid [mostly arachidonic acid]",0.002,g,
+"Eicosapentaenoic n-3 acid (EPA)",0,g,
+"Docosapentaenoic n-3 acid (DPA)",0,g,
+"Docosahexaenoic n-3 acid (DHA)",0,g,
+"Cholesterol",0,mg,0 %
+"Alcohol, ethyl",0,g,
+"Caffeine",0,mg,
+"Theobromine",0,mg,
+"Water",16.64,g,

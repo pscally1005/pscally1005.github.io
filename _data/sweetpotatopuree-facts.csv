@@ -1,0 +1,75 @@
+Nutrient,Amount,Unit,DV
+Calories,108,,
+"Vitamin A, RAE",1153,mcg,128 %
+"Carotene, alpha",52,mcg,
+"Carotene, beta",13811,mcg,
+"Retinol",0,mcg,
+"Thiamin [Vitamin B1]",0.128,mg,11 %
+"Riboflavin [Vitamin B2]",0.127,mg,10 %
+"Niacin [Vitamin B3]",1.784,mg,11 %
+"Pantothenic acid [Vitamin B5]",1.061,mg,21 %
+"Vitamin B6",0.343,mg,20 %
+"Vitamin B12 [Cobalamin]",0,mcg,0 %
+"Folate, DFE [Vitamin B9]",7,mcg,2 %
+"Vitamin C [Ascorbic acid]",23.5,mg,26 %
+"Vitamin D",0,mcg,0 %
+"Vitamin E (alpha-tocopherol)",0.85,mg,6 %
+"Tocopherol, alpha",0.85,mg,
+"Vitamin K",2.8,mcg,2 %
+"Betaine",41.5,mg,
+"Biotin [Vitamin B7]",0,mcg,0 %
+"Choline",15.7,mg,3 %
+"Calcium",46,mg,4 %
+"Copper",0.19,mg,21 %
+"Fluoride",0,mcg,
+"Iodine",0,mcg,0 %
+"Iron",0.83,mg,5 %
+"Magnesium",32,mg,8 %
+"Manganese",0.596,mg,26 %
+"Phosphorus",65,mg,5 %
+"Potassium",570,mg,12 %
+"Selenium",0.24,mcg,0 %
+"Sodium",43,mg,2 %
+"Zinc",0.38,mg,3 %
+"Protein",2.41,g,5 %
+"Histidine",0.047,g,4 %
+"Isoleucine",0.084,g,5 %
+"Leucine",0.142,g,4 %
+"Lysine",0.101,g,3 %
+"Methionine",0.044,g,
+"Phenylalanine",0.137,g,
+"Threonine",0.128,g,8 %
+"Tryptophan",0.048,g,12 %
+"Valine",0.132,g,7 %
+"Phenylalanine + Tyrosine",0.19,g,7 %
+"Methionine + Cysteine",0.108,g,7 %
+"Arginine",0.084,g,
+"Cystine",0.034,g,
+"Cysteine",0.03,g,
+"Glutamic acid",0.239,g,
+"Glycine",0.097,g,
+"Proline",0.09,g,
+"Tyrosine",0.053,g,
+"Alanine",0.119,g,
+"Aspartic acid",0.586,g,
+"Hydroxyproline",0,g,
+"Lysine to arginine ratio",1.20,,
+"Carbohydrate",24.85,g,9 %
+"Fiber",3.96,g,14 %
+"Sugars",7.78,g,
+"Sugars, added",0,g,0 %
+"Net carbs",20.89,g,
+"Fat",0.18,g,0 %
+"Saturated fatty acids",0.062,g,0 %
+"Monounsaturated fatty acids",0.002,g,
+"Polyunsaturated fatty acids",0.11,g,
+"Eicosapentaenoic n-3 acid (EPA)",0,g,
+"Docosapentaenoic n-3 acid (DPA)",0,g,
+"Docosahexaenoic n-3 acid (DHA)",0,g,
+"Fatty acids, total trans",0,g,
+"Cholesterol",0,mg,0 %
+"Alcohol, ethyl",0,g,
+"Caffeine",0,mg,
+"Serine",0.136,g,
+"Theobromine",0,mg,
+"Water",90.94,g,
