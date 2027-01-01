@@ -826,7 +826,7 @@ LINKS = {
         "vanilla lowfat greek yogurt",
         "vanilla low-fat greek yogurt",
         "vanilla low fat greek yogurt",
-        "vanilla nonfat greek yogurt",
+        # "vanilla nonfat greek yogurt",
         "vanilla non-fat greek yogurt",
         "vanilla non fat greek yogurt",
         "vanilla, full-fat greek yogurt",
@@ -7264,7 +7264,7 @@ LINKS = {
         "vanilla nonfat greek yogurt, sugar-free",
         "sugar free vanilla nonfat greek yogurt",
         "sugar-free vanilla nonfat greek yogurt",
-        "vanilla nonfat greek yogurt",
+        # "vanilla nonfat greek yogurt",
         "sugar free vanilla greek yogurt",
         "sugar-free vanilla greek yogurt",
     ],
@@ -9480,7 +9480,7 @@ LINKS = {
         "highly palatable snack foods",
         "highly palatable snack food"
     ],
-    "/misc/fake-healthy-foods#oatmeal": [
+    "/misc/fake-healthy-foods#oats": [
         "flavored oatmeal",
         "flavored oatmeal packets",
         "flavored oatmeal packet",
@@ -9744,6 +9744,7 @@ LINKS = {
         "meat snack"
     ],
     "/misc/fake-healthy-foods#yogurt": [
+        "vanilla nonfat greek yogurt",
         "flavored yogurts",
         "flavored yogurt",
         "vanilla yogurt",
