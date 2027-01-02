@@ -1,11 +1,10 @@
 ---
 layout: post
 title:  High-Protein Brownies (Without Protein Powder)
-date:   2026-12-15 00:00:00 -0500
+date:   2027-01-02 00:00:00 -0500
 categories:
 - Recipes
 - Finger Foods
-- Draft
 showPercentage: no
 hummus: no
 oatmeal: no
